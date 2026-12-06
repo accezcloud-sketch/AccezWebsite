@@ -146,7 +146,7 @@ export function providerMarketplaceSchema(locale: Locale, description: string) {
       highPrice: Math.max(...prices),
       offerCount: prices.length,
       availability: 'https://schema.org/InStock',
-      url: pricingUrl('service-providers', locale),
+      url: pricingUrl('3eesh-life', locale),
     },
   }
 }

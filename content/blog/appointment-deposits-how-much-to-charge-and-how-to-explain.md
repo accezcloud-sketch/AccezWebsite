@@ -133,7 +133,7 @@ Yes, you can make deposits non-refundable, especially for services requiring sig
 
 *This article is general information for salons and other service businesses and is not legal, tax, or financial advice. Confirm specifics with a qualified professional.*
 
-See how [3eesh.life](/solutions/service-providers/) streamlines appointment management.
+See how [3eesh.life](/solutions/3eesh-life/) streamlines appointment management.
 
 <!-- AR -->
 
@@ -249,4 +249,4 @@ See how [3eesh.life](/solutions/service-providers/) streamlines appointment mana
 
 *هذا المقال يقدم معلومات عامة للصالونات والأنشطة الخدمية ولا يعتبر استشارة قانونية أو ضريبية أو مالية. تأكد من التفاصيل مع محترف مؤهل.*
 
-اكتشف كيف تجمع [3eesh.life](/ar/solutions/service-providers/) هذه الأعمال في مكان واحد.
+اكتشف كيف تجمع [3eesh.life](/ar/solutions/3eesh-life/) هذه الأعمال في مكان واحد.

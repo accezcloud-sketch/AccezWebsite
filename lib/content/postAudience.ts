@@ -9,13 +9,13 @@
  */
 import { createKeywordClassifier, type ClassifiablePost } from './keywordClassifier'
 
-export type PostAudience = 'property-managers' | 'service-providers'
+export type PostAudience = 'property-managers' | '3eesh-life'
 
-const AUDIENCES = new Set<string>(['property-managers', 'service-providers'])
+const AUDIENCES = new Set<string>(['property-managers', '3eesh-life'])
 
 const classifier = createKeywordClassifier(
   {
-    'service-providers': [
+    '3eesh-life': [
       '3eesh', '3eesh.life', 'service provider', 'service providers', 'service business', 'service businesses', 'barber', 'barbers', 'barbershop', 'barbershops', 'salon', 'salons',
       'spa', 'spas', 'wellness', 'beauty', 'hair', 'nail', 'nails', 'massage', 'coach', 'coaches', 'coaching',
       'personal trainer', 'personal trainers', 'fitness', 'appointment', 'appointments', 'no-show', 'no-shows',

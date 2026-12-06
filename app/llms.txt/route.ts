@@ -51,13 +51,13 @@ export function GET() {
     summary: SITE_DESCRIPTION,
     details: [
       'Market: Saudi Arabia. The whole site is available in Arabic at https://www.accez.cloud/ar/.',
-      `Accez is one platform with ${PLATFORM_SOLUTIONS.length} solutions: ${PLATFORM_SOLUTIONS.map((s) => `${s.name.en} (${s.audience.en.toLowerCase()})`).join(' and ')}. Each has its own plans and pricing page.`,
+      `Accez is one platform with ${PLATFORM_SOLUTIONS.length} solutions: ${PLATFORM_SOLUTIONS.map((s) => `${s.name.en} (${s.roleSummary.en.toLowerCase()})`).join(' and ')}. Each has its own plans and pricing page.`,
       `Property management plans: Free; Basic SAR ${PM_PLAN_PRICES.basic.monthly}/month; Professional SAR ${PM_PLAN_PRICES.professional.monthly}/month; Enterprise priced for each portfolio.`,
       `3eesh.life plans: ${PROVIDER_PRICING_COPY.en.plans.map((p) => `${p.name} (${p.price === 'Free' ? 'free' : `${p.price}/month`}${'platformFee' in p && p.platformFee ? `, ${p.platformFee} ${PROVIDER_PRICING_COPY.en.feeSuffix}` : ''})`).join('; ')}. No fee on direct bookings. Business sign in: https://partners.3eesh.life/sp/login.`,
     ],
     sections: [
       { heading: 'Property management solution', links: solutionPages('property-managers') },
-      { heading: '3eesh.life (salons, barbers, spas and trainers)', links: solutionPages('service-providers') },
+      { heading: '3eesh.life (salons, barbers, spas and trainers)', links: solutionPages('3eesh-life') },
       {
         heading: 'Integrations',
         links: [page(INTEGRATIONS_HREF, integrationsHubMetadata('en'))],

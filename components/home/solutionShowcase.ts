@@ -26,7 +26,7 @@ export const SOLUTION_SHOWCASE: Record<string, SolutionShowcase> = {
       { en: 'Leases, rent payments and billing', ar: 'عقود الإيجار ودفعات الإيجار والفوترة' },
     ],
   },
-  'service-providers': {
+  '3eesh-life': {
     dashboard: 'spDashboard',
     shot: 'spBookings',
     title: { en: 'Your business, booked and organised', ar: 'نشاطك، محجوز ومنظّم' },

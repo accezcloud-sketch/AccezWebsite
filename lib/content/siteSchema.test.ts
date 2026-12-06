@@ -24,8 +24,8 @@ describe('site schema', () => {
     const s = providerMarketplaceSchema('en', 'desc')
     expect(s.offers).toMatchObject({ lowPrice: 0, highPrice: 185, offerCount: 2 })
     expect(s.provider).toEqual({ '@id': ORGANIZATION_ID })
-    expect(s.offers.url).toBe('https://www.accez.cloud/pricing/service-providers/')
-    expect(providerMarketplaceSchema('ar', 'd').offers.url).toBe('https://www.accez.cloud/ar/pricing/service-providers/')
+    expect(s.offers.url).toBe('https://www.accez.cloud/pricing/3eesh-life/')
+    expect(providerMarketplaceSchema('ar', 'd').offers.url).toBe('https://www.accez.cloud/ar/pricing/3eesh-life/')
   })
 
   it('refuses a pricing link for a solution that does not exist', () => {

@@ -41,7 +41,7 @@ const SOLUTION_CTA: Record<string, Record<Locale, { title: string; subtitle: str
     ar: { title: MODULES_COPY.ar.ctaTitle, subtitle: MODULES_COPY.ar.ctaSub },
     photo: RIYADH_CENTRE,
   },
-  'service-providers': {
+  '3eesh-life': {
     en: { title: 'Ready to take bookings?', subtitle: 'Open your 3eesh.life account and add your services.' },
     ar: { title: 'مستعد لاستقبال الحجوزات؟', subtitle: 'افتح حسابك على 3eesh.life وأضف خدماتك.' },
     photo: SHOPPING_CENTRE,

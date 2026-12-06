@@ -79,22 +79,22 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     primaryAction: { label: { en: 'Book a demo', ar: 'اطلب عرضًا توضيحيًا' }, href: '/#contact' },
   },
   {
-    key: 'service-providers',
+    key: '3eesh-life',
     name: { en: '3eesh.life', ar: '3eesh.life' },
-    audience: { en: 'For salons, barbers, spas and trainers', ar: 'للصالونات والحلاقين والسبا والمدربين' },
+    audience: { en: 'For 3eesh.life', ar: 'لـ3eesh.life' },
     role: { en: '3eesh.life partner', ar: 'شريك 3eesh.life' },
-    roleSummary: { en: 'Manage your listing and bookings', ar: 'إدارة صفحتك وحجوزاتك' },
+    roleSummary: { en: 'Bookings for salons, barbers and spas', ar: 'حجوزات الصالونات والحلاقين والسبا' },
     summary: {
       en: 'List your business on the 3eesh.life marketplace, publish your services and prices, and take bookings from your own clients and new customers.',
       ar: 'أدرج نشاطك في سوق 3eesh.life، وانشر خدماتك وأسعارك، واستقبل الحجوزات من عملائك ومن عملاء جدد.',
     },
-    href: '/solutions/service-providers',
+    href: '/solutions/3eesh-life',
     pageTitle: { en: '3eesh.life: salon booking software in Saudi Arabia', ar: '3eesh.life: برنامج حجز الصالونات في السعودية' },
     pageDescription: {
       en: 'Take bookings, manage your team and customers, and list your business on the 3eesh.life marketplace. For barbers, salons, spas and coaches.',
       ar: 'استقبل الحجوزات، وأدر فريقك وعملاءك، واعرض نشاطك في سوق 3eesh.life. للحلاقين والصالونات والسبا والمدربين وغيرهم من الأنشطة التي تعمل بالمواعيد.',
     },
-    pricingHref: '/pricing/service-providers',
+    pricingHref: '/pricing/3eesh-life',
     pricingDescription: {
       en: '3eesh.life plans and prices: Free for up to 10 staff, or Growth at SAR 185 a month. No per seat fee and no fee on direct bookings.',
       ar: 'باقات وأسعار 3eesh.life: المجانية لما يصل إلى 10 موظفين، أو النمو بـ185 ريالًا شهريًا. بلا رسوم لكل موظف وبلا رسوم على الحجوزات المباشرة.',

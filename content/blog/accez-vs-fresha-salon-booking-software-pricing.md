@@ -49,7 +49,7 @@ Fresha has three plans. One person businesses use the Independent plan. As soon 
 - **Free:** SAR 0 a month for up to 10 staff and up to 20 services.
 - **Growth:** SAR 185 a month for unlimited staff and unlimited services.
 
-Instead of a seat fee, 3eesh.life takes a platform fee on a new client's first booking through its marketplace: 5% on Free and 3.5% on Growth. That client's later bookings, and bookings you take directly, carry no platform fee on either plan. See the full plan details on the [3eesh.life pricing page](/pricing/service-providers/).
+Instead of a seat fee, 3eesh.life takes a platform fee on a new client's first booking through its marketplace: 5% on Free and 3.5% on Growth. That client's later bookings, and bookings you take directly, carry no platform fee on either plan. See the full plan details on the [3eesh.life pricing page](/pricing/3eesh-life/).
 
 ## Staff Costs as Your Team Grows
 
@@ -148,7 +148,7 @@ Up to 10 staff and up to 20 services. For more, Growth at SAR 185 a month includ
 
 *Fresha is a trademark of its owner. 3eesh.life is not affiliated with Fresha. Fresha prices may change.*
 
-See how [3eesh.life](/solutions/service-providers/) runs bookings, your team and your customers in one place.
+See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your customers in one place.
 
 <!-- AR -->
 
@@ -180,7 +180,7 @@ See how [3eesh.life](/solutions/service-providers/) runs bookings, your team and
 - **المجانية:** 0 ريال شهريًا لما يصل إلى 10 موظفين و20 خدمة.
 - **النمو:** 185 ريالًا شهريًا لعدد غير محدود من الموظفين والخدمات.
 
-وبدل رسوم المقاعد، تأخذ 3eesh.life رسوم منصة على أول حجز لعميل جديد عبر سوقها: 5% في المجانية و3.5% في النمو. أما حجوزات ذلك العميل اللاحقة والحجوزات التي تستقبلها مباشرة فبلا رسوم منصة في الباقتين. اطّلع على تفاصيل الباقات في [صفحة أسعار 3eesh.life](/ar/pricing/service-providers/).
+وبدل رسوم المقاعد، تأخذ 3eesh.life رسوم منصة على أول حجز لعميل جديد عبر سوقها: 5% في المجانية و3.5% في النمو. أما حجوزات ذلك العميل اللاحقة والحجوزات التي تستقبلها مباشرة فبلا رسوم منصة في الباقتين. اطّلع على تفاصيل الباقات في [صفحة أسعار 3eesh.life](/ar/pricing/3eesh-life/).
 
 ## تكلفة الموظفين مع نمو الفريق
 
@@ -279,4 +279,4 @@ See how [3eesh.life](/solutions/service-providers/) runs bookings, your team and
 
 *فريشا علامة تجارية مملوكة لأصحابها، و3eesh.life غير مرتبطة بفريشا. وقد تتغير أسعار فريشا.*
 
-اكتشف كيف تجمع [3eesh.life](/ar/solutions/service-providers/) الحجوزات وفريقك وعملاءك في مكان واحد.
+اكتشف كيف تجمع [3eesh.life](/ar/solutions/3eesh-life/) الحجوزات وفريقك وعملاءك في مكان واحد.

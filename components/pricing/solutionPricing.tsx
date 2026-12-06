@@ -9,5 +9,5 @@ import ProviderPricing from '@/components/ProviderPricing'
  */
 export const SOLUTION_PRICING: Record<string, ComponentType<{ headingLevel?: 'h1' | 'h2'; locale: Locale }>> = {
   'property-managers': Pricing,
-  'service-providers': ProviderPricing,
+  '3eesh-life': ProviderPricing,
 }

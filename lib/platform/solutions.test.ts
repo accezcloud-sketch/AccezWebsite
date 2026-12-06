@@ -39,7 +39,7 @@ describe('PLATFORM_SOLUTIONS', () => {
   })
 
   it('looks solutions up by key', () => {
-    expect(solutionByKey('service-providers')?.legalAudience).toBe('sp')
+    expect(solutionByKey('3eesh-life')?.legalAudience).toBe('sp')
     expect(solutionByKey('nope')).toBeUndefined()
   })
 })
@@ -69,8 +69,8 @@ describe('solution pages', () => {
 describe('solutionForPath', () => {
   it('finds the solution a page belongs to, in either language', async () => {
     const { solutionForPath } = await import('./solutions')
-    expect(solutionForPath('/solutions/service-providers/')?.key).toBe('service-providers')
-    expect(solutionForPath('/ar/pricing/service-providers/')?.key).toBe('service-providers')
+    expect(solutionForPath('/solutions/3eesh-life/')?.key).toBe('3eesh-life')
+    expect(solutionForPath('/ar/pricing/3eesh-life/')?.key).toBe('3eesh-life')
     expect(solutionForPath('/terms/property-managers/')?.key).toBe('property-managers')
     expect(solutionForPath('/')).toBeUndefined()
     expect(solutionForPath('/blog/some-post/')).toBeUndefined()

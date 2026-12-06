@@ -2,7 +2,7 @@
  * The legal documents Accez publishes, and where each version lives.
  *
  * Every document has one version per solution: /terms/property-managers/,
- * /terms/service-providers/, and the same for the Refund and Privacy policies.
+ * /terms/3eesh-life/, and the same for the Refund and Privacy policies.
  * The menus link to the bare URL (/terms/), a short "who are you?" page with
  * one card per audience that leads to that audience's version.
  */

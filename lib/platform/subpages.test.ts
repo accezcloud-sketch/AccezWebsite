@@ -68,13 +68,13 @@ describe('solution subpages (modules and kinds of customer)', () => {
     }
     const slugs = new Set(CUSTOMER_TYPES.map((c) => c.slug))
     expect(SOLUTION_SUBPAGES.filter((p) => slugs.has(p.slug))).toEqual([])
-    for (const c of CUSTOMER_TYPES.filter((x) => x.solution === 'service-providers')) {
+    for (const c of CUSTOMER_TYPES.filter((x) => x.solution === '3eesh-life')) {
       expect(`${c.name.en} ${c.summary.en}`, c.slug).not.toMatch(/\b(propert|tenant|owner|lease|rent)/i)
     }
   })
 
   it('keeps the two solutions apart: provider pages never speak of properties, tenants or owners', () => {
-    for (const p of SOLUTION_SUBPAGES.filter((x) => x.solution === 'service-providers')) {
+    for (const p of SOLUTION_SUBPAGES.filter((x) => x.solution === '3eesh-life')) {
       for (const [field, value] of bilingualFields(p)) {
         expect(value.en, `${p.slug}.${field}`).not.toMatch(/\b(propert|tenant|owner|lease|rent)/i)
         expect(value.ar, `${p.slug}.${field}`).not.toMatch(/عقار|مستأجر|مالك|ملاك|إيجار/)

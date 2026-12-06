@@ -140,7 +140,7 @@ Promote your online booking link prominently on your website, social media, and 
 
 *This article is general information for salons and other service businesses and is not legal, tax, or financial advice. Confirm specifics with a qualified professional.*
 
-See how [3eesh.life](/solutions/service-providers/) keeps this in one place.
+See how [3eesh.life](/solutions/3eesh-life/) keeps this in one place.
 
 <!-- AR -->
 
@@ -263,4 +263,4 @@ See how [3eesh.life](/solutions/service-providers/) keeps this in one place.
 
 *هذه المقالة هي معلومات عامة للصالونات والأنشطة الخدمية وليست نصيحة قانونية أو ضريبية أو مالية. تأكد من التفاصيل مع محترف مؤهل.*
 
-شاهد كيف تبقي [3eesh.life](/ar/solutions/service-providers/) هذا في مكان واحد.
+شاهد كيف تبقي [3eesh.life](/ar/solutions/3eesh-life/) هذا في مكان واحد.

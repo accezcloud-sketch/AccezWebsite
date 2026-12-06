@@ -47,7 +47,7 @@ Owner statements and payouts are prepared per owner. Staff and roles control who
 
 ### A Separate Solution for Service Businesses
 
-The same team also builds [3eesh.life](/solutions/service-providers/), an independent booking solution for barbers, salons, spas and coaches. It gives these businesses a marketplace listing where their own customers find and book them, along with bookings, calendar, team, promo codes, loyalty points, gift cards and reviews. The two solutions are separate products: each serves its own customers.
+The same team also builds [3eesh.life](/solutions/3eesh-life/), an independent booking solution for barbers, salons, spas and coaches. It gives these businesses a marketplace listing where their own customers find and book them, along with bookings, calendar, team, promo codes, loyalty points, gift cards and reviews. The two solutions are separate products: each serves its own customers.
 
 ## How Accez Compares to Other Types of Platforms
 
@@ -144,7 +144,7 @@ Compare for yourself on the [Accez property management solution page](/solutions
 
 ### حل مستقل لأنشطة الخدمات
 
-ويبني الفريق نفسه أيضاً [3eesh.life](/ar/solutions/service-providers/)، وهو حل حجز مستقل للحلاقين والصالونات والمنتجعات الصحية والمدربين. يمنح هذا الحل تلك الأنشطة صفحة في سوق إلكتروني يجدها فيه عملاؤها ويحجزون مواعيدهم، إلى جانب إدارة الحجوزات والتقويم والفريق وأكواد الخصم ونقاط الولاء وبطاقات الهدايا والتقييمات. والحلان منتجان منفصلان، لكل منهما عملاؤه.
+ويبني الفريق نفسه أيضاً [3eesh.life](/ar/solutions/3eesh-life/)، وهو حل حجز مستقل للحلاقين والصالونات والمنتجعات الصحية والمدربين. يمنح هذا الحل تلك الأنشطة صفحة في سوق إلكتروني يجدها فيه عملاؤها ويحجزون مواعيدهم، إلى جانب إدارة الحجوزات والتقويم والفريق وأكواد الخصم ونقاط الولاء وبطاقات الهدايا والتقييمات. والحلان منتجان منفصلان، لكل منهما عملاؤه.
 
 ## كيف يقارن أكسيز بالأنواع الأخرى من المنصات
 

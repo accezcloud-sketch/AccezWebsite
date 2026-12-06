@@ -4,8 +4,8 @@ import { activeNavSection, isCurrentPath } from './activeSection'
 describe('activeNavSection', () => {
   it('maps pages to their menu item, in both languages', () => {
     expect(activeNavSection('/solutions/property-managers/')).toBe('solutions')
-    expect(activeNavSection('/ar/solutions/service-providers/')).toBe('solutions')
-    expect(activeNavSection('/pricing/service-providers/')).toBe('pricing')
+    expect(activeNavSection('/ar/solutions/3eesh-life/')).toBe('solutions')
+    expect(activeNavSection('/pricing/3eesh-life/')).toBe('pricing')
     expect(activeNavSection('/blog/some-post/')).toBe('blog')
     expect(activeNavSection('/ar/blog/')).toBe('blog')
     expect(activeNavSection('/support/')).toBe('support')
@@ -31,6 +31,6 @@ describe('activeNavSection', () => {
 describe('isCurrentPath', () => {
   it('ignores the trailing slash', () => {
     expect(isCurrentPath('/pricing/property-managers', '/pricing/property-managers/')).toBe(true)
-    expect(isCurrentPath('/pricing/property-managers', '/pricing/service-providers/')).toBe(false)
+    expect(isCurrentPath('/pricing/property-managers', '/pricing/3eesh-life/')).toBe(false)
   })
 })

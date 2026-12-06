@@ -43,7 +43,7 @@ export const INTEGRATIONS_HUB = {
 }
 
 const PM = ['property-managers']
-const BOTH = ['property-managers', 'service-providers']
+const BOTH = ['property-managers', '3eesh-life']
 
 /** Every service, in the order the /integrations/ page lists them. */
 export const INTEGRATION_SERVICES: IntegrationService[] = [

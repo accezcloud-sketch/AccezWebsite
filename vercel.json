@@ -43,22 +43,22 @@
     },
     {
       "source": "/service-providers",
-      "destination": "/solutions/service-providers/",
+      "destination": "/solutions/3eesh-life/",
       "permanent": true
     },
     {
       "source": "/service-providers/",
-      "destination": "/solutions/service-providers/",
+      "destination": "/solutions/3eesh-life/",
       "permanent": true
     },
     {
       "source": "/ar/service-providers",
-      "destination": "/ar/solutions/service-providers/",
+      "destination": "/ar/solutions/3eesh-life/",
       "permanent": true
     },
     {
       "source": "/ar/service-providers/",
-      "destination": "/ar/solutions/service-providers/",
+      "destination": "/ar/solutions/3eesh-life/",
       "permanent": true
     },
     {
@@ -2339,6 +2339,106 @@
     {
       "source": "/ar/blog/undefined/",
       "destination": "/ar/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/service-providers",
+      "destination": "/solutions/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/service-providers/",
+      "destination": "/solutions/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/solutions/service-providers",
+      "destination": "/ar/solutions/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/solutions/service-providers/",
+      "destination": "/ar/solutions/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/pricing/service-providers",
+      "destination": "/pricing/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/pricing/service-providers/",
+      "destination": "/pricing/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/pricing/service-providers",
+      "destination": "/ar/pricing/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/pricing/service-providers/",
+      "destination": "/ar/pricing/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/terms/service-providers",
+      "destination": "/terms/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/terms/service-providers/",
+      "destination": "/terms/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/terms/service-providers",
+      "destination": "/ar/terms/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/terms/service-providers/",
+      "destination": "/ar/terms/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/refund-policy/service-providers",
+      "destination": "/refund-policy/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/refund-policy/service-providers/",
+      "destination": "/refund-policy/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/refund-policy/service-providers",
+      "destination": "/ar/refund-policy/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/refund-policy/service-providers/",
+      "destination": "/ar/refund-policy/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/service-providers",
+      "destination": "/privacy/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/service-providers/",
+      "destination": "/privacy/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/privacy/service-providers",
+      "destination": "/ar/privacy/3eesh-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/privacy/service-providers/",
+      "destination": "/ar/privacy/3eesh-life/",
       "permanent": true
     }
   ],

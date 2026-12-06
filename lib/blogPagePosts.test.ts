@@ -26,21 +26,21 @@ const CORPUS: [string, string, string[], string, string?][] = [
 
 describe('postAudience', () => {
   it('files posts about barbers, salons, spas and coaches under service providers', () => {
-    expect(postAudience({ title: 'How barbers cut no-shows', excerpt: '', tags: ['appointments'] })).toBe('service-providers')
-    expect(postAudience({ title: 'Personal trainer pricing', excerpt: 'Coaching sessions', tags: [] })).toBe('service-providers')
+    expect(postAudience({ title: 'How barbers cut no-shows', excerpt: '', tags: ['appointments'] })).toBe('3eesh-life')
+    expect(postAudience({ title: 'Personal trainer pricing', excerpt: 'Coaching sessions', tags: [] })).toBe('3eesh-life')
   })
   it('keeps everything else with property managers', () => {
     expect(postAudience({ title: 'Lease renewals in Riyadh', excerpt: 'Ejar contracts', tags: ['leases'] })).toBe('property-managers')
   })
   it('lets the frontmatter decide', () => {
-    expect(postAudience({ title: 'Lease renewals', excerpt: '', tags: [], audience: 'service-providers' })).toBe('service-providers')
+    expect(postAudience({ title: 'Lease renewals', excerpt: '', tags: [], audience: '3eesh-life' })).toBe('3eesh-life')
   })
   it('files every current post under one of the two audiences, salon and barber posts under service providers', () => {
     const posts = getAllPosts()
-    expect(posts.filter((p) => !['property-managers', 'service-providers'].includes(p.audience)).map((p) => p.slug)).toEqual([])
+    expect(posts.filter((p) => !['property-managers', '3eesh-life'].includes(p.audience)).map((p) => p.slug)).toEqual([])
     const salon = posts.filter((p) => /salon|barber/i.test(p.slug))
     expect(salon.length).toBeGreaterThan(0)
-    expect(salon.filter((p) => p.audience !== 'service-providers').map((p) => p.slug)).toEqual([])
+    expect(salon.filter((p) => p.audience !== '3eesh-life').map((p) => p.slug)).toEqual([])
   })
 })
 
@@ -51,8 +51,8 @@ describe('getPostsForPage', () => {
       const slugs = (q: Parameters<typeof repo.getPostsForPage>[0]) => repo.getPostsForPage(q).map((p) => p.slug)
       expect(slugs({ about: 'Maintenance work orders', audience: 'property-managers', limit: 1 })).toEqual(['maintenance'])
       expect(slugs({ about: 'Channel manager for Airbnb', audience: 'property-managers', limit: 1 })).toEqual(['channels'])
-      expect(slugs({ about: 'Bookings for barbers', audience: 'service-providers' })).toEqual(['no-shows', 'salon-team'])
-      expect(slugs({ about: 'Leases', audience: 'service-providers' })).not.toContain('leases')
+      expect(slugs({ about: 'Bookings for barbers', audience: '3eesh-life' })).toEqual(['no-shows', 'salon-team'])
+      expect(slugs({ about: 'Leases', audience: '3eesh-life' })).not.toContain('leases')
     } finally {
       done()
     }
@@ -71,7 +71,7 @@ describe('getPostsForPage', () => {
   it('shows nothing for an audience without posts, so the section is hidden', () => {
     const { repo, done } = repoWith(CORPUS.slice(0, 3))
     try {
-      expect(repo.getPostsForPage({ about: 'Bookings for barbers', audience: 'service-providers' })).toEqual([])
+      expect(repo.getPostsForPage({ about: 'Bookings for barbers', audience: '3eesh-life' })).toEqual([])
     } finally {
       done()
     }
@@ -80,7 +80,7 @@ describe('getPostsForPage', () => {
   it('a new post appears on the matching page without editing the page', () => {
     const { repo, done } = repoWith([...CORPUS, ['spa-gift-cards', 'Selling spa gift cards', ['spas'], '2026-01-06']])
     try {
-      expect(repo.getPostsForPage({ about: 'Spas and wellness: gift cards and deposits', audience: 'service-providers', limit: 1 }).map((p) => p.slug)).toEqual(['spa-gift-cards'])
+      expect(repo.getPostsForPage({ about: 'Spas and wellness: gift cards and deposits', audience: '3eesh-life', limit: 1 }).map((p) => p.slug)).toEqual(['spa-gift-cards'])
     } finally {
       done()
     }
@@ -89,7 +89,7 @@ describe('getPostsForPage', () => {
   it('related articles under a post stay within its audience', () => {
     const { repo, done } = repoWith(CORPUS)
     try {
-      expect(repo.getRelatedPosts('no-shows').map((p) => p.audience)).toEqual(['service-providers'])
+      expect(repo.getRelatedPosts('no-shows').map((p) => p.audience)).toEqual(['3eesh-life'])
     } finally {
       done()
     }

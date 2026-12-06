@@ -23,7 +23,7 @@ export function SolutionPricingCards({ locale }: { locale: Locale }) {
             prefetch={false}
             className="solution-card group flex flex-col h-full rounded-[var(--radius-lg)] p-7"
           >
-            <span className="text-xs font-medium mb-3" style={{ color: 'var(--accent-hi)' }}>{s.audience[locale]}</span>
+            <span className="text-xs font-medium mb-3" style={{ color: 'var(--accent-hi)' }}>{s.roleSummary[locale]}</span>
             <span className="hero-display text-strong mb-2" style={{ fontSize: 22 }}>{s.name[locale]}</span>
             <span className="text-muted leading-relaxed mb-6">{s.summary[locale]}</span>
             <span className="text-sm text-faint mb-6">{c.startsFree} · {s.pricingNote[locale]}</span>

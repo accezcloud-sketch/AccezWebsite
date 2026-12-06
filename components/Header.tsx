@@ -17,7 +17,7 @@ import { activeNavSection, isCurrentPath, type NavSectionKey } from '@/lib/nav/a
 import { REGULATIONS_HUB_ROUTE, RESOURCE_MENU } from '@/lib/resources/routes'
 
 /** Pages whose top is a photo (components/hero/photos.ts): the header starts in white on it. */
-const PHOTO_TOPS = new Set(['/', '/ar', '/solutions/property-managers', '/ar/solutions/property-managers', '/solutions/service-providers', '/ar/solutions/service-providers'])
+const PHOTO_TOPS = new Set(['/', '/ar', '/solutions/property-managers', '/ar/solutions/property-managers', '/solutions/3eesh-life', '/ar/solutions/3eesh-life'])
 
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
@@ -66,7 +66,7 @@ export default function Header() {
 
   // Solutions: one entry per solution, each opening that solution's page.
   const productSections: NavSection[] = [
-    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.name[language], description: s.audience[language], href: href(s.href) })) },
+    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.name[language], description: s.roleSummary[language], href: href(s.href) })) },
   ]
 
   // Pricing: one entry per audience, straight to that solution's plans.

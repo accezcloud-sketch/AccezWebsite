@@ -4,7 +4,7 @@
  *
  * Accez is one platform with several solutions, and every legal document is
  * published once per solution (/terms/property-managers/,
- * /privacy/service-providers/, ...). Each version is rendered from the same
+ * /privacy/3eesh-life/, ...). Each version is rendered from the same
  * source with the other audience's sections and <Only> passages left out, so a
  * reader only ever sees the clauses that apply to them.
  *

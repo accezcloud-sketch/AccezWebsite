@@ -132,7 +132,7 @@ export default function AboutPage({ locale: language }: { locale: Locale }) {
               {PLATFORM_SOLUTIONS.map((s) => (
                 <li key={s.key}>
                   <Link href={localeHref(s.href, language)} prefetch={false} className="ui-card ui-card-interactive group flex h-full flex-col gap-1 px-5 py-4">
-                    <span className="text-xs font-medium" style={{ color: 'var(--accent-hi)' }}>{s.audience[language]}</span>
+                    <span className="text-xs font-medium" style={{ color: 'var(--accent-hi)' }}>{s.roleSummary[language]}</span>
                     <span className="flex items-center justify-between gap-3 font-semibold text-strong" style={{ fontSize: 16 }}>
                       {s.name[language]}
                       <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="shrink-0 rtl:-scale-x-100" aria-hidden="true">

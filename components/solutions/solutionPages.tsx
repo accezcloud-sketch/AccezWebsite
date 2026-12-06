@@ -22,7 +22,7 @@ export const SOLUTION_PAGES: Record<string, SolutionPage> = {
   'property-managers': {
     Page: PropertyManagementPage,
   },
-  'service-providers': {
+  '3eesh-life': {
     Page: ServiceProviderPage,
     schema: providerMarketplaceSchema,
   },

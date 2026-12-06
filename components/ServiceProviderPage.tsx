@@ -120,7 +120,7 @@ const CONTENT = {
 const MORE_ICONS = [TicketPercent, Award, ListOrdered, Gift, Tag, Star, Scissors, MessageSquareText]
 
 /**
- * /solutions/service-providers/: 3eesh.life (formerly the service provider
+ * /solutions/3eesh-life/: 3eesh.life (formerly the service provider
  * solution), shown with
  * real screens. Each area is a few steps; choosing one shows its screen.
  */
@@ -165,7 +165,7 @@ export default function ServiceProviderPage({ locale }: { locale: Locale }) {
         </section>
       </Band>
 
-      <AudienceLinks solution="service-providers" locale={locale} shade="base" />
+      <AudienceLinks solution="3eesh-life" locale={locale} shade="base" />
 
       <Band shade="alt">
         <section className="section-y" style={{ background: 'var(--section-bg, var(--bg-alt))' }}>
@@ -192,7 +192,7 @@ export default function ServiceProviderPage({ locale }: { locale: Locale }) {
         photo={SHOPPING_CENTRE}
         actions={<HeroActions primary={{ label: t.ctaPrimary, href: PROVIDER_SIGN_UP, external: true }} />}
       />
-      <RelatedPosts about={solutionSubject(solutionByKey('service-providers')!)} audience="service-providers" locale={locale} />
+      <RelatedPosts about={solutionSubject(solutionByKey('3eesh-life')!)} audience="3eesh-life" locale={locale} />
     </>
   )
 }

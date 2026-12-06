@@ -3,12 +3,12 @@ import { PLATFORM_SOLUTIONS, solutionByKey } from '@/lib/platform/solutions'
 import { LEGAL_DOCUMENTS, legalDocumentsFor, legalHref, legalVersionRoutes, legalVersionTitle } from './documents'
 
 const pm = solutionByKey('property-managers')!
-const sp = solutionByKey('service-providers')!
+const sp = solutionByKey('3eesh-life')!
 
 describe('legalHref', () => {
   it('gives each solution its own version of a per-solution document', () => {
     expect(legalHref('terms', pm)).toBe('/terms/property-managers')
-    expect(legalHref('refund-policy', sp)).toBe('/refund-policy/service-providers')
+    expect(legalHref('refund-policy', sp)).toBe('/refund-policy/3eesh-life')
   })
 
   it('keeps the bare address for the chooser', () => {
@@ -17,13 +17,13 @@ describe('legalHref', () => {
 
   it('gives each audience its own Privacy Policy', () => {
     expect(legalHref('privacy', pm)).toBe('/privacy/property-managers')
-    expect(legalHref('privacy', sp)).toBe('/privacy/service-providers')
+    expect(legalHref('privacy', sp)).toBe('/privacy/3eesh-life')
   })
 })
 
 describe('legalDocumentsFor', () => {
   it("lists only that solution's own versions", () => {
-    expect(legalDocumentsFor(sp).map((d) => d.href)).toEqual(['/terms/service-providers', '/refund-policy/service-providers', '/privacy/service-providers'])
+    expect(legalDocumentsFor(sp).map((d) => d.href)).toEqual(['/terms/3eesh-life', '/refund-policy/3eesh-life', '/privacy/3eesh-life'])
   })
 })
 

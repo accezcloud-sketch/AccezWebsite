@@ -36,7 +36,7 @@ export function productCta(key: ProductCtaKey, locale: Locale): ProductCtaConten
   const shared = { learnMore: modules.linked, bookDemo: modules.ctaPrimary, startFree: modules.ctaSecondary }
 
   if (key === 'providers') {
-    const sp = solutionByKey('service-providers')!
+    const sp = solutionByKey('3eesh-life')!
     return {
       route: sp.href,
       eyebrow: sp.name[locale],

@@ -51,7 +51,7 @@ Most vendors use one of five models, or a mix of them. The examples below come f
 | Per listing or per unit | A fixed amount for each listing or unit, every month | [Guesty](https://www.guesty.com/pricing/) states that Guesty Lite starts at $9 per listing per month | Small short-term rental portfolios | The bill grows with every unit you add |
 | Flat tier | One monthly price per tier, with a limit on properties or features | [Buildium](https://www.buildium.com/pricing/) lists Essential starting at $62 per month, Growth at $192 and Premium at $400 | Teams that want a predictable bill | What happens when you pass the tier limit |
 | Tiered by property count | A price per tier, where each tier allows a set number of properties | [Accez property manager plans](/pricing/property-managers/): Basic SAR 40 per month for 3 properties, Professional SAR 150 per month for 10 properties, both with unlimited units | Portfolios with many units per building | Moving up a tier when you add a property |
-| Per booking or commission | A percentage of each completed booking, sometimes with a lower subscription | [3eesh.life plans](/pricing/service-providers/): a 5% fee on a new client's first marketplace booking on the Free plan, none on direct bookings | Businesses with uneven booking volumes | The fee scales with your revenue |
+| Per booking or commission | A percentage of each completed booking, sometimes with a lower subscription | [3eesh.life plans](/pricing/3eesh-life/): a 5% fee on a new client's first marketplace booking on the Free plan, none on direct bookings | Businesses with uneven booking volumes | The fee scales with your revenue |
 | Custom quote | Priced to your portfolio after a sales call | Guesty states that Guesty Pro is priced by your number of listings; Accez Enterprise is tailored to the portfolio | Large portfolios and companies | Onboarding, contract length and add-ons in the quote |
 
 There is no single best model. A per-unit price is fair for a few scattered apartments but adds up quickly in a large residential building. A tier priced by property count suits buildings with many units, because the number of units does not change the price. A commission model is easy to start with, but on a busy month it can cost more than a fixed fee.
@@ -75,7 +75,7 @@ If you cancel a paid subscription, it stays active until the end of the period y
 
 ### 3eesh.life plans
 
-These are the plans shown on the [3eesh.life pricing page](/pricing/service-providers/). Every plan includes a marketplace listing. Direct bookings carry no platform fee; the fee applies once, to a new client's first marketplace booking.
+These are the plans shown on the [3eesh.life pricing page](/pricing/3eesh-life/). Every plan includes a marketplace listing. Direct bookings carry no platform fee; the fee applies once, to a new client's first marketplace booking.
 
 | Plan | Price | What the plan includes |
 |---|---|---|
@@ -190,7 +190,7 @@ See what the Accez property management solution includes on the [property manage
 | لكل إعلان أو وحدة | مبلغ ثابت لكل إعلان أو وحدة شهريًا | تذكر [Guesty](https://www.guesty.com/pricing/) أن باقة Guesty Lite تبدأ من 9 دولارات لكل إعلان شهريًا | محافظ الإيجار قصير الأجل الصغيرة | الفاتورة تكبر مع كل وحدة تضيفها |
 | باقة ثابتة | سعر شهري واحد لكل باقة مع حد للعقارات أو المزايا | تعرض [Buildium](https://www.buildium.com/pricing/) باقة Essential بدءًا من 62 دولارًا شهريًا، وGrowth بـ 192 دولارًا، وPremium بـ 400 دولار | الفرق التي تريد فاتورة متوقعة | ما يحدث عند تجاوز حد الباقة |
 | باقات حسب عدد العقارات | سعر لكل باقة تسمح بعدد محدد من العقارات | [باقات أكسيز لمديري العقارات](/ar/pricing/property-managers/): الأساسية بـ 40 ريالًا شهريًا لثلاثة عقارات، والاحترافية بـ 150 ريالًا شهريًا لعشرة عقارات، وكلتاهما بوحدات غير محدودة | المحافظ التي تضم وحدات كثيرة في كل مبنى | الانتقال إلى باقة أعلى عند إضافة عقار |
-| لكل حجز أو بالعمولة | نسبة من كل حجز مكتمل، أحيانًا مع اشتراك أقل | [باقات 3eesh.life](/ar/pricing/service-providers/): رسوم 5% على أول حجز لعميل جديد من السوق في الباقة المجانية، وبلا رسوم على الحجوزات المباشرة | الأنشطة ذات الحجوزات المتفاوتة | الرسوم ترتفع مع إيراداتك |
+| لكل حجز أو بالعمولة | نسبة من كل حجز مكتمل، أحيانًا مع اشتراك أقل | [باقات 3eesh.life](/ar/pricing/3eesh-life/): رسوم 5% على أول حجز لعميل جديد من السوق في الباقة المجانية، وبلا رسوم على الحجوزات المباشرة | الأنشطة ذات الحجوزات المتفاوتة | الرسوم ترتفع مع إيراداتك |
 | عرض سعر مخصص | يُسعّر حسب محفظتك بعد التواصل مع المبيعات | تذكر Guesty أن باقة Guesty Pro تُسعّر حسب عدد الإعلانات، وباقة المؤسسات في أكسيز مصممة حسب المحفظة | المحافظ الكبيرة والشركات | الإعداد ومدة العقد والإضافات داخل العرض |
 
 لا يوجد نموذج أفضل في كل الحالات. فالتسعير لكل وحدة عادل لعدد قليل من الشقق المتفرقة، لكنه يتراكم بسرعة في مبنى سكني كبير. والتسعير حسب عدد العقارات يناسب المباني ذات الوحدات الكثيرة لأن عدد الوحدات لا يغير السعر. ونموذج العمولة سهل في البداية، لكنه قد يكلف في الشهر المزدحم أكثر من رسوم ثابتة.
@@ -214,7 +214,7 @@ See what the Accez property management solution includes on the [property manage
 
 ### باقات 3eesh.life
 
-هذه الباقات كما تظهر في [صفحة أسعار 3eesh.life](/ar/pricing/service-providers/). كل باقة تشمل صفحة في السوق. ولا رسوم منصة على الحجوزات المباشرة، وتُطبق الرسوم مرة واحدة على أول حجز لعميل جديد من السوق.
+هذه الباقات كما تظهر في [صفحة أسعار 3eesh.life](/ar/pricing/3eesh-life/). كل باقة تشمل صفحة في السوق. ولا رسوم منصة على الحجوزات المباشرة، وتُطبق الرسوم مرة واحدة على أول حجز لعميل جديد من السوق.
 
 | الباقة | السعر | ما تتضمنه الباقة |
 |---|---|---|
