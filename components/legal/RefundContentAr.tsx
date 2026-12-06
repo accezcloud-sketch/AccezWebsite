@@ -6,6 +6,8 @@ const EFFECTIVE = '٢٥ أغسطس ٢٠٢٦'
 
 export default function RefundContentAr({ audience }: { audience: AudienceView }) {
   const { S, Only, SectionNo, DocLink } = legalDocumentParts(REFUND_SECTIONS, audience, 'ar')
+  /** المنتج الذي يستخدمه القارئ: 3eesh.life في نسختها، وأكسيز في غيرها. */
+  const brand = audience === 'sp' ? '3eesh.life' : 'أكسيز'
   return (
     <LegalLayout
       locale="ar"
@@ -19,7 +21,7 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
     >
       <LegalCallout title="الأمر الأهم الذي ينبغي فهمه أولًا">
         <p>
-          تعالج أكسيز المدفوعات، لكنها <strong>ليست البائع</strong> لما حجزته. وتوضح هذه
+          تعالج {brand} المدفوعات، لكنها <strong>ليست البائع</strong> لما حجزته. وتوضح هذه
           السياسة كيفية معالجة الاسترداد والرسوم.
         </p>
       </LegalCallout>
@@ -53,8 +55,8 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
             head={['ما الذي دُفع مقابله', 'من يحدد الشروط', 'التفاصيل']}
             rows={[
               [
-                <strong key="c">اشتراك في أكسيز</strong>,
-                'أكسيز',
+                <strong key="c">اشتراك في 3eesh.life</strong>,
+                '3eesh.life',
                 <>غير قابل للاسترداد؛ ويستمر الوصول حتى نهاية المدة (البند <SectionNo to="subscriptions" />)</>,
               ],
             ]}
@@ -71,9 +73,9 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
           وتتيح لك المنصة ضبط تلك السياسة كما تشاء، بما في ذلك جدول يتغير بحسب مدة الإشعار التي
           يمنحها النزيل قبل تسجيل الوصول. وما تضبطه أنت هو ما يسري.
         </p>
-        <LegalCallout tone="warning" title="أكسيز لا تفرض سياسة إلغاء">
+        <LegalCallout tone="warning" title={`${brand} لا تفرض سياسة إلغاء`}>
           <p>
-            لا تحدد أكسيز سياسة الإلغاء. فالشروط التي تسري على الحجز هي الشروط التي ضبطتها أنت لتلك
+            لا تحدد {brand} سياسة الإلغاء. فالشروط التي تسري على الحجز هي الشروط التي ضبطتها أنت لتلك
             الوحدة وعُرضت على النزيل قبل تأكيده.
           </p>
         </LegalCallout>
@@ -110,7 +112,7 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
         </Only>
       </S>
 
-      <S id="subscriptions" title="رسوم اشتراك أكسيز">
+      <S id="subscriptions" title={`رسوم اشتراك ${brand}`}>
         <p>
           تُفوتر رسوم الاشتراك مقدمًا وهي <strong>غير قابلة للاسترداد</strong>، بما في ذلك المدد
           الجزئية والمدد غير المستخدمة بعد الإلغاء.
@@ -190,7 +192,7 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
             head={['من', 'كيف يُعالَج الاسترداد']}
             rows={[
               [
-                'أنت، بصفتك مشتركًا في أكسيز',
+                'أنت، بصفتك مشتركًا في 3eesh.life',
                 <>تواصل عبر <a key="f" href="/ar/support/">نموذج الدعم</a> مع ذكر مرجع الفاتورة.</>,
               ],
             ]}
@@ -249,8 +251,8 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
           فمعظم المسائل تُحلّ بهذه الطريقة أسرع بكثير من نزاع بنكي قد يستغرق أسابيع أو أشهرًا.
         </p>
         <p>
-          وإذا رفعت نزاعًا لدى بنكك، يُخصم المبلغ المتنازع عليه وأي رسم نزاع من أكسيز، ونستردهما من
-          الجهة التي استلمت المبلغ. ويجوز لأكسيز ولتلك الجهة تقديم الأدلة إلى شبكة البطاقات، بما في ذلك
+          وإذا رفعت نزاعًا لدى بنكك، يُخصم المبلغ المتنازع عليه وأي رسم نزاع من {brand}، ونستردهما من
+          الجهة التي استلمت المبلغ. ويجوز {audience === 'sp' ? 'لـ3eesh.life' : 'لأكسيز'} ولتلك الجهة تقديم الأدلة إلى شبكة البطاقات، بما في ذلك
           سجلات الحجز والرسائل وتاريخ الإلغاء.
         </p>
         <p>
@@ -266,7 +268,7 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
           المشتري والبائع.
         </p>
         <p>
-          ولا تحتفظ أكسيز بأموال البيع ولا تحوّلها ولا تستردها. ويخضع أي استرداد لمدفوعات البيع لعقد
+          ولا تحتفظ {brand} بأموال البيع ولا تحوّلها ولا تستردها. ويخضع أي استرداد لمدفوعات البيع لعقد
           البيع بين الطرفين وللأنظمة السعودية المطبقة، بما في ذلك أي أحكام تتعلق برسوم التصرفات
           العقارية والضرائب. فتواصل مع البائع أو الوسيط لا معنا.
         </p>

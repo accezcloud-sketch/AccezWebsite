@@ -40,6 +40,7 @@ export default function MobileNavGroup({ name, label, sections, onNavigate }: { 
                     key={link.href + link.label}
                     href={link.href}
                     {...(link.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                    data-intent={link.intent}
                     onClick={onNavigate}
                     aria-current={link.current ? 'page' : undefined}
                     className={`block text-sm py-2 transition-colors hover:text-strong ${link.current ? 'text-strong font-semibold' : 'text-muted'}`}

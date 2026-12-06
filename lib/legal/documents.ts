@@ -95,17 +95,30 @@ export function legalChooserMetadata(key: LegalDocKey, locale: Locale): Metadata
   return staticPageMetadata({ route: key, locale, title: doc.title[locale], description: doc.summary[locale] })
 }
 
-/** "Terms of Service for property managers" / "شروط الخدمة لمديري العقارات". */
+/** A solution whose name is a brand (3eesh.life), written the same in both languages. */
+const brandOf = (solution: PlatformSolution): string | undefined => (solution.name.en === solution.name.ar ? solution.name.en : undefined)
+
+/**
+ * "Terms of Service for property managers" / "شروط الخدمة لمديري العقارات";
+ * for a branded solution, "3eesh.life Terms of Service" / "شروط الخدمة في 3eesh.life".
+ */
 export function legalVersionTitle(key: LegalDocKey, solution: PlatformSolution, locale: Locale): string {
+  const title = legalDocument(key).title[locale]
+  const brand = brandOf(solution)
+  if (brand) return locale === 'ar' ? `${title} في ${brand}` : `${brand} ${title}`
   const audience = locale === 'ar' ? solution.audience.ar : solution.audience.en.replace(/^For /, 'for ')
-  return `${legalDocument(key).title[locale]} ${audience}`
+  return `${title} ${audience}`
 }
 
 export function legalVersionMetadata(key: LegalDocKey, solution: PlatformSolution, locale: Locale): Metadata {
+  const brand = brandOf(solution)
+  const summary = legalDocument(key).summary[locale]
   return staticPageMetadata({
     route: legalHref(key, solution),
     locale,
     title: legalVersionTitle(key, solution, locale),
-    description: `${legalDocument(key).summary[locale]} ${solution.audience[locale]}.`,
+    description: brand
+      ? summary.replace(/لأكسيز/g, `لـ${brand}`).replace(/Accez/g, brand)
+      : `${summary} ${solution.audience[locale]}.`,
   })
 }

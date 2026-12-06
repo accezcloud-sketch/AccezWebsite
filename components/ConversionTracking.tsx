@@ -16,6 +16,8 @@ export default function ConversionTracking() {
     const onClick = (e: MouseEvent) => {
       const link = (e.target as Element | null)?.closest?.('a[href]') as HTMLAnchorElement | null
       if (!link) return
+      // A portal login (3eesh.life signs in and signs up on one page) is not a sign-up.
+      if (link.dataset.intent === 'sign-in') return
       const hit = classifyClick(link.href)
       if (hit) trackEvent(hit.event, { ...hit.params, page_path: window.location.pathname })
     }

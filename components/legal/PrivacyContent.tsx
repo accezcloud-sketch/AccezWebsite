@@ -6,6 +6,8 @@ const EFFECTIVE = '25 August 2026'
 
 export default function PrivacyContent({ audience }: { audience: AudienceView }) {
   const { S, Only } = legalDocumentParts(PRIVACY_SECTIONS, audience, 'en')
+  /** The product the reader uses: 3eesh.life in its own version, Accez otherwise. */
+  const brand = audience === 'sp' ? '3eesh.life' : 'Accez'
   return (
     <LegalLayout
       locale="en"
@@ -29,17 +31,17 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
 
       <S id="scope" title="Who we are and what this covers">
         <p>
-          Accez is operated by <strong>Cloud Valley LLC</strong>, commercial registration{' '}
+          {brand} is operated by <strong>Cloud Valley LLC</strong>, commercial registration{' '}
           <strong>1010637845</strong>, Riyadh, Kingdom of Saudi Arabia.
         </p>
         <p>
-          This policy covers personal data processed through the Accez website, platform, portals
+          This policy covers personal data processed through the {brand} website, platform, portals
           and mobile applications. It is written to meet the
           requirements of the <strong>Saudi Personal Data Protection Law</strong> (Royal Decree
           M/19, as amended) and its Implementing Regulations.
         </p>
         <p>
-          It does not cover the separate privacy practices of businesses that use Accez, or of
+          It does not cover the separate privacy practices of businesses that use {brand}, or of
           third-party services we link to.
         </p>
       </S>
@@ -49,7 +51,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
         <p>
           Name, email address, phone number, password (stored only in hashed form), profile photo,
           job title and role, and account status. Depending on the account
-          type and what the business using Accez requires, this can also include date of birth,
+          type and what the business using {brand} requires, this can also include date of birth,
           gender, nationality, national identity or residency number, and address.
         </p>
 
@@ -90,7 +92,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
         <LegalCallout title="We never see or store card numbers">
           <p>
             Card details are entered into fields hosted by Stripe and go straight to Stripe. Card
-            numbers, expiry dates and security codes do not pass through or rest on Accez servers.
+            numbers, expiry dates and security codes do not pass through or rest on {brand} servers.
           </p>
         </LegalCallout>
 
@@ -218,7 +220,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
           using the platform, though some features may be less useful.
         </p>
         <p>
-          Where a business using Accez has made a field mandatory in its own workflow, that is that
+          Where a business using {brand} has made a field mandatory in its own workflow, that is that
           business&apos;s decision, and you should ask them why it is needed.
         </p>
       </S>
@@ -243,7 +245,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
 
         <h3>Vendors that process data for us</h3>
         <p>
-          These are our own suppliers, not other businesses using Accez. Each is contracted to
+          These are our own suppliers, not other businesses using {brand}. Each is contracted to
           process data only on our instructions and to protect it.
         </p>
         <Only for="pm">
@@ -334,7 +336,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
             Saudi tax and commercial law.
           </li>
           <li>
-            <strong>Data uploaded by a business using Accez</strong>: for as long as that business
+            <strong>Data uploaded by a business using {brand}</strong>: for as long as that business
             instructs us to keep it, and then in accordance with its instructions.
           </li>
           <li>
@@ -377,7 +379,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
         </ul>
         <p>
           Some rights have limits. We may need to keep data to comply with a legal obligation, to
-          establish or defend a legal claim, or where a business using Accez has its own retention
+          establish or defend a legal claim, or where a business using {brand} has its own retention
           obligation.
         </p>
         <LegalCallout title="How long we take">
@@ -442,14 +444,14 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
           likely risks, what we have done, and what you can do to protect yourself.
         </p>
         <p>
-          Where we process data on behalf of a business using Accez, we notify that business without
+          Where we process data on behalf of a business using {brand}, we notify that business without
           undue delay so it can meet its own obligations.
         </p>
       </S>
 
       <S id="capacity" title="Children and people without full legal capacity">
         <p>
-          Accez is a business platform and is not directed at children. We do not knowingly create
+          {brand} is a business platform and is not directed at children. We do not knowingly create
           accounts for people who lack full legal capacity to consent.
         </p>
         <Only for="pm">
@@ -492,7 +494,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
 
       <S id="customers" title="If your data was uploaded by a business">
         <p>
-          If a business using Accez put your data into the platform, the
+          If a business using {brand} put your data into the platform, the
           business you deal with decided to collect your data and decided why. In law they are the
           controller and we are the processor acting on their instructions.
         </p>

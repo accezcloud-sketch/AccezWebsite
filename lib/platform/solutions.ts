@@ -82,7 +82,7 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     key: 'service-providers',
     name: { en: '3eesh.life', ar: '3eesh.life' },
     audience: { en: 'For salons, barbers, spas and trainers', ar: 'للصالونات والحلاقين والسبا والمدربين' },
-    role: { en: '3eesh.life business', ar: 'نشاط على 3eesh.life' },
+    role: { en: '3eesh.life partner', ar: 'شريك 3eesh.life' },
     roleSummary: { en: 'Manage your listing and bookings', ar: 'إدارة صفحتك وحجوزاتك' },
     summary: {
       en: 'List your business on the 3eesh.life marketplace, publish your services and prices, and take bookings from your own clients and new customers.',

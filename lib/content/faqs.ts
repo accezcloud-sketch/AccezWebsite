@@ -37,7 +37,7 @@ export const FAQS: FaqItem[] = [
     answer:
       'Accez.cloud is one platform with two solutions. Property management runs the whole operation for property managers, landlords and serviced apartment operators: reservations synced with Airbnb, Booking.com and Expedia, rent, work orders, owners and payouts, and sales. 3eesh.life lets barbers, salons, spas, coaches and personal trainers list their business and take bookings from their own clients and new customers. The two solutions are separate account types.',
     answerAr:
-      'Accez.cloud منصة واحدة بحلّين. إدارة العقارات تدير العملية بالكامل لمديري العقارات والملاك ومشغّلي الشقق المخدومة: حجوزات متزامنة مع Airbnb وBooking.com وExpedia، والإيجارات، وأوامر العمل، والملاك والمدفوعات، والمبيعات. و3eesh.life يتيح للحلاقين والصالونات والسبا والمدربين الشخصيين إدراج نشاطهم واستقبال الحجوزات من عملائهم ومن عملاء جدد. والحلّان نوعا حساب منفصلان.',
+      'Accez.cloud منصة واحدة بحلّين. إدارة العقارات تدير العملية بالكامل لمديري العقارات والملاك ومشغّلي الشقق المخدومة: حجوزات متزامنة مع Airbnb وBooking.com وExpedia، والإيجارات، وأوامر العمل، والملاك والمدفوعات، والمبيعات. و3eesh.life تتيح للحلاقين والصالونات والسبا والمدربين الشخصيين إدراج نشاطهم واستقبال الحجوزات من عملائهم ومن عملاء جدد. والحلّان نوعا حساب منفصلان.',
   },
   {
     category: 'pricingBilling',
@@ -62,9 +62,9 @@ export const FAQS: FaqItem[] = [
     question: 'Who can join 3eesh.life?',
     questionAr: 'من يمكنه الانضمام إلى 3eesh.life؟',
     answer:
-      'Any independent business, not only property related trades. Barbers and salons, spas and wellness studios, and coaches and personal trainers can all list on the 3eesh.life marketplace. A 3eesh.life business account is completely separate from an Accez property manager account.',
+      'Any independent appointment business. Barbers and salons, spas and wellness studios, and coaches and personal trainers can all list on the 3eesh.life marketplace. A 3eesh.life business account is completely separate from an Accez property manager account.',
     answerAr:
-      'أي نشاط تجاري مستقل، وليس فقط المهن المرتبطة بالعقارات. الحلاقون والصالونات، والمنتجعات الصحية، والمدربون الشخصيون، جميعهم يمكنهم الظهور في سوق 3eesh.life. وحساب النشاط على 3eesh.life مستقل تمامًا عن حساب مدير العقارات في أكسيز.',
+      'أي نشاط مستقل يعمل بالمواعيد. الحلاقون والصالونات، والمنتجعات الصحية، والمدربون الشخصيون، جميعهم يمكنهم الظهور في سوق 3eesh.life. وحساب النشاط على 3eesh.life مستقل تمامًا عن حساب مدير العقارات في أكسيز.',
   },
   {
     category: 'serviceMarketplace',

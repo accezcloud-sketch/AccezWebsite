@@ -119,6 +119,7 @@ export default function NavDropdown({ name, label, sections, align = 'start', tr
                       key={link.href + link.label}
                       href={link.href}
                       {...(link.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                      data-intent={link.intent}
                       onClick={() => setOpen(false)}
                       aria-current={link.current ? 'page' : undefined}
                       className={`nav-item block rounded-xl px-3 py-2.5${link.current ? ' is-current' : ''}`}

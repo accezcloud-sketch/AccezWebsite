@@ -6,6 +6,8 @@ const EFFECTIVE = '25 August 2026'
 
 export default function RefundContent({ audience }: { audience: AudienceView }) {
   const { S, Only, SectionNo, DocLink } = legalDocumentParts(REFUND_SECTIONS, audience, 'en')
+  /** The product the reader uses: 3eesh.life in its own version, Accez otherwise. */
+  const brand = audience === 'sp' ? '3eesh.life' : 'Accez'
   return (
     <LegalLayout
       locale="en"
@@ -19,7 +21,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
     >
       <LegalCallout title="The one thing to understand first">
         <p>
-          Accez processes payments, but Accez is <strong>not the seller</strong> of what was
+          {brand} processes payments, but {brand} is <strong>not the seller</strong> of what was
           booked. This policy explains how refunds and fees are handled.
         </p>
       </LegalCallout>
@@ -52,8 +54,8 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
             head={['What was paid for', 'Who sets the terms', 'Details']}
             rows={[
               [
-                <strong key="c">An Accez subscription</strong>,
-                'Accez',
+                <strong key="c">A 3eesh.life subscription</strong>,
+                '3eesh.life',
                 <>Non-refundable; access continues to period end (section <SectionNo to="subscriptions" />)</>,
               ],
             ]}
@@ -71,9 +73,9 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           The platform lets you set that policy however you choose, including a scale that varies
           with how much notice the guest gives before check-in. Whatever you set is what applies.
         </p>
-        <LegalCallout tone="warning" title="Accez does not impose a cancellation policy">
+        <LegalCallout tone="warning" title={`${brand} does not impose a cancellation policy`}>
           <p>
-            Accez does not set the cancellation policy. The terms that apply to a booking are the
+            {brand} does not set the cancellation policy. The terms that apply to a booking are the
             terms you set for that unit and that were shown to the guest before they confirmed.
           </p>
         </LegalCallout>
@@ -113,7 +115,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         </Only>
       </S>
 
-      <S id="subscriptions" title="Accez subscription fees">
+      <S id="subscriptions" title={`${brand} subscription fees`}>
         <p>
           Subscription fees are billed in advance and are <strong>non-refundable</strong>, including
           for partial periods and for periods left unused after a cancellation.
@@ -200,7 +202,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
             head={['Who', 'How a refund is handled']}
             rows={[
               [
-                'You, as an Accez subscriber',
+                'You, as a 3eesh.life subscriber',
                 <>Contact us through <a key="f" href="/support/">our support form</a> with your invoice reference.</>,
               ],
             ]}
@@ -264,8 +266,8 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         </p>
         <p>
           If you do raise a dispute with your bank, the disputed amount and any dispute fee are
-          debited from Accez, and we recover them from the business that received the payment. Both
-          Accez and that business may submit evidence to the card network, including booking
+          debited from {brand}, and we recover them from the business that received the payment. Both
+          {brand} and that business may submit evidence to the card network, including booking
           records, messages and cancellation history.
         </p>
         <p>
@@ -282,7 +284,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           <strong>outside</strong> it, directly between buyer and seller.
         </p>
         <p>
-          Accez does not hold, transfer or refund sale funds. Any refund of a sale payment is
+          {brand} does not hold, transfer or refund sale funds. Any refund of a sale payment is
           governed by the sale contract between the parties and by applicable Saudi law, including
           any rules on registration fees and taxes. Contact the seller or the brokerage, not us.
         </p>

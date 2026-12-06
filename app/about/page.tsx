@@ -8,7 +8,7 @@ import RelatedPosts from '@/components/blog/RelatedPosts'
 export const metadata: Metadata = {
   title: 'About Accez, one platform with two solutions',
   description:
-    'Accez is one platform with two solutions, built in Riyadh by Cloud Valley LLC: Accez property management software and 3eesh.life, booking software for salons, barbers and spas.',
+    'Built in Riyadh by Cloud Valley LLC: Accez property management software, and 3eesh.life, booking software for salons, barbers and spas.',
   alternates: alternatesFor('about', 'en'),
   openGraph: {
     title: 'About Accez',

@@ -227,7 +227,7 @@ See how [3eesh.life](/solutions/service-providers/) keeps this in one place.
 
 ## تتبع وإدارة المواعيد مع 3eesh.life
 
-يقدم 3eesh.life حلولاً لمساعدة الصالونات ومحلات الحلاقة على إدارة حجوزاتهم وتقليل حالات الغياب.
+تقدم 3eesh.life حلولاً لمساعدة الصالونات ومحلات الحلاقة على إدارة حجوزاتهم وتقليل حالات الغياب.
 
 ### تبسيط المواعيد وسجلات العملاء في 3eesh.life
 
@@ -263,4 +263,4 @@ See how [3eesh.life](/solutions/service-providers/) keeps this in one place.
 
 *هذه المقالة هي معلومات عامة للصالونات والأنشطة الخدمية وليست نصيحة قانونية أو ضريبية أو مالية. تأكد من التفاصيل مع محترف مؤهل.*
 
-شاهد كيف يبقي [3eesh.life](/ar/solutions/service-providers/) هذا في مكان واحد.
+شاهد كيف تبقي [3eesh.life](/ar/solutions/service-providers/) هذا في مكان واحد.

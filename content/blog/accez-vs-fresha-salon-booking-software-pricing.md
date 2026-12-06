@@ -3,9 +3,9 @@ title: "3eesh.life vs Fresha: Salon Booking Software Pricing Compared"
 titleAr: "3eesh.life أم فريشا: مقارنة أسعار برامج حجز الصالونات"
 metaTitle: "3eesh.life vs Fresha: Salon Booking Software Pricing"
 metaTitleAr: "3eesh.life أم فريشا: مقارنة أسعار برامج حجز الصالونات"
-metaDescription: "Fresha charges per team member and 20% once on new marketplace clients. 3eesh.life has no seat fee and charges new marketplace clients 5% or 3.5% once."
-metaDescriptionAr: "تحاسب فريشا على كل موظف و20% مرة واحدة على العميل الجديد من السوق، و3eesh.life بلا رسوم مقاعد وتأخذ 5% أو 3.5% مرة واحدة على العميل الجديد."
-primaryKeyword: "3eesh.life vs fresha"
+metaDescription: "Fresha charges per team member and 20% of a new marketplace client's first booking. 3eesh.life has no seat fee and takes 5% or 3.5% of that booking."
+metaDescriptionAr: "تحاسب فريشا على كل موظف و20% من أول حجز لعميل جديد من السوق، أما 3eesh.life فبلا رسوم مقاعد وتأخذ 5% أو 3.5% من أول حجز لعميل جديد من السوق."
+primaryKeyword: "fresha alternative"
 excerpt: "Fresha charges a monthly fee per bookable team member and a one time 20% fee on a new client's first marketplace booking. 3eesh.life has no per seat charge and takes 5% or 3.5% of a new client's first marketplace booking. Neither charges for direct bookings. Here is how the two compare for a salon in Saudi Arabia."
 excerptAr: "تحاسب فريشا برسوم شهرية لكل موظف يستقبل الحجوزات ورسوم 20% لمرة واحدة على أول حجز لعميل جديد من السوق. أما 3eesh.life فبلا رسوم لكل موظف وتأخذ 5% أو 3.5% من أول حجز لعميل جديد من السوق. ولا تفرض أي منهما رسومًا على الحجوزات المباشرة. إليك المقارنة لصالون في السعودية."
 date: "2026-11-26"
@@ -255,7 +255,7 @@ See how [3eesh.life](/solutions/service-providers/) runs bookings, your team and
 
 ### هل 3eesh.life أرخص من فريشا؟
 
-نعم، في أمثلتنا الثلاثة كلها. ف3eesh.life بلا رسوم لكل موظف وبلا رسوم على الحجوزات المباشرة، وعلى أول حجز لعميل جديد من السوق تأخذ 5% أو 3.5% بينما تأخذ فريشا 20%. وبأسعار فريشا الأمريكية، يتراوح التوفير مع 3eesh.life في أمثلتنا بين نحو 281 و859 ريالًا شهريًا.
+نعم، في أمثلتنا الثلاثة كلها. فمنصة 3eesh.life بلا رسوم لكل موظف وبلا رسوم على الحجوزات المباشرة، وعلى أول حجز لعميل جديد من السوق تأخذ 5% أو 3.5% بينما تأخذ فريشا 20%. وبأسعار فريشا الأمريكية، يتراوح التوفير مع 3eesh.life في أمثلتنا بين نحو 281 و859 ريالًا شهريًا.
 
 ### هل تفرض فريشا رسومًا على الحجوزات اللاحقة للعميل؟
 
@@ -279,4 +279,4 @@ See how [3eesh.life](/solutions/service-providers/) runs bookings, your team and
 
 *فريشا علامة تجارية مملوكة لأصحابها، و3eesh.life غير مرتبطة بفريشا. وقد تتغير أسعار فريشا.*
 
-اكتشف كيف يجمع [3eesh.life](/ar/solutions/service-providers/) الحجوزات وفريقك وعملاءك في مكان واحد.
+اكتشف كيف تجمع [3eesh.life](/ar/solutions/service-providers/) الحجوزات وفريقك وعملاءك في مكان واحد.

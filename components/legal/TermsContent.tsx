@@ -6,6 +6,8 @@ const EFFECTIVE = '25 August 2026'
 
 export default function TermsContent({ audience }: { audience: AudienceView }) {
   const { S, Only, SectionNo, DocLink } = legalDocumentParts(TERMS_SECTIONS, audience, 'en')
+  /** The product the reader uses: 3eesh.life in its own version, Accez otherwise. */
+  const brand = audience === 'sp' ? '3eesh.life' : 'Accez'
   return (
     <LegalLayout
       locale="en"
@@ -30,8 +32,8 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
 
       <S id="about" title="Who we are and what this covers">
         <p>
-          Accez is operated by <strong>Cloud Valley LLC</strong>{' '}
-          (&ldquo;Accez&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), a company registered in the
+          {brand} is operated by <strong>Cloud Valley LLC</strong>{' '}
+          (&ldquo;{brand}&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), a company registered in the
           Kingdom of Saudi Arabia under commercial registration number{' '}
           <strong>1010637845</strong>.
         </p>
@@ -53,7 +55,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </p>
       </S>
 
-      <S id="venue" title="What Accez does and does not do">
+      <S id="venue" title={`What ${brand} does and does not do`}>
         <Only for="pm">
           <p>
             Accez provides software. You run your business with it; we do not run it for you. That
@@ -62,7 +64,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </Only>
         <Only for="sp">
           <p>
-            Accez provides software and a place for others to transact. That distinction matters, and
+            3eesh.life provides software and a place for others to transact. That distinction matters, and
             this section states it plainly rather than leaving it to be inferred.
           </p>
         </Only>
@@ -143,10 +145,9 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </p>
         <Only for="sp">
           <p>
-            <strong>3eesh.life plan tiers.</strong> Listings run on tiers: a free tier
-            and paid tiers. The tiers available to you, their prices and what each includes are shown
-            in the plan picker when you set up your business and in your billing page afterwards.
-            Some features are limited on the free and entry tiers. Choosing a paid plan takes you to
+            <strong>3eesh.life plans.</strong> Listings run on two plans: Free and Growth. Their
+            prices and what each includes are shown in the plan picker when you set up your business
+            and in your billing page afterwards. Some features are limited on the Free plan. Choosing Growth takes you to
             the payment processor&apos;s checkout.
           </p>
           <LegalCallout tone="warning" title="The free tier costs a commission instead of a fee">
@@ -215,16 +216,16 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           connected account independently of us.
         </p>
         <p>
-          <strong>Card details are never held by Accez.</strong> Card data is entered directly into
+          <strong>Card details are never held by {brand}.</strong> Card data is entered directly into
           Stripe&apos;s hosted fields and does not reach our servers. We store only Stripe
           references, never a card number.
         </p>
         <LegalCallout title="Who the merchant of record is">
           <p>
             For payments taken through the platform, the charge is created on the{' '}
-            <strong>Accez platform account</strong> and the relevant share is then transferred to
-            your connected account. This means Accez is the settlement merchant, and refunds and
-            card disputes are debited from the Accez account in the first instance.
+            <strong>{brand} platform account</strong> and the relevant share is then transferred to
+            your connected account. This means {brand} is the settlement merchant, and refunds and
+            card disputes are debited from the {brand} account in the first instance.
           </p>
           <p>
             That is a mechanical fact about how funds move. It does{' '}
@@ -238,8 +239,9 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
 
       <S id="fees" title="Platform fees">
         <p>
-          We charge a platform fee on transactions processed through the platform, in addition to
-          any subscription fee. Fees are deducted at the time the transaction is processed, before
+          {audience === 'sp'
+            ? 'We charge a platform fee only on the first booking each new client makes with you through the 3eesh.life marketplace, as set out below. Direct bookings and later bookings from the same client carry no platform fee.'
+            : 'We charge a platform fee on transactions processed through the platform, in addition to any subscription fee.'} Fees are deducted at the time the transaction is processed, before
           funds reach you.
         </p>
         <Only for="pm">
@@ -263,7 +265,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             rows={[
               [
                 'Marketplace bookings',
-                'A commission on the first booking each new client makes with you through the marketplace: 5% on the Free plan and 3.5% on the Growth plan. Direct bookings and later bookings from the same client carry no commission. The fee for your account is shown in your 3eesh.life dashboard.',
+                'A commission on the first booking each new client makes with you through the marketplace: 5% on the Free plan and 3.5% on the Growth plan. Direct bookings and later bookings from the same client carry no commission.',
               ],
             ]}
             caption="The fee applicable to your account is shown in your 3eesh.life dashboard. We may agree different rates with individual businesses."
@@ -363,7 +365,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </Only>
         <p>
           <strong>Chargebacks.</strong> If a customer disputes a card payment, the disputed amount
-          and any dispute fee are debited from the Accez platform account, and we are entitled to
+          and any dispute fee are debited from the {brand} platform account, and we are entitled to
           recover the full amount from you. You agree to cooperate promptly in contesting disputes,
           including providing evidence within the deadlines the card networks set. Excessive
           chargebacks may result in suspension.
@@ -515,7 +517,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           </Only>
           <li>
             for account, billing, security and product-improvement data, and for data relating to
-            people who deal with Accez directly, <strong>we</strong> determine the purposes; and
+            people who deal with {brand} directly, <strong>we</strong> determine the purposes; and
           </li>
           <li>
             we do not intend to act as joint controllers with you; each of us is responsible for

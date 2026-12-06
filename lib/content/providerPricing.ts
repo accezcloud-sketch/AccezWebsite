@@ -35,7 +35,7 @@ export const PROVIDER_PRICING_COPY = {
         name: 'Growth',
         price: 'SAR 185',
         platformFee: '3.5%',
-        tagline: 'Unlimited staff and services.',
+        tagline: 'For growing teams.',
         cta: 'Choose Growth',
         highlight: true,
         features: [
@@ -79,7 +79,7 @@ export const PROVIDER_PRICING_COPY = {
         name: 'النمو',
         price: '185 ريال',
         platformFee: '3.5%',
-        tagline: 'موظفون وخدمات بلا حدود.',
+        tagline: 'للفرق التي تنمو.',
         cta: 'اختر النمو',
         highlight: true,
         features: [

@@ -92,7 +92,7 @@ export default function Header() {
 
   // Sign in: each solution has its own portal, so the menu names the role.
   const signInSections: NavSection[] = [
-    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.role[language], description: s.roleSummary[language], href: s.loginUrl, external: true })) },
+    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.role[language], description: s.roleSummary[language], href: s.loginUrl, external: true, intent: 'sign-in' as const })) },
   ]
 
   // Before scrolling, on a photo, the header is white text on the photo.
@@ -206,7 +206,7 @@ export default function Header() {
                   <div className="mt-3 pt-3 flex flex-col gap-1" style={{ borderTop: '1px solid var(--border)' }}>
                     <p className="text-xs pb-1 text-muted">{t.header.signIn}</p>
                     {PLATFORM_SOLUTIONS.map((s) => (
-                      <a key={s.key} href={s.loginUrl} target="_blank" rel="noopener noreferrer" onClick={closeMobile} className="text-soft hover:text-strong font-medium transition-colors duration-200 py-2">
+                      <a key={s.key} href={s.loginUrl} target="_blank" rel="noopener noreferrer" data-intent="sign-in" onClick={closeMobile} className="text-soft hover:text-strong font-medium transition-colors duration-200 py-2">
                         {s.role[language]}
                       </a>
                     ))}

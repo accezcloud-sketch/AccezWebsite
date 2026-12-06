@@ -40,7 +40,8 @@ export function productCta(key: ProductCtaKey, locale: Locale): ProductCtaConten
     return {
       route: sp.href,
       eyebrow: sp.name[locale],
-      title: sp.pageTitle[locale],
+      // The box already shows the brand as its eyebrow: drop it from the title.
+      title: sp.pageTitle[locale].replace(/^3eesh\.life:\s*/, ''),
       description: sp.pageDescription[locale],
       ...shared,
       providerSignUp: sp.primaryAction.label[locale],

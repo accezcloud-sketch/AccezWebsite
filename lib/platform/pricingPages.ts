@@ -28,7 +28,11 @@ export function solutionPricingMetadata(solution: PlatformSolution, locale: Loca
   return staticPageMetadata({
     route: solution.pricingHref,
     locale,
-    title: ar ? `الأسعار ${solution.audience.ar}` : `Pricing ${solution.audience.en.replace(/^For /, 'for ')}`,
+    // A branded solution (3eesh.life, same name in both languages) leads with its brand.
+    title:
+      solution.name.en === solution.name.ar
+        ? ar ? `أسعار ${solution.name.ar} للصالونات والحلاقين` : `${solution.name.en} Pricing: Plans for Salons and Barbers`
+        : ar ? `الأسعار ${solution.audience.ar}` : `Pricing ${solution.audience.en.replace(/^For /, 'for ')}`,
     description: solution.pricingDescription[locale],
   })
 }
