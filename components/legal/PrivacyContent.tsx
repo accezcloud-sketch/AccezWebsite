@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { PRIVACY_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '7 November 2026'
+const LAST_UPDATED = '6 December 2026'
 const EFFECTIVE = '25 August 2026'
 
 export default function PrivacyContent({ audience }: { audience: AudienceView }) {
@@ -10,7 +10,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
     <LegalLayout
       locale="en"
       title="Privacy Policy"
-      subtitle={audience === 'pm' ? 'How Cloud Valley LLC collects, uses, shares and protects personal data in the Accez property management platform, and the rights you have under the Saudi Personal Data Protection Law.' : 'How Cloud Valley LLC collects, uses, shares and protects personal data in the Accez service marketplace, and the rights you have under the Saudi Personal Data Protection Law.'}
+      subtitle={audience === 'pm' ? 'How Cloud Valley LLC collects, uses, shares and protects personal data in the Accez property management platform, and the rights you have under the Saudi Personal Data Protection Law.' : 'How Cloud Valley LLC collects, uses, shares and protects personal data in 3eesh.life, the booking platform and marketplace for service businesses, and the rights you have under the Saudi Personal Data Protection Law.'}
       lastUpdated={LAST_UPDATED}
       effectiveDate={EFFECTIVE}
       doc="privacy"
@@ -139,7 +139,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
             resident, tenant, owner or staff member. In that case we receive your data from them.
           </Only>
           <Only for="sp" as="li">
-            <strong>From a business using Accez</strong>: a service provider may add you as a
+            <strong>From a business using 3eesh.life</strong>: a business may add you as a
             customer or a staff member. In that case we receive your data from them.
           </Only>
           <Only for="pm" as="li">
@@ -182,8 +182,8 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
             head={['Purpose', 'Legal basis']}
             rows={[
               ['Creating and administering your account', 'Performance of a contract with you'],
-              ['Publishing your listing on the marketplace so customers can find and book you', 'Performance of a contract'],
-              ['Running the provider portal: services, calendar, availability, staff and bookings', 'Performance of a contract'],
+              ['Publishing your listing on the 3eesh.life marketplace so customers can find and book you', 'Performance of a contract'],
+              ['Running the 3eesh.life partner portal: services, calendar, availability, staff and bookings', 'Performance of a contract'],
               ['Processing payments, payouts, commission, refunds and disputes', 'Performance of a contract; legal obligation'],
               ['Sending service messages: booking confirmations, reminders, alerts', 'Performance of a contract'],
               ['Support and troubleshooting', 'Performance of a contract; legitimate interest'],
@@ -236,7 +236,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
         <Only for="sp">
           <h3>The business you are dealing with</h3>
           <p>
-            If you are a customer who booked a service, your data is visible to the provider you
+            If you are a customer who booked a service, your data is visible to the business you
             booked with. That is the point of the marketplace.
           </p>
         </Only>

@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { PRIVACY_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '٧ نوفمبر ٢٠٢٦'
+const LAST_UPDATED = '٦ ديسمبر ٢٠٢٦'
 const EFFECTIVE = '٢٥ أغسطس ٢٠٢٦'
 
 export default function PrivacyContentAr({ audience }: { audience: AudienceView }) {
@@ -10,7 +10,7 @@ export default function PrivacyContentAr({ audience }: { audience: AudienceView 
     <LegalLayout
       locale="ar"
       title="سياسة الخصوصية"
-      subtitle={audience === 'pm' ? 'كيف تجمع شركة كلاود فالي البيانات الشخصية في منصة أكسيز لإدارة العقارات وتستخدمها وتشاركها وتحميها، وما هي حقوقك بموجب نظام حماية البيانات الشخصية السعودي.' : 'كيف تجمع شركة كلاود فالي البيانات الشخصية في سوق خدمات أكسيز وتستخدمها وتشاركها وتحميها، وما هي حقوقك بموجب نظام حماية البيانات الشخصية السعودي.'}
+      subtitle={audience === 'pm' ? 'كيف تجمع شركة كلاود فالي البيانات الشخصية في منصة أكسيز لإدارة العقارات وتستخدمها وتشاركها وتحميها، وما هي حقوقك بموجب نظام حماية البيانات الشخصية السعودي.' : 'كيف تجمع شركة كلاود فالي البيانات الشخصية في 3eesh.life، منصة الحجز وسوق الأنشطة الخدمية، وتستخدمها وتشاركها وتحميها، وما هي حقوقك بموجب نظام حماية البيانات الشخصية السعودي.'}
       lastUpdated={LAST_UPDATED}
       effectiveDate={EFFECTIVE}
       doc="privacy"
@@ -134,7 +134,7 @@ export default function PrivacyContentAr({ audience }: { audience: AudienceView 
             مالكًا أو موظفًا، فنستلم بياناتك منه.
           </Only>
           <Only for="sp" as="li">
-            <strong>من منشأة تستخدم أكسيز</strong>: قد يضيفك مقدم خدمة بصفتك عميلًا أو موظفًا،
+            <strong>من منشأة تستخدم 3eesh.life</strong>: قد تضيفك منشأة بصفتك عميلًا أو موظفًا،
             فنستلم بياناتك منه.
           </Only>
           <Only for="pm" as="li">
@@ -175,8 +175,8 @@ export default function PrivacyContentAr({ audience }: { audience: AudienceView 
             head={['الغرض', 'الأساس النظامي']}
             rows={[
               ['إنشاء حسابك وإدارته', 'تنفيذ عقد معك'],
-              ['نشر إدراجك في السوق ليجدك العملاء ويحجزوا لديك', 'تنفيذ عقد'],
-              ['تشغيل بوابة مقدم الخدمة: الخدمات والتقويم والتوافر والموظفون والحجوزات', 'تنفيذ عقد'],
+              ['نشر إدراجك في سوق 3eesh.life ليجدك العملاء ويحجزوا لديك', 'تنفيذ عقد'],
+              ['تشغيل بوابة شركاء 3eesh.life: الخدمات والتقويم والتوافر والموظفون والحجوزات', 'تنفيذ عقد'],
               ['معالجة المدفوعات والتحويلات والعمولة والمبالغ المستردة والنزاعات', 'تنفيذ عقد؛ التزام نظامي'],
               ['إرسال الرسائل التشغيلية كتأكيدات الحجز والتذكيرات والتنبيهات', 'تنفيذ عقد'],
               ['الدعم الفني ومعالجة الأعطال', 'تنفيذ عقد؛ مصلحة مشروعة'],
@@ -227,7 +227,7 @@ export default function PrivacyContentAr({ audience }: { audience: AudienceView 
         <Only for="sp">
           <h3>المنشأة التي تتعامل معها</h3>
           <p>
-            إن كنت عميلًا حجز خدمة، فإن بياناتك ظاهرة لمقدم الخدمة الذي حجزت لديه؛ وهذه هي الغاية من
+            إن كنت عميلًا حجز خدمة، فإن بياناتك ظاهرة للمنشأة التي حجزت لديها؛ وهذه هي الغاية من
             السوق.
           </p>
         </Only>

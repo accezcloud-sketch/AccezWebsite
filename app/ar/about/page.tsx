@@ -11,12 +11,12 @@ import { alternatesFor, localeUrl } from '@/lib/i18n'
 export const metadata: Metadata = {
   title: 'عن أكسيز، منصة واحدة بحلّين',
   description:
-    'أكسيز منصة واحدة بحلّين، مبنية في الرياض من شركة كلاود فالي: برنامج لإدارة العقارات، وحل حجوزات لمقدمي الخدمات، بالعربية والإنجليزية.',
+    'أكسيز منصة واحدة بحلّين، مبنية في الرياض من شركة كلاود فالي: برنامج أكسيز لإدارة العقارات، و3eesh.life لحجوزات الصالونات والحلاقين والسبا، بالعربية والإنجليزية.',
   alternates: alternatesFor('about', 'ar'),
   openGraph: {
     title: 'عن أكسيز، منصة واحدة بحلّين',
     description:
-      'أكسيز.كلاود منصة واحدة بحلّين، مبنية في الرياض من شركة وادي السحاب: إدارة العقارات لمديري العقارات والملاك والشقق المخدومة، وحل حجز لمقدمي الخدمات.',
+      'أكسيز.كلاود منصة واحدة بحلّين، مبنية في الرياض من شركة وادي السحاب: إدارة العقارات لمديري العقارات والملاك والشقق المخدومة، و3eesh.life لحجوزات الصالونات والحلاقين.',
     url: localeUrl('about', 'ar'),
     type: 'website',
     locale: 'ar_SA',
@@ -29,7 +29,7 @@ export default function Page() {
     <main className="min-h-screen">
       <Header />
       <AboutPage locale="ar" />
-      <RelatedPosts about={'Accez, property management software and a booking platform for service providers in Saudi Arabia, built in Riyadh.'} locale="ar" />
+      <RelatedPosts about={'Accez, property management software, and 3eesh.life, a booking platform for salons, barbers and spas in Saudi Arabia, built in Riyadh.'} locale="ar" />
       <Footer locale="ar" />
     </main>
   )

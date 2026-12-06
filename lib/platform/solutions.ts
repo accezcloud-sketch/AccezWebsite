@@ -2,7 +2,8 @@
  * The solutions Accez offers, as data.
  *
  * Accez is one platform with several solutions (today: property management
- * and the service-provider marketplace). Everything that presents them reads
+ * and 3eesh.life, the booking platform for service businesses, formerly the
+ * Accez service provider solution). Everything that presents them reads
  * this list: the header menus, the homepage, the pricing pages, the legal
  * documents and the sign-in/sign-up links. Adding a solution means adding an
  * entry here (plus its pages, and its module and customer pages in
@@ -79,30 +80,30 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
   },
   {
     key: 'service-providers',
-    name: { en: 'Service provider solution', ar: 'حل مقدمي الخدمات' },
-    audience: { en: 'For service providers', ar: 'لمقدمي الخدمات' },
-    role: { en: 'Service provider', ar: 'مقدم الخدمة' },
+    name: { en: '3eesh.life', ar: '3eesh.life' },
+    audience: { en: 'For salons, barbers, spas and trainers', ar: 'للصالونات والحلاقين والسبا والمدربين' },
+    role: { en: '3eesh.life business', ar: 'نشاط على 3eesh.life' },
     roleSummary: { en: 'Manage your listing and bookings', ar: 'إدارة صفحتك وحجوزاتك' },
     summary: {
-      en: 'List your business on the Accez marketplace, publish your services and prices, and take bookings from your own clients and new customers.',
-      ar: 'أدرج نشاطك في سوق أكسيز، وانشر خدماتك وأسعارك، واستقبل الحجوزات من عملائك ومن عملاء جدد.',
+      en: 'List your business on the 3eesh.life marketplace, publish your services and prices, and take bookings from your own clients and new customers.',
+      ar: 'أدرج نشاطك في سوق 3eesh.life، وانشر خدماتك وأسعارك، واستقبل الحجوزات من عملائك ومن عملاء جدد.',
     },
     href: '/solutions/service-providers',
-    pageTitle: { en: 'Service provider booking software in Saudi Arabia', ar: 'برنامج حجز المواعيد لمقدمي الخدمات في السعودية' },
+    pageTitle: { en: '3eesh.life: salon booking software in Saudi Arabia', ar: '3eesh.life: برنامج حجز الصالونات في السعودية' },
     pageDescription: {
-      en: 'Take bookings, manage your team and customers, and list your business on the Accez marketplace. For barbers, salons, spas, coaches and appointment businesses.',
-      ar: 'استقبل الحجوزات، وأدر فريقك وعملاءك، واعرض نشاطك في سوق أكسيز. للحلاقين والصالونات والسبا والمدربين وغيرهم من الأنشطة التي تعمل بالمواعيد.',
+      en: 'Take bookings, manage your team and customers, and list your business on the 3eesh.life marketplace. For barbers, salons, spas and coaches.',
+      ar: 'استقبل الحجوزات، وأدر فريقك وعملاءك، واعرض نشاطك في سوق 3eesh.life. للحلاقين والصالونات والسبا والمدربين وغيرهم من الأنشطة التي تعمل بالمواعيد.',
     },
     pricingHref: '/pricing/service-providers',
     pricingDescription: {
-      en: 'Plans and prices for service providers on Accez: a free marketplace listing, bookings, team and customers. On the Free plan, a 10% fee per booking.',
-      ar: 'باقات وأسعار مقدمي الخدمات في أكسيز: إدراج مجاني في السوق، والحجوزات، والفريق والعملاء، ورسوم 10% لكل حجز في الباقة المجانية.',
+      en: '3eesh.life plans and prices: Free for up to 10 staff, or Growth at SAR 185 a month. No per seat fee and no fee on direct bookings.',
+      ar: 'باقات وأسعار 3eesh.life: المجانية لما يصل إلى 10 موظفين، أو النمو بـ185 ريالًا شهريًا. بلا رسوم لكل موظف وبلا رسوم على الحجوزات المباشرة.',
     },
-    pricingNote: { en: 'Free to list, with a 10% fee per booking', ar: 'الإدراج مجاني، مع رسوم 10% لكل حجز' },
+    pricingNote: { en: 'Free for up to 10 staff', ar: 'مجانًا حتى 10 موظفين' },
     signUpUrl: PROVIDER_SIGN_UP,
     loginUrl: PROVIDER_LOGIN,
     legalAudience: 'sp',
-    primaryAction: { label: { en: 'Create a provider account', ar: 'أنشئ حساب مقدم خدمة' }, href: PROVIDER_SIGN_UP, external: true },
+    primaryAction: { label: { en: 'Get started on 3eesh.life', ar: 'ابدأ على 3eesh.life' }, href: PROVIDER_SIGN_UP, external: true },
   },
 ]
 

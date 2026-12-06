@@ -17,12 +17,12 @@ describe('site schema', () => {
   })
 
   it('reads provider plan prices from the plans copy', () => {
-    expect(providerPlanPrices()).toEqual([0, 75, 184])
+    expect(providerPlanPrices()).toEqual([0, 185])
   })
 
   it('gives the marketplace a full price range and no second Organization', () => {
     const s = providerMarketplaceSchema('en', 'desc')
-    expect(s.offers).toMatchObject({ lowPrice: 0, highPrice: 184, offerCount: 3 })
+    expect(s.offers).toMatchObject({ lowPrice: 0, highPrice: 185, offerCount: 2 })
     expect(s.provider).toEqual({ '@id': ORGANIZATION_ID })
     expect(s.offers.url).toBe('https://www.accez.cloud/pricing/service-providers/')
     expect(providerMarketplaceSchema('ar', 'd').offers.url).toBe('https://www.accez.cloud/ar/pricing/service-providers/')

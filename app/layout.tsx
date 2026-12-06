@@ -59,7 +59,7 @@ export const metadata: Metadata = {
         url: 'https://www.accez.cloud/images/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Accez, property management and service marketplace for Saudi Arabia',
+        alt: 'Accez property management and 3eesh.life bookings for Saudi Arabia',
       },
     ],
   },

@@ -1,115 +1,102 @@
 /**
- * Copy for the service-provider marketplace plans, in both languages. Plain
- * data, shared by the Service Providers page and the Pricing page.
+ * Copy for the 3eesh.life plans (formerly the Accez service provider plans),
+ * in both languages. Plain data, shared by the 3eesh.life page and the
+ * Pricing page. Plans confirmed by the owner's team, 26 Nov 2026: Free and
+ * Growth only; the fee applies once, to a new client's first booking through
+ * the 3eesh.life marketplace, never to direct or later bookings.
  */
 export const PROVIDER_PRICING_COPY = {
   en: {
-    pricingEyebrow: 'Provider pricing',
+    pricingEyebrow: '3eesh.life pricing',
     pricingTitleLead: 'Plans for',
-    pricingTitleAccent: 'service providers',
+    pricingTitleAccent: 'salons, barbers and spas',
     pricingSubtitle:
-      'Start free and get listed. Every plan includes a marketplace listing; higher plans add more staff and more services. Pricing is separate from Accez property management plans.',
+      'Start free with up to 10 staff. No per seat fees and no fee on bookings you take directly. 3eesh.life plans are separate from Accez property management plans.',
     perMonth: '/mo',
     mostPopular: 'Recommended',
-    feeSuffix: 'platform fee per booking',
+    feeSuffix: "on a new client's first marketplace booking",
     plans: [
       {
         name: 'Free',
         price: 'Free',
-        platformFee: '10%',
+        platformFee: '5%',
         tagline: 'Get listed and start taking bookings.',
         cta: 'Start free',
         highlight: false,
         features: [
-          'Public marketplace listing',
-          '1 staff member',
-          'Up to 5 services',
-          'Provider dashboard',
+          'Public listing on the 3eesh.life marketplace',
+          'Online booking and calendar',
+          'Up to 10 staff members',
+          'Up to 20 services',
           'Ratings and reviews',
         ],
       },
       {
-        name: 'Starter',
-        price: 'SAR 75',
-        tagline: 'More services for your business.',
-        cta: 'Choose Starter',
-        highlight: false,
-        features: [
-          'Everything in Free',
-          'Up to 20 services',
-        ],
-      },
-      {
         name: 'Growth',
-        price: 'SAR 184',
-        tagline: 'More staff and more services.',
+        price: 'SAR 185',
+        platformFee: '3.5%',
+        tagline: 'Unlimited staff and services.',
         cta: 'Choose Growth',
         highlight: true,
         features: [
-          'Everything in Starter',
-          'Up to 5 staff members',
-          'Up to 100 services',
+          'Everything in Free',
+          'Unlimited staff and services',
           'Promo codes',
+          'Priority listing in the marketplace',
+          'Basic analytics',
         ],
       },
     ],
-    pricingNote: 'On the Free plan, Accez takes a 10% platform fee on each booking.',
+    pricingNote:
+      "Direct bookings carry no platform fee. The fee applies once, to a new client's first booking through the 3eesh.life marketplace. Card processing through Tap is separate.",
   },
   ar: {
-    pricingEyebrow: 'أسعار مقدمي الخدمات',
+    pricingEyebrow: 'أسعار 3eesh.life',
     pricingTitleLead: 'خطط',
-    pricingTitleAccent: 'لمقدمي الخدمات',
+    pricingTitleAccent: 'للصالونات والحلاقين والسبا',
     pricingSubtitle:
-      'ابدأ مجانًا واحصل على صفحتك. كل خطة تتضمن صفحة في السوق؛ والخطط الأعلى تضيف المزيد من الموظفين والخدمات. الأسعار منفصلة عن خطط إدارة العقارات في أكسيز.',
+      'ابدأ مجانًا مع ما يصل إلى 10 موظفين. بلا رسوم لكل موظف وبلا رسوم على الحجوزات التي تستقبلها مباشرة. خطط 3eesh.life منفصلة عن خطط إدارة العقارات في أكسيز.',
     perMonth: '/شهريًا',
     mostPopular: 'موصى بها',
-    feeSuffix: 'رسوم المنصة لكل حجز',
+    feeSuffix: 'على أول حجز لعميل جديد من السوق',
     plans: [
       {
         name: 'المجانية',
         price: 'مجانًا',
-        platformFee: '10%',
+        platformFee: '5%',
         tagline: 'احصل على صفحتك وابدأ باستقبال الحجوزات.',
         cta: 'ابدأ مجانًا',
         highlight: false,
         features: [
-          'صفحة عامة في السوق',
-          'موظف واحد',
-          'حتى 5 خدمات',
-          'لوحة تحكم مقدم الخدمة',
+          'صفحة عامة في سوق 3eesh.life',
+          'الحجز عبر الإنترنت والتقويم',
+          'حتى 10 موظفين',
+          'حتى 20 خدمة',
           'التقييمات والمراجعات',
         ],
       },
       {
-        name: 'المبتدئة',
-        price: '75 ريال',
-        tagline: 'خدمات أكثر لنشاطك.',
-        cta: 'اختر المبتدئة',
-        highlight: false,
-        features: [
-          'كل ما في الخطة المجانية',
-          'حتى 20 خدمة',
-        ],
-      },
-      {
         name: 'النمو',
-        price: '184 ريال',
-        tagline: 'موظفون أكثر وخدمات أكثر.',
+        price: '185 ريال',
+        platformFee: '3.5%',
+        tagline: 'موظفون وخدمات بلا حدود.',
         cta: 'اختر النمو',
         highlight: true,
         features: [
-          'كل ما في الخطة المبتدئة',
-          'حتى 5 موظفين',
-          'حتى 100 خدمة',
+          'كل ما في الخطة المجانية',
+          'عدد غير محدود من الموظفين والخدمات',
           'أكواد الخصم',
+          'الأولوية في الظهور بالسوق',
+          'التحليلات الأساسية',
         ],
       },
     ],
-    pricingNote: 'في الخطة المجانية تتقاضى أكسيز رسوم منصة 10% على كل حجز.',
+    pricingNote:
+      'لا رسوم منصة على الحجوزات المباشرة. تُطبق الرسوم مرة واحدة على أول حجز لعميل جديد عبر سوق 3eesh.life. ومعالجة البطاقات عبر Tap منفصلة.',
   },
 } as const
 
-/** Monthly provider plan prices in SAR, read from the plans copy ("Free" is 0). */
+/** Monthly 3eesh.life plan prices in SAR, read from the plans copy ("Free" is 0). */
 export function providerPlanPrices(): number[] {
   return PROVIDER_PRICING_COPY.en.plans.map((plan) => Number(plan.price.match(/\d+/)?.[0] ?? 0))
 }

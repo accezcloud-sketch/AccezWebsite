@@ -2,7 +2,7 @@ export const en = {
   // Header
   header: {
     features: 'Features',
-    forProviders: 'For providers',
+    forProviders: '3eesh.life',
     pricing: 'Pricing',
     faq: 'FAQ',
     blog: 'Blog',
@@ -15,11 +15,11 @@ export const en = {
     signIn: 'Sign in',
     signInPM: 'Property manager',
     signInPMDesc: 'Manage properties, bookings and owners',
-    signInSP: 'Service provider',
+    signInSP: '3eesh.life',
     signInSPDesc: 'Manage your listing and bookings',
     newToAccez: 'New to Accez?',
     createPM: 'Create a property manager account',
-    createSP: 'List your business as a provider',
+    createSP: 'List your business on 3eesh.life',
   },
 
   // Hero
@@ -83,7 +83,7 @@ export const en = {
   faq: {
     title: 'Frequently asked questions',
     subtitle: 'Find answers to common questions about Accez',
-    metaDescription: 'Answers to common questions about Accez, the property management and service booking platform for Saudi Arabia: plans, payments, channels and setup.',
+    metaDescription: 'Answers to common questions about Accez property management and 3eesh.life salon bookings in Saudi Arabia: plans, payments, channels and setup.',
     eyebrow: 'FAQ',
     titleLead: 'Questions we get',
     titleAccent: 'all the time',
@@ -95,7 +95,7 @@ export const en = {
     catGettingStarted: 'Getting started',
     catChannels: 'Channels and integrations',
     catPricing: 'Pricing and billing',
-    catMarketplace: 'Service marketplace',
+    catMarketplace: '3eesh.life',
     catSecurity: 'Security and data',
   },
 
@@ -143,7 +143,7 @@ export const en = {
   // Footer
   footer: {
     cookieSettings: 'Cookie settings',
-    description: 'One platform, two solutions: property management and a service provider marketplace, built for Saudi Arabia.',
+    description: 'Two solutions for Saudi Arabia: Accez property management, and 3eesh.life for salons, barbers, spas and trainers.',
     product: 'Product',
     features: 'Features',
     pricing: 'Pricing',
@@ -152,11 +152,11 @@ export const en = {
     about: 'About',
     careers: 'Careers',
     blog: 'Blog',
-    forServiceProviders: 'Service providers',
+    forServiceProviders: '3eesh.life',
     howItWorks: 'How it works',
-    becomeProvider: 'Become a provider',
-    providerPricing: 'Provider pricing',
-    providerFaq: 'Provider FAQ',
+    becomeProvider: 'Join 3eesh.life',
+    providerPricing: '3eesh.life pricing',
+    providerFaq: '3eesh.life FAQ',
     solutions: 'Solutions',
     platform: 'Platform',
     manageResources: 'Manage resources',

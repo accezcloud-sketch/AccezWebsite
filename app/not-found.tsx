@@ -33,7 +33,7 @@ const COPY: Record<Locale, {
     nav: 'Helpful links',
     links: [
       { href: '/solutions/property-managers', label: 'Property management', text: 'Rentals, leases, owners and sales.', icon: Building2 },
-      { href: '/solutions/service-providers', label: 'Service providers', text: 'Bookings, team and customers.', icon: CalendarCheck },
+      { href: '/solutions/service-providers', label: '3eesh.life', text: 'Bookings, team and customers.', icon: CalendarCheck },
       { href: '/pricing/property-managers', label: 'Pricing', text: 'Plans for each solution.', icon: Tags },
       { href: '/blog', label: 'Blog', text: 'Guides for running your business.', icon: BookOpen },
     ],
@@ -46,7 +46,7 @@ const COPY: Record<Locale, {
     nav: 'روابط مفيدة',
     links: [
       { href: '/solutions/property-managers', label: 'إدارة العقارات', text: 'الإيجارات والعقود والملاك والمبيعات.', icon: Building2 },
-      { href: '/solutions/service-providers', label: 'مقدمو الخدمات', text: 'الحجوزات والفريق والعملاء.', icon: CalendarCheck },
+      { href: '/solutions/service-providers', label: '3eesh.life', text: 'الحجوزات والفريق والعملاء.', icon: CalendarCheck },
       { href: '/pricing/property-managers', label: 'الأسعار', text: 'باقات كل حل.', icon: Tags },
       { href: '/blog', label: 'المدونة', text: 'أدلة لإدارة نشاطك.', icon: BookOpen },
     ],

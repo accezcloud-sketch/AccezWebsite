@@ -102,11 +102,11 @@ Even the most well-intentioned strategies can be undermined by a few common pitf
 *   **Lack of Confirmation:** Failing to send appointment confirmations or reminders is a surefire way to increase no-shows. Automation through a booking system is crucial here.
 *   **Poor Communication:** If rescheduling is difficult or clients feel they are being penalized unfairly, they may simply stop booking altogether rather than dealing with the hassle.
 
-## Tracking and Managing Appointments with Accez
+## Tracking and Managing Appointments with 3eesh.life
 
-Accez offers solutions to help service providers manage their bookings and minimize no-shows.
+3eesh.life helps salons and barbershops manage their bookings and minimize no-shows.
 
-### Streamlining Appointments and Client Records in Accez
+### Streamlining Appointments and Client Records in 3eesh.life
 
 *   **Centralized Bookings:** View all upcoming appointments in a clear calendar, making it easy to spot gaps or potential conflicts.
 *   **Customer Records:** Maintain detailed client histories, including visits, services received, and spending, helping you personalize communication and identify patterns.
@@ -138,9 +138,9 @@ Promote your online booking link prominently on your website, social media, and 
 *   Leverage technology like booking systems for efficiency.
 *   Follow up professionally with clients who miss appointments.
 
-*This article is general information for service providers and is not legal, tax, or financial advice. Confirm specifics with a qualified professional.*
+*This article is general information for salons and other service businesses and is not legal, tax, or financial advice. Confirm specifics with a qualified professional.*
 
-See how the [Accez service provider solution](/solutions/service-providers/) keeps this in one place.
+See how [3eesh.life](/solutions/service-providers/) keeps this in one place.
 
 <!-- AR -->
 
@@ -225,11 +225,11 @@ See how the [Accez service provider solution](/solutions/service-providers/) kee
 *   **نقص التأكيد:** الفشل في إرسال تأكيدات المواعيد أو التذكيرات هو طريقة مضمونة لزيادة حالات الغياب. الأتمتة من خلال نظام الحجز ضرورية هنا.
 *   **سوء التواصل:** إذا كان إعادة الجدولة صعبًا أو شعر العملاء بأنهم يعاقبون بشكل غير عادل، فقد يتوقفون عن الحجز تمامًا بدلاً من التعامل مع المتاعب.
 
-## تتبع وإدارة المواعيد مع Accez
+## تتبع وإدارة المواعيد مع 3eesh.life
 
-يقدم Accez حلولاً لمساعدة مقدمي الخدمات على إدارة حجوزاتهم وتقليل حالات الغياب.
+يقدم 3eesh.life حلولاً لمساعدة الصالونات ومحلات الحلاقة على إدارة حجوزاتهم وتقليل حالات الغياب.
 
-### تبسيط المواعيد وسجلات العملاء في Accez
+### تبسيط المواعيد وسجلات العملاء في 3eesh.life
 
 *   **حجوزات مركزية:** عرض جميع المواعيد القادمة في تقويم واضح، مما يسهل اكتشاف الفجوات أو التعارضات المحتملة.
 *   **سجلات العملاء:** الاحتفاظ بتاريخ مفصل للعملاء، بما في ذلك الزيارات، والخدمات المقدمة، والإنفاق، مما يساعدك على تخصيص الاتصال وتحديد الأنماط.
@@ -261,6 +261,6 @@ See how the [Accez service provider solution](/solutions/service-providers/) kee
 *   استفد من التكنولوجيا مثل أنظمة الحجز لتحقيق الكفاءة.
 *   تابع باحترافية مع العملاء الذين يغيبون عن مواعيدهم.
 
-*هذه المقالة هي معلومات عامة لمقدمي الخدمات وليست نصيحة قانونية أو ضريبية أو مالية. تأكد من التفاصيل مع محترف مؤهل.*
+*هذه المقالة هي معلومات عامة للصالونات والأنشطة الخدمية وليست نصيحة قانونية أو ضريبية أو مالية. تأكد من التفاصيل مع محترف مؤهل.*
 
-شاهد كيف يبقي [حل أكسيز لمقدمي الخدمات](/ar/solutions/service-providers/) هذا في مكان واحد.
+شاهد كيف يبقي [3eesh.life](/ar/solutions/service-providers/) هذا في مكان واحد.

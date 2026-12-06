@@ -12,7 +12,7 @@ import { providerPlanPrices } from './providerPricing'
 
 // Prices in the answers come from the plans data, so they always match the plans.
 const PM = PM_PLAN_PRICES
-const [, SP_STARTER, SP_GROWTH] = providerPlanPrices()
+const [, SP_GROWTH] = providerPlanPrices()
 
 export type FaqCategory =
   | 'gettingStarted'
@@ -35,18 +35,18 @@ export const FAQS: FaqItem[] = [
     question: 'What is Accez.cloud and how does it work?',
     questionAr: 'ما هو Accez.cloud وكيف يعمل؟',
     answer:
-      'Accez.cloud is one platform with two solutions. Property management runs the whole operation for property managers, landlords and serviced apartment operators: reservations synced with Airbnb, Booking.com and Expedia, rent, work orders, owners and payouts, and sales. The service provider marketplace lets barbers, salons, spas, coaches and personal trainers list their business and take bookings from their own clients and new customers. The two solutions are separate account types.',
+      'Accez.cloud is one platform with two solutions. Property management runs the whole operation for property managers, landlords and serviced apartment operators: reservations synced with Airbnb, Booking.com and Expedia, rent, work orders, owners and payouts, and sales. 3eesh.life lets barbers, salons, spas, coaches and personal trainers list their business and take bookings from their own clients and new customers. The two solutions are separate account types.',
     answerAr:
-      'Accez.cloud منصة واحدة بحلّين. إدارة العقارات تدير العملية بالكامل لمديري العقارات والملاك ومشغّلي الشقق المخدومة: حجوزات متزامنة مع Airbnb وBooking.com وExpedia، والإيجارات، وأوامر العمل، والملاك والمدفوعات، والمبيعات. وسوق مقدمي الخدمات يتيح للحلاقين والصالونات والسبا والمدربين الشخصيين إدراج نشاطهم واستقبال الحجوزات من عملائهم ومن عملاء جدد. والحلّان نوعا حساب منفصلان.',
+      'Accez.cloud منصة واحدة بحلّين. إدارة العقارات تدير العملية بالكامل لمديري العقارات والملاك ومشغّلي الشقق المخدومة: حجوزات متزامنة مع Airbnb وBooking.com وExpedia، والإيجارات، وأوامر العمل، والملاك والمدفوعات، والمبيعات. و3eesh.life يتيح للحلاقين والصالونات والسبا والمدربين الشخصيين إدراج نشاطهم واستقبال الحجوزات من عملائهم ومن عملاء جدد. والحلّان نوعا حساب منفصلان.',
   },
   {
     category: 'pricingBilling',
     question: 'How much does Accez.cloud cost?',
     questionAr: 'كم تكلفة Accez.cloud؟',
     answer:
-      `Each solution has its own plans. For property managers there is a Free plan, Basic at SAR ${PM.basic.monthly}/month (3 properties with unlimited units), Professional at SAR ${PM.professional.monthly}/month (10 properties with unlimited units), and Enterprise for larger portfolios. Service providers can list for free, with a 10% platform fee on each booking, or choose the Starter (SAR ${SP_STARTER}/month) or Growth (SAR ${SP_GROWTH}/month) plan.`,
+      `Each solution has its own plans. For property managers there is a Free plan, Basic at SAR ${PM.basic.monthly}/month (3 properties with unlimited units), Professional at SAR ${PM.professional.monthly}/month (10 properties with unlimited units), and Enterprise for larger portfolios. On 3eesh.life, the Free plan covers up to 10 staff and Growth (SAR ${SP_GROWTH}/month) covers unlimited staff; there is no fee on direct bookings, and a 5% (Free) or 3.5% (Growth) fee applies once, to a new client's first marketplace booking.`,
     answerAr:
-      `لكل حل خططه الخاصة. لمديري العقارات: خطة مجانية، والأساسية بـ ${PM.basic.monthly} ريالًا شهريًا (3 عقارات بوحدات غير محدودة)، والاحترافية بـ ${PM.professional.monthly} ريالًا شهريًا (10 عقارات بوحدات غير محدودة)، وخطة المؤسسات للمحافظ الأكبر. ولمقدمي الخدمات: الإدراج مجاني مع رسوم منصة 10% على كل حجز، أو خطة المبتدئة (${SP_STARTER} ريالًا شهريًا) أو النمو (${SP_GROWTH} ريالًا شهريًا).`,
+      `لكل حل خططه الخاصة. لمديري العقارات: خطة مجانية، والأساسية بـ ${PM.basic.monthly} ريالًا شهريًا (3 عقارات بوحدات غير محدودة)، والاحترافية بـ ${PM.professional.monthly} ريالًا شهريًا (10 عقارات بوحدات غير محدودة)، وخطة المؤسسات للمحافظ الأكبر. وفي 3eesh.life: الخطة المجانية لما يصل إلى 10 موظفين، والنمو (${SP_GROWTH} ريالًا شهريًا) لعدد غير محدود من الموظفين، بلا رسوم على الحجوزات المباشرة، ورسوم 5% (المجانية) أو 3.5% (النمو) مرة واحدة على أول حجز لعميل جديد من السوق.`,
   },
   {
     category: 'channelsIntegrations',
@@ -59,30 +59,30 @@ export const FAQS: FaqItem[] = [
   },
   {
     category: 'serviceMarketplace',
-    question: 'Who can become a service provider on Accez?',
-    questionAr: 'من يمكنه أن يصبح مقدم خدمة على أكسيز؟',
+    question: 'Who can join 3eesh.life?',
+    questionAr: 'من يمكنه الانضمام إلى 3eesh.life؟',
     answer:
-      'Any independent business, not only property related trades. Barbers and salons, spas and wellness studios, and coaches and personal trainers can all list on the Accez marketplace. Service Provider is its own account type, completely separate from a property manager account.',
+      'Any independent business, not only property related trades. Barbers and salons, spas and wellness studios, and coaches and personal trainers can all list on the 3eesh.life marketplace. A 3eesh.life business account is completely separate from an Accez property manager account.',
     answerAr:
-      'أي نشاط تجاري مستقل، وليس فقط المهن المرتبطة بالعقارات. الحلاقون والصالونات، والمنتجعات الصحية، والمدربون الشخصيون، جميعهم يمكنهم الظهور في سوق أكسيز. مقدم الخدمة هو نوع حساب مستقل تمامًا عن حساب مدير العقارات.',
+      'أي نشاط تجاري مستقل، وليس فقط المهن المرتبطة بالعقارات. الحلاقون والصالونات، والمنتجعات الصحية، والمدربون الشخصيون، جميعهم يمكنهم الظهور في سوق 3eesh.life. وحساب النشاط على 3eesh.life مستقل تمامًا عن حساب مدير العقارات في أكسيز.',
   },
   {
     category: 'serviceMarketplace',
-    question: 'How do I register as a service provider?',
-    questionAr: 'كيف أسجل كمقدم خدمة؟',
+    question: 'How do I register my business on 3eesh.life?',
+    questionAr: 'كيف أسجل نشاطي على 3eesh.life؟',
     answer:
-      'Go to the Service Provider sign-up at provider.accez.cloud/sp/signup. Your provider account is created there, then you build your listing with your photos, category, location, opening hours and priced services.',
+      'Go to the 3eesh.life partner portal at partners.3eesh.life/sp/login. Your business account starts there, then you build your listing with your photos, category, location, opening hours and priced services.',
     answerAr:
-      'انتقل إلى تسجيل مقدمي الخدمات على provider.accez.cloud/sp/signup. يُنشأ حسابك هناك، ثم تجهّز صفحتك بالصور والفئة والموقع وساعات العمل والخدمات المسعّرة.',
+      'انتقل إلى بوابة شركاء 3eesh.life على partners.3eesh.life/sp/login. يبدأ حساب نشاطك هناك، ثم تجهّز صفحتك بالصور والفئة والموقع وساعات العمل والخدمات المسعّرة.',
   },
   {
     category: 'serviceMarketplace',
     question: 'How do customers find and book me?',
     questionAr: 'كيف يجدني العملاء ويحجزون خدماتي؟',
     answer:
-      'Your business gets its own public listing on the Accez marketplace. Customers browse by category, search by name, or find you on the map. They see your service list with durations and prices in SAR, book inside your opening hours, and can leave a rating and review afterwards.',
+      'Your business gets its own public listing on the 3eesh.life marketplace. Customers browse by category, search by name, or find you on the map. They see your service list with durations and prices in SAR, book inside your opening hours, and can leave a rating and review afterwards.',
     answerAr:
-      'يحصل نشاطك على صفحة عامة خاصة به في سوق أكسيز. يتصفح العملاء حسب الفئة، أو يبحثون بالاسم، أو يجدونك على الخريطة. يرون قائمة خدماتك بمددها وأسعارها بالريال، ويحجزون ضمن ساعات عملك، ويمكنهم ترك تقييم ومراجعة بعد ذلك.',
+      'يحصل نشاطك على صفحة عامة خاصة به في سوق 3eesh.life. يتصفح العملاء حسب الفئة، أو يبحثون بالاسم، أو يجدونك على الخريطة. يرون قائمة خدماتك بمددها وأسعارها بالريال، ويحجزون ضمن ساعات عملك، ويمكنهم ترك تقييم ومراجعة بعد ذلك.',
   },
   {
     category: 'securityData',

@@ -13,13 +13,13 @@ const CONTENT = {
     titleLead: 'Built in Riyadh, for property',
     titleAccent: 'and the services around it',
     intro:
-      'Accez.cloud is one platform with two solutions. The property management solution runs the whole operation for property managers, landlords and hotels: reservations synced with Airbnb, Booking.com and Expedia, work orders, owners and payouts, sales and contracts. The service provider solution gives independent businesses, from barbers to fitness coaches, their own booking page and dashboard, so they take bookings from their own clients and new customers.',
+      'Accez.cloud is one platform with two solutions. The property management solution runs the whole operation for property managers, landlords and hotels: reservations synced with Airbnb, Booking.com and Expedia, work orders, owners and payouts, sales and contracts. 3eesh.life, our booking solution, gives independent businesses, from barbers to fitness coaches, their own booking page and dashboard, so they take bookings from their own clients and new customers.',
     storyHeading: 'Why we built it',
     story:
-      'Property managers in the region were running their business across booking channels, spreadsheets, chat apps and disconnected tools. Service businesses were taking bookings by phone and chat, with no page of their own and no clear view of their week. Accez gives each of them one place to work: property management for operators, and a booking solution for providers, on one platform built in Saudi Arabia.',
+      'Property managers in the region were running their business across booking channels, spreadsheets, chat apps and disconnected tools. Service businesses were taking bookings by phone and chat, with no page of their own and no clear view of their week. Accez gives each of them one place to work: property management for operators, and 3eesh.life for service businesses, built in Saudi Arabia.',
     valuesHeading: 'What we believe',
     values: [
-      { title: 'One platform, two solutions', desc: 'Property management and service providers each get their own dashboard, plans and sign-in, on the same platform' },
+      { title: 'One platform, two solutions', desc: 'Accez property management and 3eesh.life each have their own dashboard, plans and sign-in' },
       { title: 'Arabic and English, side by side', desc: 'Every screen works in both languages, right to left in Arabic, so teams and customers use the one they prefer' },
       { title: 'Built in Saudi Arabia', desc: 'From Riyadh, close to the market, the regulations and the people we build for' },
     ],
@@ -36,13 +36,13 @@ const CONTENT = {
     titleLead: 'مبنية في الرياض، للعقارات',
     titleAccent: 'والخدمات المحيطة بها',
     intro:
-      'أكسيز.كلاود منصة واحدة بحلّين. حل إدارة العقارات يدير العملية بالكامل لمديري العقارات والملاك والفنادق: حجوزات متزامنة مع Airbnb وBooking.com وExpedia، وأوامر العمل، والملاك والمدفوعات، والمبيعات والعقود. وحل مقدمي الخدمات يمنح الأنشطة المستقلة، من الحلاقين إلى مدربي اللياقة، صفحة حجز ولوحة تحكم خاصة بها، لتستقبل الحجوزات من عملائها ومن عملاء جدد.',
+      'أكسيز.كلاود منصة واحدة بحلّين. حل إدارة العقارات يدير العملية بالكامل لمديري العقارات والملاك والفنادق: حجوزات متزامنة مع Airbnb وBooking.com وExpedia، وأوامر العمل، والملاك والمدفوعات، والمبيعات والعقود. و3eesh.life، حل الحجز لدينا، يمنح الأنشطة المستقلة، من الحلاقين إلى مدربي اللياقة، صفحة حجز ولوحة تحكم خاصة بها، لتستقبل الحجوزات من عملائها ومن عملاء جدد.',
     storyHeading: 'لماذا بنيناها',
     story:
-      'كان مديرو العقارات في المنطقة يديرون أعمالهم عبر قنوات الحجز وجداول البيانات وتطبيقات المحادثة وأدوات غير مترابطة. وكانت أنشطة الخدمات تستقبل الحجوزات عبر الهاتف والمحادثات، دون صفحة خاصة بها ودون رؤية واضحة لأسبوعها. تمنح أكسيز كلًّا منهم مكانًا واحدًا للعمل: إدارة العقارات للمشغّلين، وحل حجز لمقدمي الخدمات، على منصة واحدة مبنية في السعودية.',
+      'كان مديرو العقارات في المنطقة يديرون أعمالهم عبر قنوات الحجز وجداول البيانات وتطبيقات المحادثة وأدوات غير مترابطة. وكانت أنشطة الخدمات تستقبل الحجوزات عبر الهاتف والمحادثات، دون صفحة خاصة بها ودون رؤية واضحة لأسبوعها. تمنح أكسيز كلًّا منهم مكانًا واحدًا للعمل: إدارة العقارات للمشغّلين، و3eesh.life لأنشطة الخدمات، مبنية في السعودية.',
     valuesHeading: 'بماذا نؤمن',
     values: [
-      { title: 'منصة واحدة، وحلّان', desc: 'لكل من إدارة العقارات ومقدمي الخدمات لوحة تحكم وخطط وتسجيل دخول خاص به، على المنصة نفسها' },
+      { title: 'منصة واحدة، وحلّان', desc: 'لكل من أكسيز لإدارة العقارات و3eesh.life لوحة تحكم وخطط وتسجيل دخول خاص به' },
       { title: 'العربية والإنجليزية جنبًا إلى جنب', desc: 'كل شاشة تعمل باللغتين، ومن اليمين إلى اليسار بالعربية، ليستخدم الفريق والعملاء اللغة التي يفضلونها' },
       { title: 'مبنية في السعودية', desc: 'من الرياض، قريبون من السوق والأنظمة والأشخاص الذين نبني لهم' },
     ],

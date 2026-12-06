@@ -47,7 +47,7 @@ Owner statements and payouts are prepared per owner. Staff and roles control who
 
 ### A Separate Solution for Service Businesses
 
-Accez also offers an independent [solution for service providers](/solutions/service-providers/) such as barbers, salons, spas and coaches. It gives these businesses a marketplace listing where their own customers find and book them, along with bookings, calendar, team, promo codes, loyalty points, gift cards and reviews. The two solutions are separate products: each serves its own customers.
+The same team also builds [3eesh.life](/solutions/service-providers/), an independent booking solution for barbers, salons, spas and coaches. It gives these businesses a marketplace listing where their own customers find and book them, along with bookings, calendar, team, promo codes, loyalty points, gift cards and reviews. The two solutions are separate products: each serves its own customers.
 
 ## How Accez Compares to Other Types of Platforms
 
@@ -93,9 +93,9 @@ Yardi and Buildium are established global platforms that were built first for th
 
 Yes. Accez.Cloud manages reservations and channel sync for short stays, and leases and rent payments for long-term tenants, in a single system. This removes the need to run separate tools for mixed portfolios and keeps all your data in one place.
 
-### What is the Accez marketplace?
+### What is the 3eesh.life marketplace?
 
-The marketplace is part of the Accez solution for service providers. Appointment businesses such as barbers, salons, spas and coaches get a listing where their customers can find and book them. It is a separate product from the property management solution, with its own customers.
+The marketplace is part of 3eesh.life, the booking solution for service businesses. Appointment businesses such as barbers, salons, spas and coaches get a listing where their customers can find and book them. It is a separate product from the property management solution, with its own customers.
 
 ### Is Accez.Cloud suitable for small property managers?
 
@@ -144,7 +144,7 @@ Compare for yourself on the [Accez property management solution page](/solutions
 
 ### حل مستقل لأنشطة الخدمات
 
-يقدم أكسيز أيضاً [حلاً مستقلاً لمقدمي الخدمات](/ar/solutions/service-providers/) مثل الحلاقين والصالونات والمنتجعات الصحية والمدربين. يمنح هذا الحل تلك الأنشطة صفحة في سوق إلكتروني يجدها فيه عملاؤها ويحجزون مواعيدهم، إلى جانب إدارة الحجوزات والتقويم والفريق وأكواد الخصم ونقاط الولاء وبطاقات الهدايا والتقييمات. والحلان منتجان منفصلان، لكل منهما عملاؤه.
+ويبني الفريق نفسه أيضاً [3eesh.life](/ar/solutions/service-providers/)، وهو حل حجز مستقل للحلاقين والصالونات والمنتجعات الصحية والمدربين. يمنح هذا الحل تلك الأنشطة صفحة في سوق إلكتروني يجدها فيه عملاؤها ويحجزون مواعيدهم، إلى جانب إدارة الحجوزات والتقويم والفريق وأكواد الخصم ونقاط الولاء وبطاقات الهدايا والتقييمات. والحلان منتجان منفصلان، لكل منهما عملاؤه.
 
 ## كيف يقارن أكسيز بالأنواع الأخرى من المنصات
 
@@ -190,9 +190,9 @@ Yardi وBuildium منصتان عالميتان راسختان بُنيتا في 
 
 نعم. يدير Accez.Cloud الحجوزات ومزامنة القنوات للإقامات القصيرة، وعقود الإيجار ومدفوعاته للمستأجرين على المدى الطويل، في نظام واحد. وهذا يلغي الحاجة إلى تشغيل أدوات منفصلة للمحافظ المختلطة ويحفظ بياناتك كلها في مكان واحد.
 
-### ما هو سوق أكسيز؟
+### ما هو سوق 3eesh.life؟
 
-السوق جزء من حل أكسيز لمقدمي الخدمات. إذ تحصل أنشطة المواعيد مثل الحلاقين والصالونات والمنتجعات الصحية والمدربين على صفحة يجدها فيها عملاؤها ويحجزون عبرها. وهو منتج منفصل عن حل إدارة العقارات، وله عملاؤه.
+السوق جزء من 3eesh.life، حل الحجز للأنشطة الخدمية. إذ تحصل أنشطة المواعيد مثل الحلاقين والصالونات والمنتجعات الصحية والمدربين على صفحة يجدها فيها عملاؤها ويحجزون عبرها. وهو منتج منفصل عن حل إدارة العقارات، وله عملاؤه.
 
 ### هل Accez.Cloud مناسب لمديري العقارات الصغار؟
 

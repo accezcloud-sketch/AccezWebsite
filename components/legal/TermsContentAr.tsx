@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { TERMS_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '٢٥ أغسطس ٢٠٢٦'
+const LAST_UPDATED = '٦ ديسمبر ٢٠٢٦'
 const EFFECTIVE = '٢٥ أغسطس ٢٠٢٦'
 
 export default function TermsContentAr({ audience }: { audience: AudienceView }) {
@@ -10,7 +10,7 @@ export default function TermsContentAr({ audience }: { audience: AudienceView })
     <LegalLayout
       locale="ar"
       title="شروط الخدمة"
-      subtitle={audience === 'pm' ? 'الاتفاقية المبرمة بينك وبين شركة كلاود فالي التي تحكم استخدامك لمنصة أكسيز لإدارة العقارات.' : 'الاتفاقية المبرمة بينك وبين شركة كلاود فالي التي تحكم استخدامك لسوق خدمات أكسيز.'}
+      subtitle={audience === 'pm' ? 'الاتفاقية المبرمة بينك وبين شركة كلاود فالي التي تحكم استخدامك لمنصة أكسيز لإدارة العقارات.' : 'الاتفاقية المبرمة بينك وبين شركة كلاود فالي التي تحكم استخدامك لـ3eesh.life، منصة الحجز وسوق الأنشطة الخدمية.'}
       lastUpdated={LAST_UPDATED}
       effectiveDate={EFFECTIVE}
       doc="terms"
@@ -37,9 +37,9 @@ export default function TermsContentAr({ audience }: { audience: AudienceView })
           <p>تحكم هذه الشروط استخدامك لما يلي:</p>
           <ul>
             <Only for="pm" as="li">منصة أكسيز على الويب وبواباتها وتطبيقاتها؛</Only>
-            <Only for="sp" as="li">منصة أكسيز على الويب وبواباتها وتطبيقاتها؛</Only>
+            <Only for="sp" as="li">منصة 3eesh.life على الويب وبوابة الشركاء وتطبيقاتها؛</Only>
             <Only for="sp" as="li">
-              <strong>سوق أكسيز</strong>، حيث يتصفح العملاء الخدمات ويحجزونها؛
+              <strong>سوق 3eesh.life</strong>، حيث يتصفح العملاء الخدمات ويحجزونها؛
             </Only>
             <li>وما يتصل بذلك من واجهات برمجية وتكاملات ودعم نقدمه.</li>
           </ul>
@@ -73,9 +73,9 @@ export default function TermsContentAr({ audience }: { audience: AudienceView })
           </Only>
           <Only for="sp">
             <p>
-              <strong>ما الذي تحصل عليه.</strong> أمران. <strong>إدراج في سوق أكسيز</strong> حيث
-              يتصفح العملاء المنشآت ويختارون خدمة ووقتًا ويحجزون لديك؛ و<strong>بوابة مقدم
-              الخدمة</strong> حيث تُعدّ ملف نشاطك وموقعه، وتنشر خدماتك بمددها وأسعارها، وتدير تقويمك
+              <strong>ما الذي تحصل عليه.</strong> أمران. <strong>إدراج في سوق 3eesh.life</strong> حيث
+              يتصفح العملاء المنشآت ويختارون خدمة ووقتًا ويحجزون لديك؛ و<strong>بوابة شركاء
+              3eesh.life</strong> حيث تُعدّ ملف نشاطك وموقعه، وتنشر خدماتك بمددها وأسعارها، وتدير تقويمك
               وتوافرك، وتضيف موظفيك بجداولهم وتُسند إليهم الحجوزات، وتطّلع على حجوزاتك وفوترتك. نحن
               ندرجك ونستقبل الحجز، ولا ننفّذ الخدمة ولا نحدد أسعارك ولا نوظّفك أنت أو موظفيك.
             </p>
@@ -120,7 +120,7 @@ export default function TermsContentAr({ audience }: { audience: AudienceView })
           </p>
           <Only for="sp">
             <p>
-              <strong>باقات مقدمي الخدمات.</strong> تعمل إدراجات مقدمي الخدمات على باقات: باقة مجانية
+              <strong>باقات 3eesh.life.</strong> تعمل الإدراجات على باقات: باقة مجانية
               وباقات مدفوعة. والباقات المتاحة لك وأسعارها وما تشمله كل واحدة تظهر في صفحة اختيار
               الباقة عند إعداد نشاطك، وفي صفحة الفوترة بعد ذلك. وبعض الميزات محدودة في الباقة المجانية
               والباقات الأولية. واختيار باقة مدفوعة ينقلك إلى صفحة الدفع لدى مزوّد الدفع.
@@ -128,7 +128,8 @@ export default function TermsContentAr({ audience }: { audience: AudienceView })
             <LegalCallout tone="warning" title="الباقة المجانية تكلّف عمولة بدلًا من رسم">
               <p>
                 الباقة المجانية <strong>بلا حد زمني وبلا رسم دوري</strong>. وبدلًا من ذلك نتقاضى عمولة
-                قدرها <strong>١٠٪ من قيمة كل حجز</strong> تستقبله عبر السوق ما دمت عليها.
+                قدرها <strong>٥٪ من قيمة أول حجز يجريه كل عميل جديد لديك عبر السوق</strong> ما دمت عليها. ولا عمولة
+                على الحجوزات التي تستقبلها مباشرة ولا على الحجوزات اللاحقة للعميل نفسه.
               </p>
             </LegalCallout>
           </Only>
@@ -220,9 +221,9 @@ export default function TermsContentAr({ audience }: { audience: AudienceView })
           <LegalTable
             head={['نوع المعاملة', 'أساس احتساب الرسوم']}
             rows={[
-              ['حجوزات السوق', 'في الخطة المجانية، عمولة قدرها ١٠٪ من كل حجز. وتظهر الرسوم الخاصة بحسابك في لوحة مقدم الخدمة.'],
+              ['حجوزات السوق', 'عمولة على أول حجز يجريه كل عميل جديد لديك عبر السوق: ٥٪ في الخطة المجانية و٣٫٥٪ في خطة النمو. ولا عمولة على الحجوزات المباشرة ولا على الحجوزات اللاحقة للعميل نفسه. وتظهر الرسوم الخاصة بحسابك في لوحة تحكم 3eesh.life.'],
             ]}
-            caption="تظهر الرسوم المطبقة على حسابك في لوحة مقدم الخدمة. وقد نتفق على نسب مختلفة مع مقدمي خدمات بعينهم."
+            caption="تظهر الرسوم المطبقة على حسابك في لوحة تحكم 3eesh.life. وقد نتفق على نسب مختلفة مع أنشطة بعينها."
           />
         </Only>
         <p><strong>كيفية احتساب الرسوم:</strong></p>
@@ -326,10 +327,10 @@ export default function TermsContentAr({ audience }: { audience: AudienceView })
         </p>
       </S>
 
-      <S id="providers" title="مقدمو الخدمات في السوق">
+      <S id="providers" title="الأنشطة في سوق 3eesh.life">
         <p>
           أنت <strong>منشأة مستقلة</strong>. ولا ينشئ أي بند في هذه الشروط علاقة عمل أو وكالة أو
-          شراكة أو مشروع مشترك بينك وبين أكسيز. وأنت من يحدد خدماتك وأسعارك وأوقات توفرك وطريقة أدائك
+          شراكة أو مشروع مشترك بينك وبيننا. وأنت من يحدد خدماتك وأسعارك وأوقات توفرك وطريقة أدائك
           للعمل، وأنت المسؤول عن تراخيصك وتصاريحك وتأميناتك وضرائبك وموظفيك ومعداتك.
         </p>
         <p>وأنت مسؤول عن:</p>

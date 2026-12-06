@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { REFUND_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '٢٥ أغسطس ٢٠٢٦'
+const LAST_UPDATED = '٦ ديسمبر ٢٠٢٦'
 const EFFECTIVE = '٢٥ أغسطس ٢٠٢٦'
 
 export default function RefundContentAr({ audience }: { audience: AudienceView }) {
@@ -10,7 +10,7 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
     <LegalLayout
       locale="ar"
       title="سياسة الاسترداد والإلغاء"
-      subtitle={audience === 'pm' ? 'كيف يعمل الإلغاء والاسترداد في حجوزات الوحدات واشتراكات أكسيز، ومن يتحمل أي رسوم.' : 'كيف يعمل الإلغاء والاسترداد في حجوزات السوق واشتراكات أكسيز، ومن يتحمل أي رسوم.'}
+      subtitle={audience === 'pm' ? 'كيف يعمل الإلغاء والاسترداد في حجوزات الوحدات واشتراكات أكسيز، ومن يتحمل أي رسوم.' : 'كيف يعمل الإلغاء والاسترداد في حجوزات 3eesh.life واشتراكاتها، ومن يتحمل أي رسوم.'}
       lastUpdated={LAST_UPDATED}
       effectiveDate={EFFECTIVE}
       doc="refund-policy"
@@ -87,7 +87,7 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
       <S id="deposits" title="الدفعات المقدمة والمبالغ الجزئية">
         <Only for="sp">
           <p>
-            تُحجز بعض الخدمات بدفعة مقدمة، مع سداد الباقي لاحقًا أو مباشرةً لمقدم الخدمة. وحيثما حُصّلت
+            تُحجز بعض الخدمات بدفعة مقدمة، مع سداد الباقي لاحقًا أو مباشرةً للمنشأة. وحيثما حُصّلت
             الدفعة المقدمة عبر المنصة:
           </p>
         </Only>

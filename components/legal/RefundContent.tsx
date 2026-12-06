@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { REFUND_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '25 August 2026'
+const LAST_UPDATED = '6 December 2026'
 const EFFECTIVE = '25 August 2026'
 
 export default function RefundContent({ audience }: { audience: AudienceView }) {
@@ -10,7 +10,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
     <LegalLayout
       locale="en"
       title="Refund & Cancellation Policy"
-      subtitle={audience === 'pm' ? 'How cancellations and refunds work for reservations and Accez subscriptions, and who bears which fees.' : 'How cancellations and refunds work for marketplace bookings and Accez subscriptions, and who bears which fees.'}
+      subtitle={audience === 'pm' ? 'How cancellations and refunds work for reservations and Accez subscriptions, and who bears which fees.' : 'How cancellations and refunds work for 3eesh.life bookings and subscriptions, and who bears which fees.'}
       lastUpdated={LAST_UPDATED}
       effectiveDate={EFFECTIVE}
       doc="refund-policy"
@@ -89,7 +89,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         <Only for="sp">
           <p>
             Some bookings are taken with a deposit, with the balance payable later or directly to the
-            provider. Where a deposit was taken through the platform:
+            business. Where a deposit was taken through the platform:
           </p>
         </Only>
         <Only for="pm">

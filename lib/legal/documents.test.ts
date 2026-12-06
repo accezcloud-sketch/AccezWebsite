@@ -38,7 +38,7 @@ describe('legalVersionRoutes', () => {
 describe('legalVersionTitle', () => {
   it('names the audience in both languages', () => {
     expect(legalVersionTitle('terms', pm, 'en')).toBe('Terms of Service for property managers')
-    expect(legalVersionTitle('terms', sp, 'ar')).toBe('شروط الخدمة لمقدمي الخدمات')
+    expect(legalVersionTitle('terms', sp, 'ar')).toBe('شروط الخدمة للصالونات والحلاقين والسبا والمدربين')
   })
 })
 

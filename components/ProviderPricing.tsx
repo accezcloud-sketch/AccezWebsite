@@ -4,7 +4,7 @@ import { PROVIDER_SIGN_UP } from '@/lib/links'
 import { PROVIDER_PRICING_COPY } from '@/lib/content/providerPricing'
 import SectionHeader from '@/components/SectionHeader'
 
-/** Service-provider marketplace plans. Used on the Service Providers and Pricing pages. */
+/** 3eesh.life plans. Used on the 3eesh.life and Pricing pages. */
 export default function ProviderPricing({ headingLevel = 'h2', locale: language }: { headingLevel?: 'h1' | 'h2'; locale: Locale }) {
   const isRTL = language === 'ar'
   const p = PROVIDER_PRICING_COPY[language]
@@ -22,7 +22,7 @@ export default function ProviderPricing({ headingLevel = 'h2', locale: language 
           </div>
 
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-6xl mx-auto items-stretch">
+          <div className={`grid grid-cols-1 gap-5 mx-auto items-stretch ${p.plans.length === 2 ? 'md:grid-cols-2 max-w-4xl' : 'md:grid-cols-3 max-w-6xl'}`}>
             {p.plans.map((plan, i) => (
               <div key={plan.name} className="h-full">
                 <div
@@ -48,7 +48,7 @@ export default function ProviderPricing({ headingLevel = 'h2', locale: language 
                     )}
                   </div>
 
-                  {/* Platform fee per booking: stated only where the plan data gives one (the Free plan) */}
+                  {/* Platform fee: stated only where the plan data gives one */}
                   {'platformFee' in plan && plan.platformFee ? (
                     <div
                       className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg mb-6 self-start"

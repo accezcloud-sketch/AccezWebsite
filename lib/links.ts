@@ -13,21 +13,18 @@
 
 /**
  * Sign-up entry point for the platform. The page shows two account cards —
- * "Property Manager" and "Service Provider" — and picking Service Provider
- * creates a service provider account.
+ * "Property Manager" and a second one for the business portal, which is now
+ * 3eesh.life (see PROVIDER_SIGN_UP).
  */
 export const PORTAL_SIGN_UP = 'https://portal.accez.cloud/sign-up'
 
 /**
- * Dedicated Service Provider sign-up. All provider-facing CTAs (the homepage
- * Service Providers section, the /service-providers page, the "Become a
- * Service Provider" capability CTAs, and the footer) point here.
- *
- * Moved from portal.accez.cloud to its own provider.* subdomain. The old
- * portal.accez.cloud/sp/signup path now returns 404, so every provider CTA on
- * the site was dead until this changed.
+ * 3eesh.life (formerly the Accez service provider solution) has its own
+ * partner portal. The owner asked for every 3eesh.life button on this site
+ * (page CTAs, pricing, blog boxes, sign in) to open the portal's login page,
+ * which is also where new businesses start.
  */
-export const PROVIDER_SIGN_UP = 'https://provider.accez.cloud/sp/signup'
+export const PROVIDER_SIGN_UP = 'https://partners.3eesh.life/sp/login'
 
 /** Property manager portal (existing product). */
 export const PORTAL = 'https://portal.accez.cloud'
@@ -35,5 +32,5 @@ export const PORTAL = 'https://portal.accez.cloud'
 /** Property manager portal sign-in (existing customers). */
 export const PORTAL_LOGIN = 'https://portal.accez.cloud/login'
 
-/** Service provider sign-in (existing providers). Pairs with PROVIDER_SIGN_UP. */
-export const PROVIDER_LOGIN = 'https://provider.accez.cloud/sp/login'
+/** 3eesh.life partner sign-in. The same page as PROVIDER_SIGN_UP. */
+export const PROVIDER_LOGIN = 'https://partners.3eesh.life/sp/login'

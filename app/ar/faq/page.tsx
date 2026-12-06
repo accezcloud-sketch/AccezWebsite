@@ -16,7 +16,7 @@ export default function FaqPage() {
       <div style={{ paddingTop: 'var(--nav-h)' }}>
         <FAQ headingLevel="h1" />
       </div>
-      <RelatedPosts about="Questions about Accez property management software, channels, payments, pricing, bookings and service providers in Saudi Arabia." locale="ar" />
+      <RelatedPosts about="Questions about Accez property management software, channels, payments, pricing, and 3eesh.life bookings for salons, barbers and spas in Saudi Arabia." locale="ar" />
       <Footer locale="ar" />
     </main>
   )

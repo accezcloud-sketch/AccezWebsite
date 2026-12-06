@@ -122,7 +122,7 @@ A demo shows the vendor's best path; a trial shows yours. Use a free plan or tri
 
 ## Where Accez Fits, Honestly
 
-Accez is one platform with two independent solutions: one for property managers and one for appointment-based service providers. For property managers, this is what it does and does not do today:
+Accez is one platform with two independent solutions: Accez property management, and 3eesh.life for appointment businesses such as salons and barbers. For property managers, this is what it does and does not do today:
 
 | Accez does | Accez does not |
 |---|---|
@@ -269,7 +269,7 @@ See how the Accez property management solution works on the [property managers p
 
 ## أين يأتي دور أكسيز، بصراحة
 
-أكسيز منصة واحدة بحلّين مستقلين: أحدهما لمديري العقارات والآخر لمقدمي الخدمات القائمة على المواعيد. وهذا ما يفعله حل مديري العقارات اليوم وما لا يفعله:
+أكسيز منصة واحدة بحلّين مستقلين: أكسيز لإدارة العقارات، و3eesh.life لأنشطة المواعيد مثل الصالونات والحلاقين. وهذا ما يفعله حل مديري العقارات اليوم وما لا يفعله:
 
 | ما يفعله أكسيز | ما لا يفعله أكسيز |
 |---|---|

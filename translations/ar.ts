@@ -2,7 +2,7 @@ export const ar = {
   // Header
   header: {
     features: 'المميزات',
-    forProviders: 'لمقدمي الخدمات',
+    forProviders: '3eesh.life',
     pricing: 'الأسعار',
     faq: 'الأسئلة الشائعة',
     blog: 'المدونة',
@@ -15,11 +15,11 @@ export const ar = {
     signIn: 'تسجيل الدخول',
     signInPM: 'مدير العقارات',
     signInPMDesc: 'إدارة العقارات والحجوزات والملاك',
-    signInSP: 'مقدم الخدمة',
+    signInSP: '3eesh.life',
     signInSPDesc: 'إدارة صفحتك وحجوزاتك',
     newToAccez: 'جديد في أكسيز؟',
     createPM: 'إنشاء حساب مدير عقارات',
-    createSP: 'أدرج نشاطك كمقدم خدمة',
+    createSP: 'أدرج نشاطك على 3eesh.life',
   },
 
   // Hero
@@ -83,7 +83,7 @@ export const ar = {
   faq: {
     title: 'الأسئلة الشائعة',
     subtitle: 'اعثر على إجابات للأسئلة الشائعة حول Accez',
-    metaDescription: 'إجابات عن الأسئلة الشائعة حول أكسيز، منصة إدارة العقارات وحجوزات مقدمي الخدمات في السعودية: الباقات والمدفوعات والقنوات وطريقة البدء.',
+    metaDescription: 'إجابات عن الأسئلة الشائعة حول أكسيز لإدارة العقارات و3eesh.life لحجوزات الصالونات والحلاقين في السعودية: الباقات والمدفوعات وطريقة البدء.',
     eyebrow: 'الأسئلة الشائعة',
     titleLead: 'أسئلة',
     titleAccent: 'نسمعها دائمًا',
@@ -95,7 +95,7 @@ export const ar = {
     catGettingStarted: 'البدء',
     catChannels: 'القنوات والتكاملات',
     catPricing: 'الأسعار والفوترة',
-    catMarketplace: 'سوق الخدمات',
+    catMarketplace: '3eesh.life',
     catSecurity: 'الأمان والبيانات',
   },
 
@@ -143,7 +143,7 @@ export const ar = {
   // Footer
   footer: {
     cookieSettings: 'إعدادات ملفات تعريف الارتباط',
-    description: 'منصة واحدة بحلّين: إدارة العقارات وسوق مقدمي الخدمات، مبنية للسعودية.',
+    description: 'حلّان للسعودية: أكسيز لإدارة العقارات، و3eesh.life للصالونات والحلاقين والسبا والمدربين.',
     product: 'المنتج',
     features: 'المميزات',
     pricing: 'الأسعار',
@@ -152,11 +152,11 @@ export const ar = {
     about: 'عن الشركة',
     careers: 'الوظائف',
     blog: 'المدونة',
-    forServiceProviders: 'مقدمو الخدمات',
+    forServiceProviders: '3eesh.life',
     howItWorks: 'كيف تعمل',
-    becomeProvider: 'انضم كمقدم خدمة',
-    providerPricing: 'أسعار مقدمي الخدمات',
-    providerFaq: 'أسئلة مقدمي الخدمات',
+    becomeProvider: 'انضم إلى 3eesh.life',
+    providerPricing: 'أسعار 3eesh.life',
+    providerFaq: 'أسئلة 3eesh.life',
     solutions: 'الحلول',
     platform: 'المنصة',
     manageResources: 'إدارة الموارد',

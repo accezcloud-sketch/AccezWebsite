@@ -20,7 +20,7 @@ export const RIYADH_CENTRE: HeroBackdrop = {
   position: 'center 45%',
 }
 
-/** A busy shopping centre: many kinds of business, people coming and going. Photo by Soonmok Kwon. Service providers. */
+/** A busy shopping centre: many kinds of business, people coming and going. Photo by Soonmok Kwon. 3eesh.life. */
 export const SHOPPING_CENTRE: HeroBackdrop = {
   src: '/images/hero/shopping-centre-1600.webp',
   srcSet: '/images/hero/shopping-centre-1600.webp 1600w, /images/hero/shopping-centre-2400.webp 2400w',

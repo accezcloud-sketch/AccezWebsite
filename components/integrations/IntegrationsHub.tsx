@@ -20,11 +20,11 @@ import { INTEGRATION_GROUPS, INTEGRATION_SERVICES, INTEGRATIONS_HREF, INTEGRATIO
 const COPY = {
   en: {
     ctaTitle: 'Connect Accez to the tools you use',
-    ctaSub: 'Property managers: book a demo. Service providers: create your provider account.',
+    ctaSub: 'Property managers: book a demo. Salons, barbers and spas: get started on 3eesh.life.',
   },
   ar: {
     ctaTitle: 'اربط أكسيز بالأدوات التي تستخدمها',
-    ctaSub: 'مديرو العقارات: اطلبوا عرضًا توضيحيًا. مقدمو الخدمات: أنشئوا حساب مقدم الخدمة.',
+    ctaSub: 'مديرو العقارات: اطلبوا عرضًا توضيحيًا. الصالونات والحلاقون والسبا: ابدؤوا على 3eesh.life.',
   },
 } as const
 

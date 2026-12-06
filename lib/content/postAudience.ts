@@ -16,7 +16,7 @@ const AUDIENCES = new Set<string>(['property-managers', 'service-providers'])
 const classifier = createKeywordClassifier(
   {
     'service-providers': [
-      'service provider', 'service providers', 'barber', 'barbers', 'barbershop', 'barbershops', 'salon', 'salons',
+      '3eesh', '3eesh.life', 'service provider', 'service providers', 'service business', 'service businesses', 'barber', 'barbers', 'barbershop', 'barbershops', 'salon', 'salons',
       'spa', 'spas', 'wellness', 'beauty', 'hair', 'nail', 'nails', 'massage', 'coach', 'coaches', 'coaching',
       'personal trainer', 'personal trainers', 'fitness', 'appointment', 'appointments', 'no-show', 'no-shows',
       'walk-in', 'walk-ins', 'gift card', 'gift cards', 'marketplace listing', 'stylist', 'stylists',

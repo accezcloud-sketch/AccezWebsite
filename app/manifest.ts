@@ -10,7 +10,7 @@ export default function manifest(): MetadataRoute.Manifest {
     // project. /manifest.webmanifest is public and crawlable, so it was a
     // machine-readable description of the wrong company sitting at a well-known
     // URL, contradicting every other description on the site.
-    name: 'Accez | Property Management & Service Marketplace for Saudi Arabia',
+    name: 'Accez | Property Management for Saudi Arabia, and 3eesh.life',
     short_name: 'Accez',
     description:
       'One platform, two solutions for Saudi Arabia: property management, and booking for barbers, salons, spas and coaches. In Arabic and English.',

@@ -42,8 +42,8 @@ const SOLUTION_CTA: Record<string, Record<Locale, { title: string; subtitle: str
     photo: RIYADH_CENTRE,
   },
   'service-providers': {
-    en: { title: 'Ready to take bookings?', subtitle: 'Create your provider account and add your services.' },
-    ar: { title: 'مستعد لاستقبال الحجوزات؟', subtitle: 'أنشئ حساب مقدم الخدمة وأضف خدماتك.' },
+    en: { title: 'Ready to take bookings?', subtitle: 'Open your 3eesh.life account and add your services.' },
+    ar: { title: 'مستعد لاستقبال الحجوزات؟', subtitle: 'افتح حسابك على 3eesh.life وأضف خدماتك.' },
     photo: SHOPPING_CENTRE,
   },
 }

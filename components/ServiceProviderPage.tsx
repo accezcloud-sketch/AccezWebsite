@@ -24,10 +24,11 @@ interface Area {
 
 const CONTENT = {
   en: {
+    eyebrow: '3eesh.life',
     title: 'Your bookings, customers and team',
     accent: 'in one place',
-    subtitle: 'For barbers, salons, spas, coaches and other businesses that take appointments.',
-    ctaPrimary: 'Create a provider account',
+    subtitle: '3eesh.life is the booking platform for barbers, salons, spas, coaches and other businesses that take appointments.',
+    ctaPrimary: 'Get started on 3eesh.life',
     ctaPricing: 'See plans and pricing',
     areas: [
       {
@@ -61,18 +62,19 @@ const CONTENT = {
     ],
     stepsTitle: 'Live in three steps',
     steps: [
-      { title: 'Create your account', text: 'Sign up as a service provider' },
+      { title: 'Create your account', text: 'Open your business account on 3eesh.life' },
       { title: 'Add your services', text: 'Prices, durations, hours and team' },
       { title: 'Take bookings', text: 'Every booking lands in your dashboard' },
     ],
     ctaTitle: 'Ready to take bookings?',
-    ctaSubtitle: 'Create your provider account and add your services.',
+    ctaSubtitle: 'Open your 3eesh.life account and add your services.',
   },
   ar: {
+    eyebrow: '3eesh.life',
     title: 'حجوزاتك وعملاؤك وفريقك',
     accent: 'في مكان واحد',
-    subtitle: 'للحلاقين والصالونات والمنتجعات الصحية والمدربين وغيرهم من الأنشطة التي تعمل بالمواعيد.',
-    ctaPrimary: 'أنشئ حساب مقدم خدمة',
+    subtitle: '3eesh.life منصة الحجز للحلاقين والصالونات والمنتجعات الصحية والمدربين وغيرهم من الأنشطة التي تعمل بالمواعيد.',
+    ctaPrimary: 'ابدأ على 3eesh.life',
     ctaPricing: 'اطّلع على الخطط والأسعار',
     areas: [
       {
@@ -106,19 +108,20 @@ const CONTENT = {
     ],
     stepsTitle: 'ابدأ في ثلاث خطوات',
     steps: [
-      { title: 'أنشئ حسابك', text: 'سجّل كمقدم خدمة' },
+      { title: 'أنشئ حسابك', text: 'افتح حساب نشاطك على 3eesh.life' },
       { title: 'أضف خدماتك', text: 'الأسعار والمدد والساعات والفريق' },
       { title: 'استقبل الحجوزات', text: 'يصل كل حجز إلى لوحة التحكم' },
     ],
     ctaTitle: 'مستعد لاستقبال الحجوزات؟',
-    ctaSubtitle: 'أنشئ حساب مقدم الخدمة وأضف خدماتك.',
+    ctaSubtitle: 'افتح حسابك على 3eesh.life وأضف خدماتك.',
   },
 } as const
 
 const MORE_ICONS = [TicketPercent, Award, ListOrdered, Gift, Tag, Star, Scissors, MessageSquareText]
 
 /**
- * /solutions/service-providers/: the service provider solution, shown with
+ * /solutions/service-providers/: 3eesh.life (formerly the service provider
+ * solution), shown with
  * real screens. Each area is a few steps; choosing one shows its screen.
  */
 export default function ServiceProviderPage({ locale }: { locale: Locale }) {
@@ -128,6 +131,7 @@ export default function ServiceProviderPage({ locale }: { locale: Locale }) {
     <>
       <Band shade="base">
         <CenteredHero
+          eyebrow={t.eyebrow}
           title={t.title}
           accent={t.accent}
           subtitle={t.subtitle}

@@ -120,21 +120,21 @@ export function softwareApplicationSchema(locale: Locale, description: string) {
       'Billing, invoices and refunds',
       'Work orders',
       'Email templates, SMS and one inbox',
-      'Service provider marketplace and bookings',
+      '3eesh.life bookings and marketplace for salons, barbers and spas',
     ],
   }
 }
 
 export { providerPlanPrices }
 
-/** The service-provider marketplace, for the Service Providers page in either language. */
+/** 3eesh.life (formerly the Accez service provider marketplace), for its page in either language. */
 export function providerMarketplaceSchema(locale: Locale, description: string) {
   const prices = providerPlanPrices()
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: locale === 'ar' ? 'سوق مقدمي الخدمات في أكسيز' : 'Accez Service Provider Marketplace',
-    serviceType: 'Online marketplace listing for service providers',
+    name: '3eesh.life',
+    serviceType: 'Online booking and marketplace listing for salons, barbers, spas and trainers',
     provider: { '@id': ORGANIZATION_ID },
     areaServed: 'SA',
     description,

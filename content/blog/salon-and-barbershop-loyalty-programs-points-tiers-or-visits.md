@@ -96,13 +96,13 @@ The best loyalty program for your salon or barbershop in Saudi Arabia depends on
 
 It's also worth noting that hybrid models are possible. For instance, you could have a tiered system where customers in higher tiers earn points at an accelerated rate.
 
-## How Accez Supports Your Loyalty Initiatives
+## How 3eesh.life Supports Your Loyalty Initiatives
 
-Managing customer loyalty programs, tracking visits, and understanding client spend are crucial for salon and barbershop success. Accez provides tools that can help streamline these efforts, ensuring your loyalty initiatives are well-supported by your operational systems.
+Managing customer loyalty programs, tracking visits, and understanding client spend are crucial for salon and barbershop success. 3eesh.life provides tools that can help streamline these efforts, ensuring your loyalty initiatives are well-supported by your operational systems.
 
-## Tracking Customer History and Rewards with Accez
+## Tracking Customer History and Rewards with 3eesh.life
 
-Accez’s service provider solution offers features designed to help you manage your customer relationships and loyalty programs effectively.
+3eesh.life offers features designed to help you manage your customer relationships and loyalty programs effectively.
 
 *   **Customer Records:** Maintain detailed records of each customer, including their visit history, total spend, and last visit date. This information is invaluable for identifying your most loyal clients and understanding their patterns.
 *   **Loyalty Points:** Implement and manage a loyalty points system directly within the platform. Customers can earn points for services, and you can configure redemption options to suit your program.
@@ -135,11 +135,11 @@ Ensure profitability by carefully calculating the cost of rewards against the pr
 *   Visit-based programs are simple and directly encourage repeat appointments.
 *   The best program choice depends on your business goals, client base, and operational capacity.
 *   Consider hybrid models that combine elements of different program types.
-*   Tools like Accez can help manage customer data, loyalty points, and promotions efficiently.
+*   Tools like 3eesh.life can help manage customer data, loyalty points, and promotions efficiently.
 
-*This article is general information for service providers and is not legal, tax, or financial advice. Confirm specifics with a qualified professional.*
+*This article is general information for salons and other service businesses and is not legal, tax, or financial advice. Confirm specifics with a qualified professional.*
 
-See how the [Accez service provider solution](/solutions/service-providers/) keeps this in one place.
+See how [3eesh.life](/solutions/service-providers/) keeps this in one place.
 
 <!-- AR -->
 
@@ -218,13 +218,13 @@ See how the [Accez service provider solution](/solutions/service-providers/) kee
 
 تجدر الإشارة أيضاً إلى أن النماذج الهجينة ممكنة. على سبيل المثال، يمكنك أن يكون لديك نظام مستويات حيث يكسب العملاء في المستويات الأعلى النقاط بمعدل متزايد.
 
-## كيف تدعم Accez مبادرات الولاء الخاصة بك؟
+## كيف تدعم 3eesh.life مبادرات الولاء الخاصة بك؟
 
-تعد إدارة برامج ولاء العملاء، وتتبع الزيارات، وفهم إنفاق العملاء أمراً بالغ الأهمية لنجاح الصالونات والمشاغل. توفر Accez أدوات يمكن أن تساعد في تبسيط هذه الجهود، مما يضمن دعم مبادرات الولاء الخاصة بك بشكل جيد من خلال أنظمتك التشغيلية.
+تعد إدارة برامج ولاء العملاء، وتتبع الزيارات، وفهم إنفاق العملاء أمراً بالغ الأهمية لنجاح الصالونات والمشاغل. توفر 3eesh.life أدوات يمكن أن تساعد في تبسيط هذه الجهود، مما يضمن دعم مبادرات الولاء الخاصة بك بشكل جيد من خلال أنظمتك التشغيلية.
 
-## تتبع تاريخ العملاء والمكافآت مع Accez
+## تتبع تاريخ العملاء والمكافآت مع 3eesh.life
 
-يقدم حل Accez لمقدمي الخدمات ميزات مصممة لمساعدتك في إدارة علاقات العملاء وبرامج الولاء الخاصة بك بفعالية.
+يقدم 3eesh.life ميزات مصممة لمساعدتك في إدارة علاقات العملاء وبرامج الولاء الخاصة بك بفعالية.
 
 *   **سجلات العملاء:** احتفظ بسجلات مفصلة لكل عميل، بما في ذلك تاريخ زياراتهم، إجمالي إنفاقهم، وتاريخ آخر زيارة. هذه المعلومات لا تقدر بثمن لتحديد عملائك الأكثر ولاءً وفهم أنماطهم.
 *   **نقاط الولاء:** قم بتطبيق وإدارة نظام نقاط الولاء مباشرة ضمن المنصة. يمكن للعملاء كسب نقاط مقابل الخدمات، ويمكنك تكوين خيارات الاستبدال لتناسب برنامجك.
@@ -257,10 +257,8 @@ See how the [Accez service provider solution](/solutions/service-providers/) kee
 *   برامج الزيارات بسيطة وتشجع بشكل مباشر على الحجوزات المتكررة.
 *   يعتمد اختيار البرنامج الأمثل على أهداف عملك، قاعدة عملائك، وقدرتك التشغيلية.
 *   ضع في اعتبارك النماذج الهجينة التي تجمع بين عناصر أنواع البرامج المختلفة.
-*   أدوات مثل Accez يمكن أن تساعد في إدارة بيانات العملاء، نقاط الولاء، والعروض الترويجية بكفاءة.
+*   أدوات مثل 3eesh.life يمكن أن تساعد في إدارة بيانات العملاء، نقاط الولاء، والعروض الترويجية بكفاءة.
 
-*هذا المقال هو معلومات عامة لمقدمي الخدمات وليس استشارة قانونية أو ضريبية أو مالية. تحقق من التفاصيل مع مختص مؤهل.*
+*هذا المقال هو معلومات عامة للصالونات والأنشطة الخدمية وليس استشارة قانونية أو ضريبية أو مالية. تحقق من التفاصيل مع مختص مؤهل.*
 
-شاهد كيف يقوم حل أكسيز لمقدمي الخدمات بإبقاء هذا كله في مكان واحد.
-
-اكتشف كيف يجمع [حل أكسيز لمقدمي الخدمات](/ar/solutions/service-providers/) هذه الأعمال في مكان واحد.
+اكتشف كيف يجمع [3eesh.life](/ar/solutions/service-providers/) هذه الأعمال في مكان واحد.

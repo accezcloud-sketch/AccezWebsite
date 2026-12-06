@@ -40,7 +40,7 @@ export const SHOTS = {
   pmBilling: shot('pm', 'billing', 'Billing and payments: revenue, invoices, refunds and revenue trends', 'الفوترة والمدفوعات: الإيرادات والفواتير والمبالغ المستردة واتجاهات الإيرادات'),
   pmIntegrations: shot('pm', 'integrations', 'Integrations: Google Tag Manager, Google Analytics, Meta Pixel, Stripe, Tap and SMS', 'التكاملات: Google Tag Manager وGoogle Analytics وMeta Pixel وStripe وTap والرسائل النصية'),
   pmEmails: shot('pm', 'email-templates', 'Email templates for reservation confirmations, check-ins and cancellations', 'قوالب البريد لتأكيد الحجوزات وتسجيل الوصول والإلغاء'),
-  spDashboard: shot('sp', 'dashboard', 'Accez service provider dashboard: bookings, revenue, rating and top services', 'لوحة تحكم مقدم الخدمة في أكسيز: الحجوزات والإيرادات والتقييم وأكثر الخدمات طلبًا'),
+  spDashboard: shot('sp', 'dashboard', '3eesh.life business dashboard: bookings, revenue, rating and top services', 'لوحة تحكم النشاط في 3eesh.life: الحجوزات والإيرادات والتقييم وأكثر الخدمات طلبًا'),
   spBookings: shot('sp', 'bookings', 'Bookings: accept, start, complete or mark a no-show', 'الحجوزات: القبول والبدء والإكمال أو تسجيل عدم الحضور'),
   spCustomers: shot('sp', 'customers', 'The customer list with visits, lifetime spend and last visit', 'قائمة العملاء مع عدد الزيارات وإجمالي الإنفاق وآخر زيارة'),
   spTeam: shot('sp', 'team', 'The team: each member has a login and their own services', 'الفريق: لكل عضو تسجيل دخول وخدماته الخاصة'),

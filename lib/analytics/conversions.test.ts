@@ -4,7 +4,7 @@ import { classifyClick, thankYouEvent, thankYouUrl } from './conversions'
 describe('classifyClick', () => {
   it('recognises sign-up links for both audiences', () => {
     expect(classifyClick('https://portal.accez.cloud/sign-up')).toEqual({ event: 'sign_up_click', params: { audience: 'property_manager' } })
-    expect(classifyClick('https://provider.accez.cloud/sp/signup/')).toEqual({ event: 'sign_up_click', params: { audience: 'service_provider' } })
+    expect(classifyClick('https://partners.3eesh.life/sp/login/')).toEqual({ event: 'sign_up_click', params: { audience: 'service_provider' } })
   })
 
   it('recognises WhatsApp contact links but not WhatsApp share links', () => {

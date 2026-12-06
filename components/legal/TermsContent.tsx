@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { TERMS_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '25 August 2026'
+const LAST_UPDATED = '6 December 2026'
 const EFFECTIVE = '25 August 2026'
 
 export default function TermsContent({ audience }: { audience: AudienceView }) {
@@ -10,7 +10,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
     <LegalLayout
       locale="en"
       title="Terms of Service"
-      subtitle={audience === 'pm' ? 'The agreement between you and Cloud Valley LLC governing your use of the Accez property management platform.' : 'The agreement between you and Cloud Valley LLC governing your use of the Accez service marketplace.'}
+      subtitle={audience === 'pm' ? 'The agreement between you and Cloud Valley LLC governing your use of the Accez property management platform.' : 'The agreement between you and Cloud Valley LLC governing your use of 3eesh.life, the booking platform and marketplace for service businesses.'}
       lastUpdated={LAST_UPDATED}
       effectiveDate={EFFECTIVE}
       doc="terms"
@@ -38,9 +38,9 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         <p>These Terms govern your use of:</p>
         <ul>
           <Only for="pm" as="li">the Accez web platform, portals and mobile applications; and</Only>
-          <Only for="sp" as="li">the Accez web platform, portals and mobile applications;</Only>
+          <Only for="sp" as="li">the 3eesh.life web platform, partner portal and mobile applications;</Only>
           <Only for="sp" as="li">
-            the <strong>Accez marketplace</strong>, where customers browse and book services; and
+            the <strong>3eesh.life marketplace</strong>, where customers browse and book services; and
           </Only>
           <li>any related APIs, integrations and support we provide.</li>
         </ul>
@@ -78,9 +78,9 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </Only>
         <Only for="sp">
           <p>
-            <strong>What you get.</strong> Two things. A <strong>listing on the Accez
+            <strong>What you get.</strong> Two things. A <strong>listing on the 3eesh.life
             marketplace</strong>, where customers browse businesses, pick a service and a time and
-            book you; and the <strong>service provider portal</strong>, where you set up your
+            book you; and the <strong>3eesh.life partner portal</strong>, where you set up your
             business profile and venue, publish services with their durations and prices, manage
             your calendar and availability, add staff with their schedules and assign bookings to
             them, and see your bookings and billing. We list you and take the booking. We do not
@@ -143,7 +143,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </p>
         <Only for="sp">
           <p>
-            <strong>Provider plan tiers.</strong> Provider listings run on tiers: a free tier
+            <strong>3eesh.life plan tiers.</strong> Listings run on tiers: a free tier
             and paid tiers. The tiers available to you, their prices and what each includes are shown
             in the plan picker when you set up your business and in your billing page afterwards.
             Some features are limited on the free and entry tiers. Choosing a paid plan takes you to
@@ -152,8 +152,9 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           <LegalCallout tone="warning" title="The free tier costs a commission instead of a fee">
             <p>
               The free tier has <strong>no time limit and no recurring fee</strong>. Instead, we
-              charge a commission of <strong>10% of the value of each booking</strong> you take
-              through the marketplace while you are on it.
+              charge a commission of <strong>5% of the value of the first booking each new client
+              makes with you through the marketplace</strong> while you are on it. Bookings you take
+              directly, and later bookings from the same client, carry no commission.
             </p>
           </LegalCallout>
         </Only>
@@ -262,10 +263,10 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             rows={[
               [
                 'Marketplace bookings',
-                'On the Free plan, a commission of 10% of each booking. The fee for your account is shown in your provider dashboard.',
+                'A commission on the first booking each new client makes with you through the marketplace: 5% on the Free plan and 3.5% on the Growth plan. Direct bookings and later bookings from the same client carry no commission. The fee for your account is shown in your 3eesh.life dashboard.',
               ],
             ]}
-            caption="The fee applicable to your account is shown in your provider dashboard. We may agree different rates with individual providers."
+            caption="The fee applicable to your account is shown in your 3eesh.life dashboard. We may agree different rates with individual businesses."
           />
         </Only>
         <p><strong>How the fee is calculated:</strong></p>
@@ -374,10 +375,10 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </p>
       </S>
 
-      <S id="providers" title="Service providers on the marketplace">
+      <S id="providers" title="Businesses on the 3eesh.life marketplace">
         <p>
           You are an <strong>independent business</strong>. Nothing in these Terms creates an
-          employment, agency, partnership or joint-venture relationship between you and Accez. You
+          employment, agency, partnership or joint-venture relationship between you and us. You
           decide what services you offer, your prices, your availability and how you perform the
           work. You are responsible for your own licences, permits, insurance, tax, staff and
           equipment.

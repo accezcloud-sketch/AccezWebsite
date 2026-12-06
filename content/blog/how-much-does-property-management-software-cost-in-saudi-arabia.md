@@ -51,14 +51,14 @@ Most vendors use one of five models, or a mix of them. The examples below come f
 | Per listing or per unit | A fixed amount for each listing or unit, every month | [Guesty](https://www.guesty.com/pricing/) states that Guesty Lite starts at $9 per listing per month | Small short-term rental portfolios | The bill grows with every unit you add |
 | Flat tier | One monthly price per tier, with a limit on properties or features | [Buildium](https://www.buildium.com/pricing/) lists Essential starting at $62 per month, Growth at $192 and Premium at $400 | Teams that want a predictable bill | What happens when you pass the tier limit |
 | Tiered by property count | A price per tier, where each tier allows a set number of properties | [Accez property manager plans](/pricing/property-managers/): Basic SAR 40 per month for 3 properties, Professional SAR 150 per month for 10 properties, both with unlimited units | Portfolios with many units per building | Moving up a tier when you add a property |
-| Per booking or commission | A percentage of each completed booking, sometimes with a lower subscription | [Accez service provider plans](/pricing/service-providers/): a 10% platform fee per booking on the Free plan | Businesses with uneven booking volumes | The fee scales with your revenue |
+| Per booking or commission | A percentage of each completed booking, sometimes with a lower subscription | [3eesh.life plans](/pricing/service-providers/): a 5% fee on a new client's first marketplace booking on the Free plan, none on direct bookings | Businesses with uneven booking volumes | The fee scales with your revenue |
 | Custom quote | Priced to your portfolio after a sales call | Guesty states that Guesty Pro is priced by your number of listings; Accez Enterprise is tailored to the portfolio | Large portfolios and companies | Onboarding, contract length and add-ons in the quote |
 
 There is no single best model. A per-unit price is fair for a few scattered apartments but adds up quickly in a large residential building. A tier priced by property count suits buildings with many units, because the number of units does not change the price. A commission model is easy to start with, but on a busy month it can cost more than a fixed fee.
 
 ## What Accez Costs
 
-Accez has two independent solutions, each with its own plans. Property managers use the property management solution; barbers, salons, spas, coaches and other appointment businesses use the service provider solution. The two are priced separately.
+Accez has two independent solutions, each with its own plans. Property managers use the property management solution; barbers, salons, spas, coaches and other appointment businesses use 3eesh.life. The two are priced separately.
 
 ### Property manager plans
 
@@ -73,15 +73,14 @@ These are the plans shown on the [Accez property manager pricing page](/pricing/
 
 If you cancel a paid subscription, it stays active until the end of the period you have already paid for and then does not renew.
 
-### Service provider plans
+### 3eesh.life plans
 
-These are the plans shown on the [Accez service provider pricing page](/pricing/service-providers/). Every plan includes a marketplace listing. On the Free plan, Accez takes a 10% platform fee on each booking.
+These are the plans shown on the [3eesh.life pricing page](/pricing/service-providers/). Every plan includes a marketplace listing. Direct bookings carry no platform fee; the fee applies once, to a new client's first marketplace booking.
 
 | Plan | Price | What the plan includes |
 |---|---|---|
-| Free | Free, with a 10% platform fee per booking | Public marketplace listing, 1 staff member, up to 5 services, provider dashboard, ratings and reviews |
-| Starter | SAR 75 per month | Everything in Free, up to 20 services |
-| Growth | SAR 184 per month | Everything in Starter, up to 5 staff members, up to 100 services, promo codes |
+| Free | Free, with a 5% fee on a new client's first marketplace booking | Public marketplace listing, online booking and calendar, up to 10 staff members, up to 20 services, ratings and reviews |
+| Growth | SAR 185 per month, with a 3.5% fee on a new client's first marketplace booking | Everything in Free, unlimited staff and services, promo codes, priority listing, basic analytics |
 
 ## The Costs That Do Not Appear on the Pricing Page
 
@@ -153,7 +152,7 @@ Start monthly while you test the system with real data. Move to yearly once you 
 - Property management software in Saudi Arabia ranges from free plans to custom quotes; the pricing model matters as much as the headline price.
 - The five common models are per listing or unit, flat tier, tiered by property count, commission per booking and custom quote.
 - Accez property manager plans: Free, Basic at SAR 40 per month for 3 properties, Professional at SAR 150 per month for 10 properties (both with unlimited units), and Enterprise tailored to the portfolio.
-- Accez service provider plans: Free with a 10% platform fee per booking, Starter at SAR 75 per month, Growth at SAR 184 per month.
+- 3eesh.life plans: Free for up to 10 staff and Growth at SAR 185 per month, with a 5% or 3.5% fee on a new client's first marketplace booking and none on direct bookings.
 - Payment processing, channel commissions, onboarding, add-ons and 15% VAT can outweigh the subscription; put them all in one comparison.
 - Count your properties and units, including next year's growth, before you request any quote.
 
@@ -191,14 +190,14 @@ See what the Accez property management solution includes on the [property manage
 | لكل إعلان أو وحدة | مبلغ ثابت لكل إعلان أو وحدة شهريًا | تذكر [Guesty](https://www.guesty.com/pricing/) أن باقة Guesty Lite تبدأ من 9 دولارات لكل إعلان شهريًا | محافظ الإيجار قصير الأجل الصغيرة | الفاتورة تكبر مع كل وحدة تضيفها |
 | باقة ثابتة | سعر شهري واحد لكل باقة مع حد للعقارات أو المزايا | تعرض [Buildium](https://www.buildium.com/pricing/) باقة Essential بدءًا من 62 دولارًا شهريًا، وGrowth بـ 192 دولارًا، وPremium بـ 400 دولار | الفرق التي تريد فاتورة متوقعة | ما يحدث عند تجاوز حد الباقة |
 | باقات حسب عدد العقارات | سعر لكل باقة تسمح بعدد محدد من العقارات | [باقات أكسيز لمديري العقارات](/ar/pricing/property-managers/): الأساسية بـ 40 ريالًا شهريًا لثلاثة عقارات، والاحترافية بـ 150 ريالًا شهريًا لعشرة عقارات، وكلتاهما بوحدات غير محدودة | المحافظ التي تضم وحدات كثيرة في كل مبنى | الانتقال إلى باقة أعلى عند إضافة عقار |
-| لكل حجز أو بالعمولة | نسبة من كل حجز مكتمل، أحيانًا مع اشتراك أقل | [باقات أكسيز لمقدمي الخدمات](/ar/pricing/service-providers/): رسوم منصة 10% لكل حجز في الباقة المجانية | الأنشطة ذات الحجوزات المتفاوتة | الرسوم ترتفع مع إيراداتك |
+| لكل حجز أو بالعمولة | نسبة من كل حجز مكتمل، أحيانًا مع اشتراك أقل | [باقات 3eesh.life](/ar/pricing/service-providers/): رسوم 5% على أول حجز لعميل جديد من السوق في الباقة المجانية، وبلا رسوم على الحجوزات المباشرة | الأنشطة ذات الحجوزات المتفاوتة | الرسوم ترتفع مع إيراداتك |
 | عرض سعر مخصص | يُسعّر حسب محفظتك بعد التواصل مع المبيعات | تذكر Guesty أن باقة Guesty Pro تُسعّر حسب عدد الإعلانات، وباقة المؤسسات في أكسيز مصممة حسب المحفظة | المحافظ الكبيرة والشركات | الإعداد ومدة العقد والإضافات داخل العرض |
 
 لا يوجد نموذج أفضل في كل الحالات. فالتسعير لكل وحدة عادل لعدد قليل من الشقق المتفرقة، لكنه يتراكم بسرعة في مبنى سكني كبير. والتسعير حسب عدد العقارات يناسب المباني ذات الوحدات الكثيرة لأن عدد الوحدات لا يغير السعر. ونموذج العمولة سهل في البداية، لكنه قد يكلف في الشهر المزدحم أكثر من رسوم ثابتة.
 
 ## كم تكلفة أكسيز
 
-يضم أكسيز حلّين مستقلين لكل منهما باقاته. يستخدم مديرو العقارات حل إدارة العقارات، بينما يستخدم الحلاقون والصالونات والمنتجعات والمدربون وغيرهم من أنشطة المواعيد حل مقدمي الخدمات، ولكل حل تسعيره المنفصل.
+يضم أكسيز حلّين مستقلين لكل منهما باقاته. يستخدم مديرو العقارات حل إدارة العقارات، بينما يستخدم الحلاقون والصالونات والمنتجعات والمدربون وغيرهم من أنشطة المواعيد 3eesh.life، ولكل حل تسعيره المنفصل.
 
 ### باقات مديري العقارات
 
@@ -213,15 +212,14 @@ See what the Accez property management solution includes on the [property manage
 
 وإذا ألغيت اشتراكًا مدفوعًا، يبقى نشطًا حتى نهاية المدة المدفوعة ثم لا يتجدد.
 
-### باقات مقدمي الخدمات
+### باقات 3eesh.life
 
-هذه الباقات كما تظهر في [صفحة أسعار أكسيز لمقدمي الخدمات](/ar/pricing/service-providers/). كل باقة تشمل صفحة في السوق. وفي الباقة المجانية تتقاضى أكسيز رسوم منصة 10% على كل حجز.
+هذه الباقات كما تظهر في [صفحة أسعار 3eesh.life](/ar/pricing/service-providers/). كل باقة تشمل صفحة في السوق. ولا رسوم منصة على الحجوزات المباشرة، وتُطبق الرسوم مرة واحدة على أول حجز لعميل جديد من السوق.
 
 | الباقة | السعر | ما تتضمنه الباقة |
 |---|---|---|
-| المجانية | مجانًا، مع رسوم منصة 10% لكل حجز | صفحة عامة في السوق، وموظف واحد، وحتى 5 خدمات، ولوحة تحكم مقدم الخدمة، والتقييمات والمراجعات |
-| المبتدئة | 75 ريالًا شهريًا | كل ما في المجانية، وحتى 20 خدمة |
-| النمو | 184 ريالًا شهريًا | كل ما في المبتدئة، وحتى 5 موظفين، وحتى 100 خدمة، وأكواد الخصم |
+| المجانية | مجانًا، مع رسوم 5% على أول حجز لعميل جديد من السوق | صفحة عامة في السوق، والحجز عبر الإنترنت والتقويم، وحتى 10 موظفين، وحتى 20 خدمة، والتقييمات والمراجعات |
+| النمو | 185 ريالًا شهريًا، مع رسوم 3.5% على أول حجز لعميل جديد من السوق | كل ما في المجانية، وعدد غير محدود من الموظفين والخدمات، وأكواد الخصم، والأولوية في الظهور، والتحليلات الأساسية |
 
 ## التكاليف التي لا تظهر في صفحة الأسعار
 
@@ -293,7 +291,7 @@ See what the Accez property management solution includes on the [property manage
 - تتراوح تكلفة برامج إدارة العقارات في السعودية بين الباقات المجانية وعروض الأسعار المخصصة، ونموذج التسعير لا يقل أهمية عن السعر المعلن.
 - النماذج الخمسة الشائعة: لكل إعلان أو وحدة، والباقة الثابتة، والباقات حسب عدد العقارات، والعمولة على كل حجز، وعرض السعر المخصص.
 - باقات أكسيز لمديري العقارات: المجانية، والأساسية بـ 40 ريالًا شهريًا لثلاثة عقارات، والاحترافية بـ 150 ريالًا شهريًا لعشرة عقارات (وكلتاهما بوحدات غير محدودة)، والمؤسسات المصممة حسب المحفظة.
-- باقات أكسيز لمقدمي الخدمات: المجانية برسوم منصة 10% لكل حجز، والمبتدئة بـ 75 ريالًا شهريًا، والنمو بـ 184 ريالًا شهريًا.
+- باقات 3eesh.life: المجانية لما يصل إلى 10 موظفين، والنمو بـ185 ريالًا شهريًا، مع رسوم 5% أو 3.5% على أول حجز لعميل جديد من السوق وبلا رسوم على الحجوزات المباشرة.
 - قد تفوق رسوم المعالجة وعمولات القنوات والإعداد والإضافات وضريبة 15% قيمة الاشتراك، فضعها كلها في مقارنة واحدة.
 - احصر عقاراتك ووحداتك، مع نمو العام المقبل، قبل طلب أي عرض سعر.
 
