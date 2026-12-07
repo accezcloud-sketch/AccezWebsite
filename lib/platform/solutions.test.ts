@@ -15,9 +15,9 @@ describe('PLATFORM_SOLUTIONS', () => {
         expect(field.en.trim(), s.key).not.toBe('')
         expect(field.ar.trim(), s.key).not.toBe('')
       }
-      // Every field but the name is written in Arabic; a brand name such as
-      // 3eesh.life is written in Latin letters in both languages.
-      for (const field of [s.pageTitle, s.pageDescription, s.audience, s.role, s.roleSummary, s.summary, s.pricingNote]) {
+      // Every field but the name and the sign-in role is written in Arabic; a
+      // brand name such as 3eesh.life is written in Latin letters in both languages.
+      for (const field of [s.pageTitle, s.pageDescription, s.audience, s.roleSummary, s.summary, s.pricingNote]) {
         expect(field.ar, s.key).toMatch(/[؀-ۿ]/)
       }
     }

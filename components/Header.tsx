@@ -15,6 +15,7 @@ import MobileNavGroup from '@/components/nav/MobileNavGroup'
 import type { NavSection } from '@/components/nav/types'
 import { activeNavSection, isCurrentPath, type NavSectionKey } from '@/lib/nav/activeSection'
 import { REGULATIONS_HUB_ROUTE, RESOURCE_MENU } from '@/lib/resources/routes'
+import SolutionLogo from '@/components/ui/SolutionLogo'
 
 /** Pages whose top is a photo (components/hero/photos.ts): the header starts in white on it. */
 const PHOTO_TOPS = new Set(['/', '/ar', '/solutions/property-managers', '/ar/solutions/property-managers', '/solutions/3eesh-life', '/ar/solutions/3eesh-life'])
@@ -92,7 +93,7 @@ export default function Header() {
 
   // Sign in: each solution has its own portal, so the menu names the role.
   const signInSections: NavSection[] = [
-    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.role[language], description: s.roleSummary[language], href: s.loginUrl, external: true, intent: 'sign-in' as const })) },
+    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.role[language], href: s.loginUrl, external: true, intent: 'sign-in' as const, logo: s.logo })) },
   ]
 
   // Before scrolling, on a photo, the header is white text on the photo.
@@ -206,7 +207,8 @@ export default function Header() {
                   <div className="mt-3 pt-3 flex flex-col gap-1" style={{ borderTop: '1px solid var(--border)' }}>
                     <p className="text-xs pb-1 text-muted">{t.header.signIn}</p>
                     {PLATFORM_SOLUTIONS.map((s) => (
-                      <a key={s.key} href={s.loginUrl} target="_blank" rel="noopener noreferrer" data-intent="sign-in" onClick={closeMobile} className="text-soft hover:text-strong font-medium transition-colors duration-200 py-2">
+                      <a key={s.key} href={s.loginUrl} target="_blank" rel="noopener noreferrer" data-intent="sign-in" onClick={closeMobile} className="inline-flex items-center gap-2 text-soft hover:text-strong font-medium transition-colors duration-200 py-2">
+                        <SolutionLogo solution={s} height={16} />
                         {s.role[language]}
                       </a>
                     ))}
