@@ -3,6 +3,8 @@ import type { Locale } from '@/lib/i18n'
 import { PROVIDER_SIGN_UP } from '@/lib/links'
 import { PROVIDER_PRICING_COPY } from '@/lib/content/providerPricing'
 import SectionHeader from '@/components/SectionHeader'
+import SolutionLogo from '@/components/ui/SolutionLogo'
+import { solutionByKey } from '@/lib/platform/solutions'
 
 /** 3eesh.life plans. Used on the 3eesh.life and Pricing pages. */
 export default function ProviderPricing({ headingLevel = 'h2', locale: language }: { headingLevel?: 'h1' | 'h2'; locale: Locale }) {
@@ -18,7 +20,7 @@ export default function ProviderPricing({ headingLevel = 'h2', locale: language 
             <section id="provider-pricing" className="py-20" style={{ background: 'var(--section-bg, var(--bg))' }}>
         <div className="container mx-auto px-4">
           <div>
-            <SectionHeader eyebrow={p.pricingEyebrow} lead={p.pricingTitleLead} accent={p.pricingTitleAccent} subtitle={p.pricingSubtitle} isRTL={isRTL} headingLevel={headingLevel} />
+            <SectionHeader eyebrow={<><SolutionLogo solution={solutionByKey('3eesh-life')!} />{p.pricingEyebrow}</>} lead={p.pricingTitleLead} accent={p.pricingTitleAccent} subtitle={p.pricingSubtitle} isRTL={isRTL} headingLevel={headingLevel} />
           </div>
 
 
@@ -89,8 +91,6 @@ export default function ProviderPricing({ headingLevel = 'h2', locale: language 
               </div>
             ))}
           </div>
-
-          <p className="text-center mt-8 max-w-xl mx-auto" style={{ fontSize: 13, color: 'var(--text-faint)' }}>{p.pricingNote}</p>
         </div>
       </section>
   )

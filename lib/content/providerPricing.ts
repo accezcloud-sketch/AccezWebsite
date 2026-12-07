@@ -11,7 +11,7 @@ export const PROVIDER_PRICING_COPY = {
     pricingTitleLead: 'Plans for',
     pricingTitleAccent: 'salons, barbers and spas',
     pricingSubtitle:
-      'Start free with up to 10 staff. No per seat fees and no fee on bookings you take directly. 3eesh.life plans are separate from Accez property management plans.',
+      'Start free with up to 10 staff, with no per seat fees. 3eesh.life plans are separate from Accez property management plans.',
     perMonth: '/mo',
     mostPopular: 'Recommended',
     feeSuffix: "on a new client's first marketplace booking",
@@ -24,11 +24,13 @@ export const PROVIDER_PRICING_COPY = {
         cta: 'Start free',
         highlight: false,
         features: [
-          'Public listing on the 3eesh.life marketplace',
-          'Online booking and calendar',
           'Up to 10 staff members',
           'Up to 20 services',
+          'Public listing on the 3eesh.life marketplace',
+          'Online booking and calendar',
           'Ratings and reviews',
+          'Direct bookings: no fee',
+          'Card processing through Stripe or Tap, charged separately',
         ],
       },
       {
@@ -44,18 +46,18 @@ export const PROVIDER_PRICING_COPY = {
           'Promo codes',
           'Priority listing in the marketplace',
           'Basic analytics',
+          'Direct bookings: no fee',
+          'Card processing through Stripe or Tap, charged separately',
         ],
       },
     ],
-    pricingNote:
-      "Direct bookings carry no platform fee. The fee applies once, to a new client's first booking through the 3eesh.life marketplace. Card processing through Stripe or Tap is separate.",
   },
   ar: {
     pricingEyebrow: 'أسعار 3eesh.life',
     pricingTitleLead: 'خطط',
     pricingTitleAccent: 'للصالونات والحلاقين والسبا',
     pricingSubtitle:
-      'ابدأ مجانًا مع ما يصل إلى 10 موظفين. بلا رسوم لكل موظف وبلا رسوم على الحجوزات التي تستقبلها مباشرة. خطط 3eesh.life منفصلة عن خطط إدارة العقارات في أكسيز.',
+      'ابدأ مجانًا مع ما يصل إلى 10 موظفين، بلا رسوم لكل موظف. خطط 3eesh.life منفصلة عن خطط إدارة العقارات في أكسيز.',
     perMonth: '/شهريًا',
     mostPopular: 'موصى بها',
     feeSuffix: 'على أول حجز لعميل جديد من السوق',
@@ -68,11 +70,13 @@ export const PROVIDER_PRICING_COPY = {
         cta: 'ابدأ مجانًا',
         highlight: false,
         features: [
-          'صفحة عامة في سوق 3eesh.life',
-          'الحجز عبر الإنترنت والتقويم',
           'حتى 10 موظفين',
           'حتى 20 خدمة',
+          'صفحة عامة في سوق 3eesh.life',
+          'الحجز عبر الإنترنت والتقويم',
           'التقييمات والمراجعات',
+          'الحجوزات المباشرة: بلا رسوم',
+          'معالجة البطاقات عبر Stripe أو Tap، وتُحتسب بشكل منفصل',
         ],
       },
       {
@@ -88,11 +92,11 @@ export const PROVIDER_PRICING_COPY = {
           'أكواد الخصم',
           'الأولوية في الظهور بالسوق',
           'التحليلات الأساسية',
+          'الحجوزات المباشرة: بلا رسوم',
+          'معالجة البطاقات عبر Stripe أو Tap، وتُحتسب بشكل منفصل',
         ],
       },
     ],
-    pricingNote:
-      'لا رسوم منصة على الحجوزات المباشرة. تُطبق الرسوم مرة واحدة على أول حجز لعميل جديد عبر سوق 3eesh.life. ومعالجة البطاقات عبر Stripe أو Tap منفصلة.',
   },
 } as const
 

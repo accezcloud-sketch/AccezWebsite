@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 /**
  * The one section heading: a frosted label, a two-tone title and an optional
  * subtitle. Centred by default; `align="start"` sits it beside a visual.
@@ -5,7 +6,7 @@
 export default function SectionHeader({
   eyebrow, lead, accent, subtitle, headingLevel = 'h2', align = 'center', className = 'mb-12',
 }: {
-  eyebrow?: string
+  eyebrow?: ReactNode
   lead: string
   accent?: string
   subtitle?: string
@@ -21,7 +22,7 @@ export default function SectionHeader({
     <div className={`${centre ? 'text-center' : 'text-center lg:text-start'} ${className}`}>
       {eyebrow && (
         <div className={`flex mb-4 ${centre ? 'justify-center' : 'justify-center lg:justify-start'}`}>
-          <span className="ui-chip">{eyebrow}</span>
+          <span className="ui-chip inline-flex items-center gap-2">{eyebrow}</span>
         </div>
       )}
       <Heading

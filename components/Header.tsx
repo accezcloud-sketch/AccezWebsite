@@ -66,13 +66,13 @@ export default function Header() {
 
   // Solutions: one entry per solution, each opening that solution's page.
   const productSections: NavSection[] = [
-    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.name[language], description: s.roleSummary[language], href: href(s.href), logo: s.logo })) },
+    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.name[language], href: href(s.href), logo: s.logo })) },
   ]
 
   // Pricing: one entry per audience, straight to that solution's plans.
   const pricingSections: NavSection[] = [
     {
-      links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.audience[language], description: s.pricingNote[language], href: href(s.pricingHref) })),
+      links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.audience[language], href: href(s.pricingHref), logo: s.logo })),
     },
   ]
 
