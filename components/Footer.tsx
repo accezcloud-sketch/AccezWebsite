@@ -2,7 +2,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import FooterLanguageSwitch from '@/components/nav/FooterLanguageSwitch'
 import CookieSettingsButton from '@/components/nav/CookieSettingsButton'
-import { PLATFORM_SOLUTIONS } from '@/lib/platform/solutions'
+import { PLATFORM_SOLUTIONS, type PlatformSolution, type SocialNetwork } from '@/lib/platform/solutions'
 import { localeHref, type Locale } from '@/lib/i18n'
 import { LEGAL_DOCUMENTS, legalHref } from '@/lib/legal/documents'
 import { translations } from '@/translations'
@@ -11,14 +11,20 @@ import { translations } from '@/translations'
  * The site footer. No client code of its own: on server-rendered pages it
  * ships as HTML only; the language switch and "Cookie settings" are the
  * interactive parts.
+ *
+ * On a branded solution's pages (3eesh.life), pass that solution: the footer
+ * is then about it alone (its logo, line, column, policies and social
+ * accounts) and says nothing about the other solution.
  */
-export default function Footer({ locale }: { locale: Locale }) {
+export default function Footer({ locale, solution }: { locale: Locale; solution?: PlatformSolution }) {
   const currentYear = new Date().getFullYear()
   const language = locale
   const t = translations[locale]
+  const brand = solution?.brand && solution.logo ? { ...solution.brand, logo: solution.logo, solution } : undefined
 
-  const socials = [
+  const accezSocials = [
     {
+      network: 'x' as SocialNetwork,
       label: 'X (Twitter)',
       href: 'https://x.com/accez_cloud?s=11&t=IZ0q6A1iESmaQ21Jd6TKkQ',
       svg: (
@@ -28,6 +34,7 @@ export default function Footer({ locale }: { locale: Locale }) {
       ),
     },
     {
+      network: 'facebook' as SocialNetwork,
       label: 'Facebook',
       href: 'https://www.facebook.com/profile.php?id=61569153550177&mibextid=wwXIfr',
       svg: (
@@ -37,6 +44,7 @@ export default function Footer({ locale }: { locale: Locale }) {
       ),
     },
     {
+      network: 'instagram' as SocialNetwork,
       label: 'Instagram',
       href: 'https://www.instagram.com/accez.cloud?igsh=NTc4MTIwNjQ2YQ==',
       svg: (
@@ -46,6 +54,7 @@ export default function Footer({ locale }: { locale: Locale }) {
       ),
     },
     {
+      network: 'linkedin' as SocialNetwork,
       label: 'LinkedIn',
       href: 'https://www.linkedin.com/company/accez-cloud/',
       svg: (
@@ -55,6 +64,7 @@ export default function Footer({ locale }: { locale: Locale }) {
       ),
     },
     {
+      network: 'youtube' as SocialNetwork,
       label: 'YouTube',
       href: 'https://youtube.com/@accez-cloud?si=qDFn91hkrt5vBwW8',
       svg: (
@@ -74,12 +84,19 @@ export default function Footer({ locale }: { locale: Locale }) {
     },
   ]
 
+  // A branded solution links its own accounts; WhatsApp (and any network it
+  // has no account on yet) stays the shared one.
+  const socials = accezSocials.map((s) => {
+    const own = brand && 'network' in s && s.network ? brand.socials[s.network] : undefined
+    return own ? { ...s, href: own } : s
+  })
+
   type FooterLink = { label: string; href: string; external?: boolean }
 
   const columns: Array<{ heading: string; links: FooterLink[] }> = [
     // One column per solution (lib/platform/solutions.ts): its main page, its
     // pricing and its sign-up.
-    ...PLATFORM_SOLUTIONS.map((s) => ({
+    ...(brand ? [brand.solution] : PLATFORM_SOLUTIONS).map((s) => ({
       heading: s.name[language],
       links: [
         { label: language === 'ar' ? 'نظرة عامة' : 'Overview', href: s.href },
@@ -108,7 +125,7 @@ export default function Footer({ locale }: { locale: Locale }) {
     {
       heading: language === 'ar' ? 'السياسات' : 'Policies',
       links: [
-        ...LEGAL_DOCUMENTS.map((d) => ({ label: d.title[language], href: legalHref(d.key) })),
+        ...LEGAL_DOCUMENTS.map((d) => ({ label: d.title[language], href: legalHref(d.key, brand?.solution) })),
       ],
     },
   ]
@@ -120,29 +137,36 @@ export default function Footer({ locale }: { locale: Locale }) {
 
       <div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-8 lg:gap-10 py-14 lg:py-16">
+          <div className={`grid grid-cols-2 md:grid-cols-3 ${brand ? "lg:grid-cols-6" : "lg:grid-cols-7"} gap-8 lg:gap-10 py-14 lg:py-16`}>
             {/* Brand column */}
             <div className="col-span-2 md:col-span-3 lg:col-span-2 flex flex-col gap-5">
-              <Link href={localeHref("/", language)} prefetch={false} aria-label={language === 'ar' ? 'أكسيز.كلاود، الصفحة الرئيسية' : 'Accez.cloud, go to home'} className="inline-flex items-center gap-2.5 w-fit rounded-lg transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">
-                <Image
-                  src="/images/accez-logo.png"
-                  alt="Accez Logo"
-                  width={112}
-                  height={116}
-                  className="rounded-md w-7 h-auto"
-                />
-                <span
-                  className="hero-display text-strong text-lg"
-                >
-                  Accez.cloud
-                </span>
-              </Link>
+              {brand ? (
+                <Link href={localeHref(brand.solution.href, language)} prefetch={false} aria-label={brand.solution.name[language]} className="inline-flex items-center gap-2.5 w-fit rounded-lg transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">
+                  <img src={brand.logo} alt="" width={64} height={36} className="rounded-md" style={{ width: 64, height: 36 }} />
+                  <span className="hero-display text-strong text-lg">{brand.solution.name[language]}</span>
+                </Link>
+              ) : (
+                <Link href={localeHref("/", language)} prefetch={false} aria-label={language === 'ar' ? 'أكسيز.كلاود، الصفحة الرئيسية' : 'Accez.cloud, go to home'} className="inline-flex items-center gap-2.5 w-fit rounded-lg transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]">
+                  <Image
+                    src="/images/accez-logo.png"
+                    alt="Accez Logo"
+                    width={112}
+                    height={116}
+                    className="rounded-md w-7 h-auto"
+                  />
+                  <span
+                    className="hero-display text-strong text-lg"
+                  >
+                    Accez.cloud
+                  </span>
+                </Link>
+              )}
 
               <p
                 className="text-faint leading-relaxed max-w-xs"
                 style={{ fontSize: 14 }}
               >
-                {t.footer.description}
+                {brand ? brand.tagline[language] : t.footer.description}
               </p>
 
               <div className="flex items-center gap-2 flex-wrap">
@@ -205,9 +229,9 @@ export default function Footer({ locale }: { locale: Locale }) {
           >
             <div className="text-center sm:text-start">
               <p>
-                &copy; {currentYear} Accez.cloud. {t.footer.allRightsReserved}
+                &copy; {currentYear} {brand ? brand.solution.name[language] : 'Accez.cloud'}. {t.footer.allRightsReserved}
               </p>
-              <p className="mt-1 text-faint">{t.footer.companyInfo}</p>
+              <p className="mt-1 text-faint">{brand ? brand.operator[language] : t.footer.companyInfo}</p>
             </div>
 
             <div className="flex flex-wrap items-center justify-center gap-4">

@@ -64,7 +64,7 @@ export function subpageRoute(locale: Locale) {
           <main className="min-h-screen">
             <Header />
             <DetailPage {...subpageView(p, locale)} />
-            <Footer locale={locale} />
+            <Footer locale={locale} solution={solutionByKey(solution)} />
           </main>
         </>
       )

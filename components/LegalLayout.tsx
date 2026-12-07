@@ -176,7 +176,7 @@ export default function LegalLayout({
         </div>
       </section>
 
-      <Footer locale={language} />
+      <Footer locale={language} solution={solution} />
     </main>
   )
 }

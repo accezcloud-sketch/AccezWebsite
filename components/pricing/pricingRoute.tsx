@@ -39,7 +39,7 @@ export function pricingRoute(locale: Locale) {
             audience={solution.key as PostAudience}
             locale={locale}
           />
-          <Footer locale={locale} />
+          <Footer locale={locale} solution={solution} />
         </main>
       )
     },

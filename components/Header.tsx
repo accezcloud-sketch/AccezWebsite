@@ -8,7 +8,7 @@ import { usePresence } from '@/components/ui/usePresence'
 import { useLanguage } from '@/contexts/LanguageContext'
 import ThemeToggle from '@/components/ThemeToggle'
 import { localeHref } from '@/lib/i18n'
-import { PLATFORM_SOLUTIONS, solutionForPath } from '@/lib/platform/solutions'
+import { PLATFORM_SOLUTIONS, brandedSolutionForPath, solutionForPath } from '@/lib/platform/solutions'
 import { LEGAL_DOCUMENTS, legalHref } from '@/lib/legal/documents'
 import NavDropdown from '@/components/nav/NavDropdown'
 import MobileNavGroup from '@/components/nav/MobileNavGroup'
@@ -29,6 +29,8 @@ export default function Header() {
   // The main action follows the audience of the page: a provider page offers a
   // provider account, everything else a demo.
   const audienceAction = solutionForPath(pathname)?.primaryAction
+  // A solution with its own brand (3eesh.life) shows its logo on its pages.
+  const brand = brandedSolutionForPath(pathname)
   const action = audienceAction
     ? { label: audienceAction.label[language], href: audienceAction.external ? audienceAction.href : localeHref(audienceAction.href, language), external: !!audienceAction.external }
     : { label: t.header.bookDemo, href: localeHref('/#contact', language), external: false }
@@ -127,14 +129,19 @@ export default function Header() {
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
-          {/* Logo: the mark alone, linking home */}
+          {/* Logo: the mark alone, linking home. On a branded solution's pages
+              (3eesh.life) its own logo, linking to its page. */}
           <Link
-            href={href('/')}
+            href={href(brand ? brand.href : '/')}
             prefetch={false}
-            aria-label={ar ? 'أكسيز.كلاود، الصفحة الرئيسية' : 'Accez.cloud, go to home'}
+            aria-label={brand ? brand.name[language] : ar ? 'أكسيز.كلاود، الصفحة الرئيسية' : 'Accez.cloud, go to home'}
             className="flex items-center shrink-0 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-transparent"
           >
-            <Image src="/images/accez-logo.png" alt="" width={112} height={116} className="rounded-lg w-10 h-auto" priority />
+            {brand ? (
+              <img src={brand.logo} alt="" width={78} height={44} className="rounded-lg" style={{ width: 78, height: 44 }} data-brand-logo={brand.key} />
+            ) : (
+              <Image src="/images/accez-logo.png" alt="" width={112} height={116} className="rounded-lg w-10 h-auto" priority />
+            )}
           </Link>
 
           {/* Desktop navigation */}

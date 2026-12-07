@@ -16,6 +16,18 @@ export interface Bilingual {
   ar: string
 }
 
+/** The social networks the footer links to; WhatsApp is shared by every page. */
+export type SocialNetwork = 'x' | 'facebook' | 'instagram' | 'linkedin' | 'youtube'
+
+export interface SolutionBrand {
+  /** The footer's line under the logo. */
+  tagline: Bilingual
+  /** Who runs it, under the copyright (as the Terms say). */
+  operator: Bilingual
+  /** Its own accounts; a network left out falls back to the Accez account. */
+  socials: Partial<Record<SocialNetwork, string>>
+}
+
 export interface PlatformSolution {
   /** URL-safe id, also used in pricing and legal routes. */
   key: string
@@ -45,6 +57,12 @@ export interface PlatformSolution {
   loginUrl: string
   /** The solution's own logo, shown small beside its name in a few places. */
   logo?: string
+  /**
+   * A solution with its own brand: on its pages (any address with its key in
+   * it) the header shows its logo instead of the Accez mark, and the footer is
+   * about it alone, with its own description, operator line and social links.
+   */
+  brand?: SolutionBrand
   /** The main action for this audience, e.g. book a demo or create an account. */
   primaryAction: { label: Bilingual; href: string; external?: boolean }
   /** Which version of the legal documents applies (see lib/legal/audience.ts). */
@@ -104,6 +122,14 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     signUpUrl: PROVIDER_SIGN_UP,
     loginUrl: PROVIDER_LOGIN,
     logo: '/images/3eesh-logo.svg',
+    brand: {
+      tagline: {
+        en: '3eesh.life: bookings for salons, barbers, spas and personal trainers in Saudi Arabia.',
+        ar: '3eesh.life: حجوزات الصالونات والحلاقين والسبا والمدربين الشخصيين في السعودية.',
+      },
+      operator: { en: '3eesh.life is operated by Cloud Valley LLC', ar: '3eesh.life منصة تُشغّلها شركة كلاود فالي' },
+      socials: {},
+    },
     legalAudience: 'sp',
     primaryAction: { label: { en: 'Get started on 3eesh.life', ar: 'ابدأ على 3eesh.life' }, href: PROVIDER_SIGN_UP, external: true },
   },
@@ -120,6 +146,12 @@ export function solutionByKey(key: string): PlatformSolution | undefined {
 export function solutionForPath(pathname: string): PlatformSolution | undefined {
   const segments = pathname.split('/').filter(Boolean)
   return PLATFORM_SOLUTIONS.find((s) => segments.includes(s.key))
+}
+
+/** The solution whose own brand a page carries (header logo, footer), if any. */
+export function brandedSolutionForPath(pathname: string): (PlatformSolution & { brand: SolutionBrand; logo: string }) | undefined {
+  const s = solutionForPath(pathname)
+  return s?.brand && s.logo ? (s as PlatformSolution & { brand: SolutionBrand; logo: string }) : undefined
 }
 
 export const pick = (b: Bilingual, locale: 'en' | 'ar') => b[locale]

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { PLATFORM_SOLUTIONS, solutionByKey } from './solutions'
+import { PLATFORM_SOLUTIONS, brandedSolutionForPath, solutionByKey } from './solutions'
 import { TITLE_MAX, TITLE_SUFFIX } from '@/lib/site'
 
 describe('PLATFORM_SOLUTIONS', () => {
@@ -78,5 +78,32 @@ describe('solutionForPath', () => {
 
   it('gives every solution a main action', () => {
     for (const s of PLATFORM_SOLUTIONS) expect(s.primaryAction.label.en, s.key).toBeTruthy()
+  })
+})
+
+describe('brandedSolutionForPath', () => {
+  it('gives every 3eesh.life page its own brand, in both languages', () => {
+    for (const path of ['/solutions/3eesh-life/', '/pricing/3eesh-life/', '/terms/3eesh-life/', '/privacy/3eesh-life/', '/refund-policy/3eesh-life/']) {
+      expect(brandedSolutionForPath(path)?.key, path).toBe('3eesh-life')
+      expect(brandedSolutionForPath(`/ar${path}`)?.key, `/ar${path}`).toBe('3eesh-life')
+    }
+  })
+
+  it('keeps the Accez brand everywhere else', () => {
+    for (const path of ['/', '/ar', '/about/', '/solutions/property-managers/', '/pricing/property-managers/', '/terms/', '/blog/accez-vs-fresha-salon-booking-software-pricing/']) {
+      expect(brandedSolutionForPath(path), path).toBeUndefined()
+    }
+  })
+
+  it('has a complete brand for every solution that has one', () => {
+    for (const s of PLATFORM_SOLUTIONS.filter((x) => x.brand)) {
+      expect(s.logo, s.key).toBeTruthy()
+      for (const l of ['en', 'ar'] as const) {
+        expect(s.brand!.tagline[l], s.key).toBeTruthy()
+        expect(s.brand!.operator[l], s.key).toBeTruthy()
+        expect(`${s.brand!.tagline[l]} ${s.brand!.operator[l]}`, s.key).not.toMatch(/[–—]| - /)
+      }
+      for (const url of Object.values(s.brand!.socials)) expect(url, s.key).toMatch(/^https:\/\//)
+    }
   })
 })
