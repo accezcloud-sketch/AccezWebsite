@@ -127,7 +127,7 @@ export function softwareApplicationSchema(locale: Locale, description: string) {
 
 export { providerPlanPrices }
 
-/** 3eesh.life (formerly the Accez service provider marketplace), for its page in either language. */
+/** 3eesh.life, for its page in either language. */
 export function providerMarketplaceSchema(locale: Locale, description: string) {
   const prices = providerPlanPrices()
   return {

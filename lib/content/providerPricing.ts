@@ -1,5 +1,5 @@
 /**
- * Copy for the 3eesh.life plans (formerly the Accez service provider plans),
+ * Copy for the 3eesh.life plans,
  * in both languages. Plain data, shared by the 3eesh.life page and the
  * Pricing page. Plans confirmed by the owner's team, 26 Nov 2026: Free and
  * Growth only; the fee applies once, to a new client's first booking through
@@ -48,7 +48,7 @@ export const PROVIDER_PRICING_COPY = {
       },
     ],
     pricingNote:
-      "Direct bookings carry no platform fee. The fee applies once, to a new client's first booking through the 3eesh.life marketplace. Card processing through Tap is separate.",
+      "Direct bookings carry no platform fee. The fee applies once, to a new client's first booking through the 3eesh.life marketplace. Card processing through Stripe or Tap is separate.",
   },
   ar: {
     pricingEyebrow: 'أسعار 3eesh.life',
@@ -92,7 +92,7 @@ export const PROVIDER_PRICING_COPY = {
       },
     ],
     pricingNote:
-      'لا رسوم منصة على الحجوزات المباشرة. تُطبق الرسوم مرة واحدة على أول حجز لعميل جديد عبر سوق 3eesh.life. ومعالجة البطاقات عبر Tap منفصلة.',
+      'لا رسوم منصة على الحجوزات المباشرة. تُطبق الرسوم مرة واحدة على أول حجز لعميل جديد عبر سوق 3eesh.life. ومعالجة البطاقات عبر Stripe أو Tap منفصلة.',
   },
 } as const
 

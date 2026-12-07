@@ -20,11 +20,11 @@ export interface ProductCtaContent {
   learnMore: string
   bookDemo: string
   startFree: string
-  /** The service provider box has one button: create a provider account. */
+  /** The 3eesh.life box has one button: open the 3eesh.life partner login. */
   providerSignUp?: string
 }
 
-/** A product page key, or the service provider solution for posts written for providers. */
+/** A product page key, or 3eesh.life for posts written for salons, barbers and spas. */
 export type ProductCtaKey = ProductPageKey | 'providers'
 
 /** The page of the property management solution that covers each topic (lib/platform/subpages.ts). */

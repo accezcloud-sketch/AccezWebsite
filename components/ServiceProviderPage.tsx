@@ -1,4 +1,4 @@
-import { TicketPercent, Award, ListOrdered, Gift, Tag, Star, Scissors, MessageSquareText } from 'lucide-react'
+import { TicketPercent, Award, Link2, Gift, Tag, Star, Scissors, MessageSquareText } from 'lucide-react'
 import type { Locale } from '@/lib/i18n'
 import { PROVIDER_SIGN_UP } from '@/lib/links'
 import CenteredHero from '@/components/hero/CenteredHero'
@@ -35,7 +35,7 @@ const CONTENT = {
         id: 'bookings', title: 'Bookings and customers', subtitle: 'Every appointment and every client, in one dashboard.',
         steps: [
           { title: 'Bookings', text: 'Accept, start and complete each booking, or mark a no-show', shot: 'spBookings' },
-          { title: 'Calendar', text: 'Every booking of the week in one view', shot: 'spCalendar' },
+          { title: 'Calendar', text: 'Every booking of the day, one column per team member', shot: 'spCalendar' },
           { title: 'Customers', text: 'Visits, spend and last visit for every client', shot: 'spCustomers' },
         ],
       },
@@ -53,7 +53,7 @@ const CONTENT = {
     more: [
       { title: 'Promo codes', text: 'Discount codes for your clients' },
       { title: 'Loyalty points', text: 'Points for your clients' },
-      { title: 'Waitlist', text: 'Keep a waitlist of clients' },
+      { title: 'Booking page', text: 'Your own link that clients use to book you' },
       { title: 'Gift cards', text: 'Offer gift cards to your clients' },
       { title: 'Deals', text: 'Offer deals on your services' },
       { title: 'Reviews', text: 'Ratings and reviews from your clients' },
@@ -81,7 +81,7 @@ const CONTENT = {
         id: 'bookings', title: 'الحجوزات والعملاء', subtitle: 'كل موعد وكل عميل في لوحة تحكم واحدة.',
         steps: [
           { title: 'الحجوزات', text: 'اقبل كل حجز وابدأه وأكمله، أو سجّل عدم الحضور', shot: 'spBookings' },
-          { title: 'التقويم', text: 'كل حجوزات الأسبوع في عرض واحد', shot: 'spCalendar' },
+          { title: 'التقويم', text: 'كل حجوزات اليوم، عمود لكل عضو في الفريق', shot: 'spCalendar' },
           { title: 'العملاء', text: 'الزيارات والإنفاق وآخر زيارة لكل عميل', shot: 'spCustomers' },
         ],
       },
@@ -99,7 +99,7 @@ const CONTENT = {
     more: [
       { title: 'أكواد الخصم', text: 'أكواد خصم لعملائك' },
       { title: 'نقاط الولاء', text: 'نقاط لعملائك' },
-      { title: 'قائمة الانتظار', text: 'احتفظ بقائمة انتظار لعملائك' },
+      { title: 'صفحة الحجز', text: 'رابطك الخاص الذي يحجز منه عملاؤك' },
       { title: 'بطاقات الهدايا', text: 'قدّم بطاقات الهدايا لعملائك' },
       { title: 'العروض', text: 'قدّم عروضًا على خدماتك' },
       { title: 'التقييمات', text: 'تقييمات ومراجعات من عملائك' },
@@ -117,11 +117,10 @@ const CONTENT = {
   },
 } as const
 
-const MORE_ICONS = [TicketPercent, Award, ListOrdered, Gift, Tag, Star, Scissors, MessageSquareText]
+const MORE_ICONS = [TicketPercent, Award, Link2, Gift, Tag, Star, Scissors, MessageSquareText]
 
 /**
- * /solutions/3eesh-life/: 3eesh.life (formerly the service provider
- * solution), shown with
+ * /solutions/3eesh-life/: 3eesh.life, shown with
  * real screens. Each area is a few steps; choosing one shows its screen.
  */
 export default function ServiceProviderPage({ locale }: { locale: Locale }) {

@@ -32,7 +32,7 @@ The headline price rarely tells the whole story. This guide compares 3eesh.life 
 | Monthly subscription | Free: SAR 0, up to 10 staff. Growth: SAR 185, unlimited staff | $14.95 per bookable team member |
 | Direct bookings | No fee | No fee |
 | New client's first marketplace booking | 5% (Free) or 3.5% (Growth) | 20%, minimum $6 |
-| Card processing | Through Tap, charged separately | Optional, 2.2% to 3.3% plus $0.20 |
+| Card processing | Through Stripe or Tap, charged separately | Optional, 2.2% to 3.3% plus $0.20 |
 
 Fresha figures are its US prices in November 2026, and its new client fee is capped on higher value bookings. Its [help centre](https://www.fresha.com/help-center/knowledge-base/billing-and-fees/101357-marketplace-new-client-fees) lists Saudi Arabia among the countries where the fee applies. See the [Fresha pricing page](https://www.fresha.com/pricing) for amounts in your currency. Where we convert Fresha prices to riyals below, we use 3.75 riyals to the dollar.
 
@@ -86,7 +86,7 @@ On a SAR 150 first visit, Fresha's fee is SAR 30. On 3eesh.life the fee on the s
 
 ## Card Processing
 
-Neither platform includes card processing in the subscription. 3eesh.life processes online card payments through Tap, charged separately from the platform fee. Fresha offers card payments as an optional add on; at US prices its rates run from 2.2% to 3.3% plus $0.20 per transaction.
+Neither platform includes card processing in the subscription. 3eesh.life processes online card payments through Stripe or Tap, charged separately from the platform fee. Fresha offers card payments as an optional add on; at US prices its rates run from 2.2% to 3.3% plus $0.20 per transaction.
 
 Taking a deposit when a client books also protects your income, because every no show is a chair that earned nothing. Our guide on [how much to charge for appointment deposits](/blog/appointment-deposits-how-much-to-charge-and-how-to-explain/) explains how to set one.
 
@@ -144,7 +144,7 @@ Up to 10 staff and up to 20 services. For more, Growth at SAR 185 a month includ
 - Neither platform charges a fee on direct bookings.
 - On a new marketplace client's first booking, Fresha takes 20% and 3eesh.life takes 5% or 3.5%; later bookings carry no fee on either.
 - In our three example salons, 3eesh.life costs about SAR 281 to SAR 859 less a month than Fresha at its US prices.
-- Card processing is separate on both: Tap for 3eesh.life, an optional add on for Fresha.
+- Card processing is separate on both: Stripe or Tap for 3eesh.life, an optional add on for Fresha.
 
 *Fresha is a trademark of its owner. 3eesh.life is not affiliated with Fresha. Fresha prices may change.*
 
@@ -163,7 +163,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 | الاشتراك الشهري | المجانية: 0 ريال حتى 10 موظفين. النمو: 185 ريالًا لعدد غير محدود من الموظفين | 14.95 دولارًا لكل موظف يستقبل الحجوزات |
 | الحجوزات المباشرة | بلا رسوم | بلا رسوم |
 | أول حجز لعميل جديد من السوق | 5% (المجانية) أو 3.5% (النمو) | 20% بحد أدنى 6 دولارات |
-| معالجة البطاقات | عبر Tap وتُحتسب بشكل منفصل | اختيارية، من 2.2% إلى 3.3% إضافة إلى 0.20 دولار |
+| معالجة البطاقات | عبر Stripe أو Tap وتُحتسب بشكل منفصل | اختيارية، من 2.2% إلى 3.3% إضافة إلى 0.20 دولار |
 
 أرقام فريشا هي أسعارها في الولايات المتحدة في نوفمبر 2026، ولرسوم العميل الجديد في فريشا حد أقصى على الحجوزات مرتفعة القيمة. ويضع [مركز المساعدة لديها](https://www.fresha.com/help-center/knowledge-base/billing-and-fees/101357-marketplace-new-client-fees) السعودية ضمن الدول التي تُطبق فيها هذه الرسوم. راجع [صفحة أسعار فريشا](https://www.fresha.com/pricing) لمعرفة المبالغ بعملتك. وحين نحوّل أسعار فريشا إلى الريال فيما يلي، نستخدم سعر 3.75 ريال للدولار.
 
@@ -217,7 +217,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 
 ## معالجة البطاقات
 
-لا تشمل أي من المنصتين معالجة البطاقات في الاشتراك. تعالج 3eesh.life مدفوعات البطاقات عبر الإنترنت من خلال Tap، وتُحتسب بشكل منفصل عن رسوم المنصة. وتقدم فريشا مدفوعات البطاقات كإضافة اختيارية، وتتراوح رسومها، بالأسعار الأمريكية، بين 2.2% و3.3% إضافة إلى 0.20 دولار لكل عملية.
+لا تشمل أي من المنصتين معالجة البطاقات في الاشتراك. تعالج 3eesh.life مدفوعات البطاقات عبر الإنترنت من خلال Stripe أو Tap، وتُحتسب بشكل منفصل عن رسوم المنصة. وتقدم فريشا مدفوعات البطاقات كإضافة اختيارية، وتتراوح رسومها، بالأسعار الأمريكية، بين 2.2% و3.3% إضافة إلى 0.20 دولار لكل عملية.
 
 ويحمي أخذ العربون عند الحجز دخلك أيضًا، لأن كل موعد لا يحضره العميل يعني كرسيًا بلا دخل. ويشرح دليلنا عن [مبلغ عربون الحجز وكيف تشرحه](/ar/blog/appointment-deposits-how-much-to-charge-and-how-to-explain/) كيف تحدده.
 
@@ -275,7 +275,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 - لا تفرض أي من المنصتين رسومًا على الحجوزات المباشرة.
 - على أول حجز لعميل جديد من السوق تأخذ فريشا 20% وتأخذ 3eesh.life 5% أو 3.5%، ولا رسوم في أي منهما على الحجوزات اللاحقة.
 - في صالوناتنا الثلاثة كمثال، تكلف 3eesh.life أقل من فريشا بما بين نحو 281 و859 ريالًا شهريًا بأسعار فريشا الأمريكية.
-- معالجة البطاقات منفصلة في المنصتين: عبر Tap في 3eesh.life، وكإضافة اختيارية في فريشا.
+- معالجة البطاقات منفصلة في المنصتين: عبر Stripe أو Tap في 3eesh.life، وكإضافة اختيارية في فريشا.
 
 *فريشا علامة تجارية مملوكة لأصحابها، و3eesh.life غير مرتبطة بفريشا. وقد تتغير أسعار فريشا.*
 

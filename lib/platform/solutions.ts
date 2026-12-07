@@ -2,8 +2,7 @@
  * The solutions Accez offers, as data.
  *
  * Accez is one platform with several solutions (today: property management
- * and 3eesh.life, the booking platform for service businesses, formerly the
- * Accez service provider solution). Everything that presents them reads
+ * and 3eesh.life, the booking platform for salons, barbers and spas). Everything that presents them reads
  * this list: the header menus, the homepage, the pricing pages, the legal
  * documents and the sign-in/sign-up links. Adding a solution means adding an
  * entry here (plus its pages, and its module and customer pages in

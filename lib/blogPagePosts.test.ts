@@ -25,7 +25,7 @@ const CORPUS: [string, string, string[], string, string?][] = [
 ]
 
 describe('postAudience', () => {
-  it('files posts about barbers, salons, spas and coaches under service providers', () => {
+  it('files posts about barbers, salons, spas and coaches under 3eesh.life', () => {
     expect(postAudience({ title: 'How barbers cut no-shows', excerpt: '', tags: ['appointments'] })).toBe('3eesh-life')
     expect(postAudience({ title: 'Personal trainer pricing', excerpt: 'Coaching sessions', tags: [] })).toBe('3eesh-life')
   })
@@ -35,7 +35,7 @@ describe('postAudience', () => {
   it('lets the frontmatter decide', () => {
     expect(postAudience({ title: 'Lease renewals', excerpt: '', tags: [], audience: '3eesh-life' })).toBe('3eesh-life')
   })
-  it('files every current post under one of the two audiences, salon and barber posts under service providers', () => {
+  it('files every current post under one of the two audiences, salon and barber posts under 3eesh.life', () => {
     const posts = getAllPosts()
     expect(posts.filter((p) => !['property-managers', '3eesh-life'].includes(p.audience)).map((p) => p.slug)).toEqual([])
     const salon = posts.filter((p) => /salon|barber/i.test(p.slug))

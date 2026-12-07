@@ -5,7 +5,7 @@
  * through components. Staging equivalent:
  *   PORTAL_SIGN_UP -> https://stage.accez.cloud/sign-up
  *
- * NOTE: the customer-facing booking site (sp.accez.cloud/business) is
+ * NOTE: the customer-facing booking site (3eesh.life/business) is
  * deliberately NOT linked from this website — it is for customers booking
  * services, not for people signing up. Every CTA here goes to the sign-up
  * page instead.
@@ -19,7 +19,7 @@
 export const PORTAL_SIGN_UP = 'https://portal.accez.cloud/sign-up'
 
 /**
- * 3eesh.life (formerly the Accez service provider solution) has its own
+ * 3eesh.life, the second solution, has its own
  * partner portal. The owner asked for every 3eesh.life button on this site
  * (page CTAs, pricing, blog boxes, sign in) to open the portal's login page,
  * which is also where new businesses start.

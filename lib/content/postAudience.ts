@@ -1,11 +1,11 @@
 /**
  * Which solution's readers a blog post is for: property managers (almost
- * every post today) or service providers (barbers, salons, spas, coaches).
+ * every post today) or 3eesh.life (barbers, salons, spas, coaches).
  *
  * Pages only show posts for their own audience, so a barber never sees a
  * post about leases. A post's frontmatter may set `audience` explicitly;
  * otherwise reviewed phrase lists decide, and anything without a clear
- * service provider signal is a property management post.
+ * salon or barber signal is a property management post.
  */
 import { createKeywordClassifier, type ClassifiablePost } from './keywordClassifier'
 
