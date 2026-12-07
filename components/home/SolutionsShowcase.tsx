@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { localeHref, type Locale } from '@/lib/i18n'
 import { PLATFORM_SOLUTIONS } from '@/lib/platform/solutions'
+import SolutionLogo from '@/components/ui/SolutionLogo'
 import ProductShot from '@/components/product/ProductShot'
 import { SOLUTION_SHOWCASE } from './solutionShowcase'
 
@@ -49,7 +50,7 @@ export default function SolutionsShowcase({ locale }: { locale: Locale }) {
             return (
               <article key={solution.key} className={`grid grid-cols-1 ${i % 2 ? 'lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]' : 'lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]'} gap-10 lg:gap-14 items-center`}>
                 <div className={`min-w-0 ${i % 2 ? 'lg:order-2' : ''}`}>
-                  <div className="flex mb-4"><span className="ui-chip">{solution.name[locale]}</span></div>
+                  <div className="flex mb-4"><span className="ui-chip inline-flex items-center gap-2"><SolutionLogo solution={solution} />{solution.name[locale]}</span></div>
                   <h3 className="hero-display text-strong tracking-tight mb-4" style={{ fontSize: 'clamp(24px, 3.2vw, 36px)' }}>
                     {show.title[locale]}
                   </h3>

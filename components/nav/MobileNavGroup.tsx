@@ -45,7 +45,10 @@ export default function MobileNavGroup({ name, label, sections, onNavigate }: { 
                     aria-current={link.current ? 'page' : undefined}
                     className={`block text-sm py-2 transition-colors hover:text-strong ${link.current ? 'text-strong font-semibold' : 'text-muted'}`}
                   >
-                    {link.label}
+                    <span className="inline-flex items-center gap-2">
+                      {link.logo && <img src={link.logo} alt="" width={28} height={16} className="shrink-0 rounded-[3px]" style={{ height: 16, width: 28 }} />}
+                      {link.label}
+                    </span>
                   </a>
                 ))}
               </div>

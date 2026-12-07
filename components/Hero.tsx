@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { localeHref, type Locale } from '@/lib/i18n'
 import { PLATFORM_SOLUTIONS } from '@/lib/platform/solutions'
+import SolutionLogo from '@/components/ui/SolutionLogo'
 import CenteredHero from '@/components/hero/CenteredHero'
 import HeroProductTabs from '@/components/home/HeroProductTabs'
 import { RIYADH } from '@/components/hero/photos'
@@ -33,7 +34,7 @@ function SolutionDoors({ language }: { language: Locale }) {
               className="solution-door group flex h-full items-center rounded-[var(--radius-md)] px-5 py-4 text-start"
             >
               <span className="flex w-full items-center justify-between gap-3 font-semibold text-strong" style={{ fontSize: 16 }}>
-                {s.name[language]}
+                <span className="inline-flex items-center gap-2"><SolutionLogo solution={s} height={20} />{s.name[language]}</span>
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="shrink-0 rtl:-scale-x-100 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true">
                   <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>

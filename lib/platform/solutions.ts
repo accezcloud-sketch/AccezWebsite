@@ -43,6 +43,8 @@ export interface PlatformSolution {
   pricingNote: Bilingual
   signUpUrl: string
   loginUrl: string
+  /** The solution's own logo, shown small beside its name in a few places. */
+  logo?: string
   /** The main action for this audience, e.g. book a demo or create an account. */
   primaryAction: { label: Bilingual; href: string; external?: boolean }
   /** Which version of the legal documents applies (see lib/legal/audience.ts). */
@@ -101,6 +103,7 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     pricingNote: { en: 'Free for up to 10 staff', ar: 'مجانًا حتى 10 موظفين' },
     signUpUrl: PROVIDER_SIGN_UP,
     loginUrl: PROVIDER_LOGIN,
+    logo: '/images/3eesh-logo.svg',
     legalAudience: 'sp',
     primaryAction: { label: { en: 'Get started on 3eesh.life', ar: 'ابدأ على 3eesh.life' }, href: PROVIDER_SIGN_UP, external: true },
   },

@@ -7,6 +7,8 @@ export interface NavLink {
   external?: boolean
   /** "sign-in": a portal login, which analytics must not count as a sign-up. */
   intent?: 'sign-in'
+  /** A small logo shown before the label (a solution's own brand). */
+  logo?: string
   /** The page being viewed: highlighted, and announced as the current page. */
   current?: boolean
 }

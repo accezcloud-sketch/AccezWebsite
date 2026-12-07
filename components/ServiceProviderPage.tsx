@@ -14,6 +14,7 @@ import ProviderPricing from '@/components/ProviderPricing'
 import AudienceLinks from '@/components/solutions/AudienceLinks'
 import RelatedPosts from '@/components/blog/RelatedPosts'
 import { solutionByKey, solutionSubject } from '@/lib/platform/solutions'
+import SolutionLogo from '@/components/ui/SolutionLogo'
 
 interface Area {
   id: 'bookings' | 'team'
@@ -130,7 +131,7 @@ export default function ServiceProviderPage({ locale }: { locale: Locale }) {
     <>
       <Band shade="base">
         <CenteredHero
-          eyebrow={t.eyebrow}
+          eyebrow={<><SolutionLogo solution={solutionByKey('3eesh-life')!} />{t.eyebrow}</>}
           title={t.title}
           accent={t.accent}
           subtitle={t.subtitle}
