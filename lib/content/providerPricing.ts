@@ -24,8 +24,6 @@ export const PROVIDER_PRICING_COPY = {
         cta: 'Start free',
         highlight: false,
         features: [
-          'Up to 10 staff members',
-          'Up to 20 services',
           'Public listing on the 3eesh.life marketplace',
           'Online booking and calendar',
           'Ratings and reviews',
@@ -70,8 +68,6 @@ export const PROVIDER_PRICING_COPY = {
         cta: 'ابدأ مجانًا',
         highlight: false,
         features: [
-          'حتى 10 موظفين',
-          'حتى 20 خدمة',
           'صفحة عامة في سوق 3eesh.life',
           'الحجز عبر الإنترنت والتقويم',
           'التقييمات والمراجعات',
