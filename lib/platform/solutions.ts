@@ -128,7 +128,11 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
         ar: '3eesh.life: حجوزات الصالونات والحلاقين والسبا والمدربين الشخصيين في السعودية.',
       },
       operator: { en: '3eesh.life is operated by Cloud Valley LLC', ar: '3eesh.life منصة تُشغّلها شركة كلاود فالي' },
-      socials: {},
+      socials: {
+        x: 'https://x.com/3eeshlife',
+        instagram: 'https://www.instagram.com/3eesh.life',
+        youtube: 'https://www.youtube.com/@3eeshlife',
+      },
     },
     legalAudience: 'sp',
     primaryAction: { label: { en: 'Get started on 3eesh.life', ar: 'ابدأ على 3eesh.life' }, href: PROVIDER_SIGN_UP, external: true },
