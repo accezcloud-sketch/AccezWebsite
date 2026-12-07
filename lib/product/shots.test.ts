@@ -1,7 +1,7 @@
 import { existsSync, readdirSync } from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { SHOTS, SHOT_WIDTHS, shotSources, type ShotKey } from './shots'
+import { SHOTS, SHOT_FOLDERS, SHOT_WIDTHS, shotSources, type ShotApp, type ShotKey } from './shots'
 import SIZES from './shot-sizes.json'
 
 const PUBLIC = path.join(process.cwd(), 'public')
@@ -39,9 +39,9 @@ describe('product screenshots', () => {
 
   it('has no leftover files that no page uses', () => {
     const used = new Set(Object.values(SHOTS).map((s) => `${s.app}/${s.name}`))
-    for (const app of ['pm', 'sp']) {
+    for (const app of ['pm', 'sp'] as ShotApp[]) {
       for (const lang of ['en', 'ar']) {
-        for (const f of readdirSync(path.join(PUBLIC, 'product', app, lang))) {
+        for (const f of readdirSync(path.join(PUBLIC, 'product', SHOT_FOLDERS[app], lang))) {
           const m = f.match(/^(.+)-(\d+)\.webp$/)
           expect(m, f).not.toBeNull()
           expect(used.has(`${app}/${m![1]}`), `${app}/${lang}/${f}`).toBe(true)
@@ -49,5 +49,10 @@ describe('product screenshots', () => {
         }
       }
     }
+  })
+
+  it('keeps nothing in a folder no app uses, so an old copy is never served by mistake', () => {
+    const folders = new Set(Object.values(SHOT_FOLDERS))
+    for (const d of readdirSync(path.join(PUBLIC, 'product'))) expect(folders.has(d), d).toBe(true)
   })
 })

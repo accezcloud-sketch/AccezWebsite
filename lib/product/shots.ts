@@ -3,8 +3,11 @@
  * Environment addresses and personal details are hidden before capture, so
  * no screenshot shows where it was taken.
  *
- * Files live in /public/product/<app>/<lang>/<name>-<width>.webp, in two
- * widths for sharp images on every screen. Arabic pages show the Arabic
+ * Files live in /public/product/<folder>/<lang>/<name>-<width>.webp, in two
+ * widths for sharp images on every screen. /product/ is cached by browsers for
+ * a year without asking again (vercel.json), so a retaken screenshot must get
+ * a new address (a new folder or file name), never overwrite the old file:
+ * returning visitors would keep seeing the old picture. Arabic pages show the Arabic
  * interface where it was captured, otherwise the English one. Each capture
  * shows the whole screen, so heights differ; shot-sizes.json records each
  * one's height (at 1440 wide) and is written when the images are converted.
@@ -15,6 +18,9 @@ import type { Locale } from '@/lib/i18n'
 import SIZES from './shot-sizes.json'
 
 export type ShotApp = 'pm' | 'sp'
+
+/** The folder under /public/product/ for each app. */
+export const SHOT_FOLDERS: Record<ShotApp, string> = { pm: 'pm', sp: '3eesh-life' }
 
 export interface Shot {
   app: ShotApp
@@ -58,7 +64,7 @@ export const SHOT_WIDTHS = [1400, 2400] as const
 export function shotSources(key: ShotKey, locale: Locale) {
   const s: Shot = SHOTS[key]
   const lang = locale === 'ar' && s.arabic ? 'ar' : 'en'
-  const url = (w: number) => `/product/${s.app}/${lang}/${s.name}-${w}.webp`
+  const url = (w: number) => `/product/${SHOT_FOLDERS[s.app]}/${lang}/${s.name}-${w}.webp`
   return {
     src: url(SHOT_WIDTHS[0]),
     srcSet: SHOT_WIDTHS.map((w) => `${url(w)} ${w}w`).join(', '),
