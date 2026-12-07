@@ -44,7 +44,7 @@ export const SHOTS = {
   spBookings: shot('sp', 'bookings', 'Bookings: accept, start, complete or mark a no-show', 'الحجوزات: القبول والبدء والإكمال أو تسجيل عدم الحضور'),
   spCustomers: shot('sp', 'customers', 'The customer list with visits, lifetime spend and last visit', 'قائمة العملاء مع عدد الزيارات وإجمالي الإنفاق وآخر زيارة'),
   spTeam: shot('sp', 'team', 'The team: each member has a login and their own services', 'الفريق: لكل عضو تسجيل دخول وخدماته الخاصة'),
-  spHours: shot('sp', 'hours', 'Business hours with split shifts per day', 'ساعات العمل مع فترات متعددة في اليوم'),
+  spHours: shot('sp', 'hours', 'Business hours for each day of the week', 'ساعات العمل لكل يوم من أيام الأسبوع'),
   spPolicies: shot('sp', 'policies', 'Policies: business timezone and upfront deposit', 'السياسات: المنطقة الزمنية للنشاط والعربون المسبق'),
   spCalendar: shot('sp', 'calendar', 'The day calendar, one column per team member', 'تقويم اليوم، عمود لكل عضو في الفريق'),
   spIntegrations: shot('sp', 'integrations', 'Integrations: Tap payments, Stripe, analytics and SMS', 'التكاملات: مدفوعات Tap وStripe والتحليلات والرسائل النصية'),

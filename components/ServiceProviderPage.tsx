@@ -44,7 +44,7 @@ const CONTENT = {
         id: 'team', title: 'Your team and your rules', subtitle: 'Who works, when you are open, and how you get paid.',
         steps: [
           { title: 'Team', text: 'Add staff, each with a login, and assign the services each one gives', shot: 'spTeam' },
-          { title: 'Business hours', text: 'Set your week, with more than one shift a day', shot: 'spHours' },
+          { title: 'Business hours', text: 'Set your hours for each day, and add a second shift any day', shot: 'spHours' },
           { title: 'Policies', text: 'Your timezone and an upfront deposit', shot: 'spPolicies' },
           { title: 'Integrations', text: 'Tap, Stripe, analytics and SMS', shot: 'spIntegrations' },
         ],
@@ -90,7 +90,7 @@ const CONTENT = {
         id: 'team', title: 'فريقك وقواعدك', subtitle: 'من يعمل، ومتى تفتح، وكيف تستلم مدفوعاتك.',
         steps: [
           { title: 'الفريق', text: 'أضف الموظفين، لكل منهم تسجيل دخول، وحدد الخدمات التي يقدمها كل منهم', shot: 'spTeam' },
-          { title: 'ساعات العمل', text: 'حدّد أسبوعك، مع أكثر من فترة في اليوم', shot: 'spHours' },
+          { title: 'ساعات العمل', text: 'حدّد ساعات كل يوم، وأضف فترة ثانية متى شئت', shot: 'spHours' },
           { title: 'السياسات', text: 'منطقتك الزمنية والعربون المسبق', shot: 'spPolicies' },
           { title: 'التكاملات', text: 'Tap وStripe والتحليلات والرسائل النصية', shot: 'spIntegrations' },
         ],
