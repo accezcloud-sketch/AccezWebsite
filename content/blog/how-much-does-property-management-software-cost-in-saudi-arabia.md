@@ -79,7 +79,7 @@ These are the plans shown on the [3eesh.life pricing page](/pricing/3eesh-life/)
 
 | Plan | Price | What the plan includes |
 |---|---|---|
-| Free | Free, with a 5% fee on a new client's first marketplace booking | Public marketplace listing, online booking and calendar, up to 10 staff members, up to 20 services, ratings and reviews |
+| Free | Free, with a 5% fee on a new client's first marketplace booking | Public marketplace listing, online booking and calendar, ratings and reviews |
 | Growth | SAR 185 per month, with a 3.5% fee on a new client's first marketplace booking | Everything in Free, unlimited staff and services, promo codes, priority listing, basic analytics |
 
 ## The Costs That Do Not Appear on the Pricing Page
@@ -152,7 +152,7 @@ Start monthly while you test the system with real data. Move to yearly once you 
 - Property management software in Saudi Arabia ranges from free plans to custom quotes; the pricing model matters as much as the headline price.
 - The five common models are per listing or unit, flat tier, tiered by property count, commission per booking and custom quote.
 - Accez property manager plans: Free, Basic at SAR 40 per month for 3 properties, Professional at SAR 150 per month for 10 properties (both with unlimited units), and Enterprise tailored to the portfolio.
-- 3eesh.life plans: Free for up to 10 staff and Growth at SAR 185 per month, with a 5% or 3.5% fee on a new client's first marketplace booking and none on direct bookings.
+- 3eesh.life plans: Free, and Growth at SAR 185 per month, with a 5% or 3.5% fee on a new client's first marketplace booking and none on direct bookings.
 - Payment processing, channel commissions, onboarding, add-ons and 15% VAT can outweigh the subscription; put them all in one comparison.
 - Count your properties and units, including next year's growth, before you request any quote.
 
@@ -218,7 +218,7 @@ See what the Accez property management solution includes on the [property manage
 
 | الباقة | السعر | ما تتضمنه الباقة |
 |---|---|---|
-| المجانية | مجانًا، مع رسوم 5% على أول حجز لعميل جديد من السوق | صفحة عامة في السوق، والحجز عبر الإنترنت والتقويم، وحتى 10 موظفين، وحتى 20 خدمة، والتقييمات والمراجعات |
+| المجانية | مجانًا، مع رسوم 5% على أول حجز لعميل جديد من السوق | صفحة عامة في السوق، والحجز عبر الإنترنت والتقويم، والتقييمات والمراجعات |
 | النمو | 185 ريالًا شهريًا، مع رسوم 3.5% على أول حجز لعميل جديد من السوق | كل ما في المجانية، وعدد غير محدود من الموظفين والخدمات، وأكواد الخصم، والأولوية في الظهور، والتحليلات الأساسية |
 
 ## التكاليف التي لا تظهر في صفحة الأسعار
@@ -291,7 +291,7 @@ See what the Accez property management solution includes on the [property manage
 - تتراوح تكلفة برامج إدارة العقارات في السعودية بين الباقات المجانية وعروض الأسعار المخصصة، ونموذج التسعير لا يقل أهمية عن السعر المعلن.
 - النماذج الخمسة الشائعة: لكل إعلان أو وحدة، والباقة الثابتة، والباقات حسب عدد العقارات، والعمولة على كل حجز، وعرض السعر المخصص.
 - باقات أكسيز لمديري العقارات: المجانية، والأساسية بـ 40 ريالًا شهريًا لثلاثة عقارات، والاحترافية بـ 150 ريالًا شهريًا لعشرة عقارات (وكلتاهما بوحدات غير محدودة)، والمؤسسات المصممة حسب المحفظة.
-- باقات 3eesh.life: المجانية لما يصل إلى 10 موظفين، والنمو بـ185 ريالًا شهريًا، مع رسوم 5% أو 3.5% على أول حجز لعميل جديد من السوق وبلا رسوم على الحجوزات المباشرة.
+- باقات 3eesh.life: المجانية، والنمو بـ185 ريالًا شهريًا، مع رسوم 5% أو 3.5% على أول حجز لعميل جديد من السوق وبلا رسوم على الحجوزات المباشرة.
 - قد تفوق رسوم المعالجة وعمولات القنوات والإعداد والإضافات وضريبة 15% قيمة الاشتراك، فضعها كلها في مقارنة واحدة.
 - احصر عقاراتك ووحداتك، مع نمو العام المقبل، قبل طلب أي عرض سعر.
 

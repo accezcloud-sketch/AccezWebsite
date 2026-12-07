@@ -44,9 +44,9 @@ export const FAQS: FaqItem[] = [
     question: 'How much does Accez.cloud cost?',
     questionAr: 'كم تكلفة Accez.cloud؟',
     answer:
-      `Each solution has its own plans. For property managers there is a Free plan, Basic at SAR ${PM.basic.monthly}/month (3 properties with unlimited units), Professional at SAR ${PM.professional.monthly}/month (10 properties with unlimited units), and Enterprise for larger portfolios. On 3eesh.life, the Free plan covers up to 10 staff and Growth (SAR ${SP_GROWTH}/month) covers unlimited staff; there is no fee on direct bookings, and a 5% (Free) or 3.5% (Growth) fee applies once, to a new client's first marketplace booking.`,
+      `Each solution has its own plans. For property managers there is a Free plan, Basic at SAR ${PM.basic.monthly}/month (3 properties with unlimited units), Professional at SAR ${PM.professional.monthly}/month (10 properties with unlimited units), and Enterprise for larger portfolios. On 3eesh.life there is a Free plan and Growth at SAR ${SP_GROWTH}/month; there is no fee on direct bookings, and a 5% (Free) or 3.5% (Growth) fee applies once, to a new client's first marketplace booking.`,
     answerAr:
-      `لكل حل خططه الخاصة. لمديري العقارات: خطة مجانية، والأساسية بـ ${PM.basic.monthly} ريالًا شهريًا (3 عقارات بوحدات غير محدودة)، والاحترافية بـ ${PM.professional.monthly} ريالًا شهريًا (10 عقارات بوحدات غير محدودة)، وخطة المؤسسات للمحافظ الأكبر. وفي 3eesh.life: الخطة المجانية لما يصل إلى 10 موظفين، والنمو (${SP_GROWTH} ريالًا شهريًا) لعدد غير محدود من الموظفين، بلا رسوم على الحجوزات المباشرة، ورسوم 5% (المجانية) أو 3.5% (النمو) مرة واحدة على أول حجز لعميل جديد من السوق.`,
+      `لكل حل خططه الخاصة. لمديري العقارات: خطة مجانية، والأساسية بـ ${PM.basic.monthly} ريالًا شهريًا (3 عقارات بوحدات غير محدودة)، والاحترافية بـ ${PM.professional.monthly} ريالًا شهريًا (10 عقارات بوحدات غير محدودة)، وخطة المؤسسات للمحافظ الأكبر. وفي 3eesh.life: خطة مجانية، والنمو بـ ${SP_GROWTH} ريالًا شهريًا، بلا رسوم على الحجوزات المباشرة، ورسوم 5% (المجانية) أو 3.5% (النمو) مرة واحدة على أول حجز لعميل جديد من السوق.`,
   },
   {
     category: 'channelsIntegrations',

@@ -11,7 +11,7 @@ export const PROVIDER_PRICING_COPY = {
     pricingTitleLead: 'Plans for',
     pricingTitleAccent: 'salons, barbers and spas',
     pricingSubtitle:
-      'Start free with up to 10 staff, with no per seat fees. 3eesh.life plans are separate from Accez property management plans.',
+      'Start free. 3eesh.life plans are separate from Accez property management plans.',
     perMonth: '/mo',
     mostPopular: 'Recommended',
     feeSuffix: "on a new client's first marketplace booking",
@@ -55,7 +55,7 @@ export const PROVIDER_PRICING_COPY = {
     pricingTitleLead: 'خطط',
     pricingTitleAccent: 'للصالونات والحلاقين والسبا',
     pricingSubtitle:
-      'ابدأ مجانًا مع ما يصل إلى 10 موظفين، بلا رسوم لكل موظف. خطط 3eesh.life منفصلة عن خطط إدارة العقارات في أكسيز.',
+      'ابدأ مجانًا. خطط 3eesh.life منفصلة عن خطط إدارة العقارات في أكسيز.',
     perMonth: '/شهريًا',
     mostPopular: 'موصى بها',
     feeSuffix: 'على أول حجز لعميل جديد من السوق',
