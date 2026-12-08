@@ -105,9 +105,9 @@ Managing customer loyalty programs, tracking visits, and understanding client sp
 3eesh.life offers features designed to help you manage your customer relationships and loyalty programs effectively.
 
 *   **Customer Records:** Maintain detailed records of each customer, including their visit history, total spend, and last visit date. This information is invaluable for identifying your most loyal clients and understanding their patterns.
-*   **Loyalty Points:** Implement and manage a loyalty points system directly within the platform. Customers can earn points for services, and you can configure redemption options to suit your program.
+*   **Loyalty Points:** Run a loyalty points program for your customers directly within the platform.
 *   **Gift Cards:** Offer gift cards as a way to boost sales and attract new customers, or as a reward for loyal patrons.
-*   **Deals and Promotions:** Create special offers and package deals to incentivize bookings and reward your customers, complementing your core loyalty strategy.
+*   **Deals and Promo Codes:** Create deals and promo codes to encourage bookings and reward your customers, alongside your loyalty program.
 
 ## Frequently Asked Questions
 
@@ -227,9 +227,9 @@ See how [3eesh.life](/solutions/3eesh-life/) keeps this in one place.
 تقدم 3eesh.life ميزات مصممة لمساعدتك في إدارة علاقات العملاء وبرامج الولاء الخاصة بك بفعالية.
 
 *   **سجلات العملاء:** احتفظ بسجلات مفصلة لكل عميل، بما في ذلك تاريخ زياراتهم، إجمالي إنفاقهم، وتاريخ آخر زيارة. هذه المعلومات لا تقدر بثمن لتحديد عملائك الأكثر ولاءً وفهم أنماطهم.
-*   **نقاط الولاء:** قم بتطبيق وإدارة نظام نقاط الولاء مباشرة ضمن المنصة. يمكن للعملاء كسب نقاط مقابل الخدمات، ويمكنك تكوين خيارات الاستبدال لتناسب برنامجك.
+*   **نقاط الولاء:** شغّل برنامج نقاط ولاء لعملائك مباشرة داخل المنصة.
 *   **بطاقات الهدايا:** قدم بطاقات الهدايا كوسيلة لزيادة المبيعات وجذب عملاء جدد، أو كمكافأة للعملاء المخلصين.
-*   **العروض والصفقات:** أنشئ عروضاً خاصة وصفقات باقات لتحفيز الحجوزات ومكافأة عملائك، مما يكمل استراتيجية الولاء الأساسية الخاصة بك.
+*   **العروض وأكواد الخصم:** أنشئ عروضًا وأكواد خصم لتشجيع الحجوزات ومكافأة عملائك، إلى جانب برنامج الولاء.
 
 ## الأسئلة الشائعة
 

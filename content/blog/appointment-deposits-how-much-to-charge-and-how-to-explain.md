@@ -79,9 +79,9 @@ Avoid jargon. Explain it in a way that is easy for anyone to understand. For ins
 
 For salons and barbershops, managing appointments and deposits can be streamlined. 3eesh.life offers features to help implement and manage your deposit policies effectively.
 
-*   **Set Upfront Deposit Policies:** Define your deposit requirements directly within 3eesh.life. You can specify whether a deposit is required and the amount or percentage, ensuring it's communicated at the point of booking.
+*   **Set Upfront Deposit Policies:** Define your deposit requirements directly within 3eesh.life. Choose the share customers pay upfront: the full amount, 20%, 30%, 50% or your own percentage of the service price. Customers pay it when they book.
 *   **Automated Deposit Collection:** Integrate with payment gateways like Tap and Stripe to collect deposits securely when clients book online. This minimizes manual intervention and ensures payments are processed efficiently.
-*   **Clear Booking Calendar:** Your calendar will show confirmed bookings with deposits paid, providing a clear overview of your secured revenue for any given period.
+*   **Clear Booking List:** Each booking shows its status and whether it is unpaid, paid by deposit or paid in full, so you can see which appointments are secured.
 *   **Customer Records:** Track client visit history and spending, which can inform future deposit strategies for individual clients.
 
 ## Mistakes to Avoid with Appointment Deposits
@@ -174,7 +174,7 @@ See how [3eesh.life](/solutions/3eesh-life/) streamlines appointment management.
 
 ### ادمجها في عملية الحجز الخاصة بك
 
-*   **أنظمة الحجز عبر الإنترنت:** تأكد من أن منصة الحجز الخاصة بك تذكر بوضوح شرط العربون والمبلغ قبل أن يقوم العميل بإنهاء حجزه. يتيح لك 3eesh.life تعيين سياسات عربون مقدمة.
+*   **أنظمة الحجز عبر الإنترنت:** تأكد من أن منصة الحجز الخاصة بك تذكر بوضوح شرط العربون والمبلغ قبل أن يقوم العميل بإنهاء حجزه. تتيح لك 3eesh.life تعيين سياسات عربون مقدمة.
 *   **التواصل الشفهي:** عند الحجز عبر الهاتف أو شخصيًا، اذكر صراحة العربون والغرض منه.
 *   **رسائل التأكيد:** قم بتضمين بيان واضح حول العربون في رسائل تأكيد الحجز عبر البريد الإلكتروني أو الرسائل القصيرة.
 
@@ -195,9 +195,9 @@ See how [3eesh.life](/solutions/3eesh-life/) streamlines appointment management.
 
 بالنسبة للصالونات ومحلات الحلاقة، يمكن تبسيط إدارة المواعيد والعربون. توفر 3eesh.life ميزات للمساعدة في تنفيذ وإدارة سياسات العربون الخاصة بك بفعالية.
 
-*   **إعداد سياسات عربون مقدمة:** حدد متطلبات العربون الخاصة بك مباشرة داخل منصة 3eesh.life. يمكنك تحديد ما إذا كان العربون مطلوبًا والمبلغ أو النسبة، مع التأكد من توصيله عند نقطة الحجز.
+*   **إعداد سياسات عربون مقدمة:** حدد متطلبات العربون الخاصة بك مباشرة داخل منصة 3eesh.life. اختر الجزء الذي يدفعه العميل مقدمًا: المبلغ كاملًا أو 20% أو 30% أو 50% أو نسبة تحددها من سعر الخدمة، ويدفعه العميل عند الحجز.
 *   **تحصيل العربون الآلي:** ادمج مع بوابات الدفع مثل Tap و Stripe لجمع العربون بشكل آمن عندما يحجز العملاء عبر الإنترنت. هذا يقلل من التدخل اليدوي ويضمن معالجة المدفوعات بكفاءة.
-*   **تقويم حجوزات واضح:** سيظهر تقويمك الحجوزات المؤكدة مع العربون المدفوع، مما يوفر نظرة عامة واضحة على إيراداتك المؤكدة لأي فترة زمنية معينة.
+*   **قائمة حجوزات واضحة:** يظهر لكل حجز حالته وهل هو غير مدفوع أو مدفوع بعربون أو مدفوع بالكامل، فتعرف أي المواعيد مضمونة.
 *   **سجلات العملاء:** تتبع تاريخ زيارات العملاء وإنفاقهم، مما يمكن أن يفيد استراتيجيات العربون المستقبلية للعملاء الأفراد.
 
 ## أخطاء يجب تجنبها مع عربون الحجز

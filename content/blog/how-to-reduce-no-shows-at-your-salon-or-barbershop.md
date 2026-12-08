@@ -109,8 +109,8 @@ Even the most well-intentioned strategies can be undermined by a few common pitf
 ### Streamlining Appointments and Client Records in 3eesh.life
 
 *   **Centralized Bookings:** View all upcoming appointments in a clear calendar, making it easy to spot gaps or potential conflicts.
-*   **Customer Records:** Maintain detailed client histories, including visits, services received, and spending, helping you personalize communication and identify patterns.
-*   **Automated Confirmations:** Set up automated SMS messages for booking confirmations and reminders to keep clients informed and reduce forgetfulness.
+*   **Customer Records:** See each client's visits, spending and last visit, helping you personalize communication and identify patterns.
+*   **Automatic Messages:** Customers get a booking confirmation by email the moment they book, and an automatic reminder before their appointment to cut no-shows.
 *   **Policy Management:** Define your business hours and policies, which can guide client booking behaviour and expectations.
 *   **Upfront Deposits:** Integrate with payment gateways like Tap to securely collect deposits for services, increasing client commitment.
 
@@ -227,13 +227,13 @@ See how [3eesh.life](/solutions/3eesh-life/) keeps this in one place.
 
 ## تتبع وإدارة المواعيد مع 3eesh.life
 
-تقدم 3eesh.life حلولاً لمساعدة الصالونات ومحلات الحلاقة على إدارة حجوزاتهم وتقليل حالات الغياب.
+تقدم 3eesh.life حلولاً لمساعدة الصالونات ومحلات الحلاقة على إدارة حجوزاتها وتقليل حالات الغياب.
 
 ### تبسيط المواعيد وسجلات العملاء في 3eesh.life
 
 *   **حجوزات مركزية:** عرض جميع المواعيد القادمة في تقويم واضح، مما يسهل اكتشاف الفجوات أو التعارضات المحتملة.
-*   **سجلات العملاء:** الاحتفاظ بتاريخ مفصل للعملاء، بما في ذلك الزيارات، والخدمات المقدمة، والإنفاق، مما يساعدك على تخصيص الاتصال وتحديد الأنماط.
-*   **تأكيدات آلية:** إعداد رسائل SMS آلية لتأكيدات الحجز والتذكيرات لإبقاء العملاء على اطلاع وتقليل النسيان.
+*   **سجلات العملاء:** اطّلع على زيارات كل عميل وإنفاقه وآخر زيارة له، مما يساعدك على تخصيص الاتصال وتحديد الأنماط.
+*   **رسائل تلقائية:** يتلقى العميل تأكيد الحجز بالبريد الإلكتروني فور حجزه، وتذكيرًا تلقائيًا قبل موعده لتقليل حالات الغياب.
 *   **إدارة السياسات:** تحديد ساعات عمل عملك وسياساته، والتي يمكن أن توجه سلوك وتوقعات العملاء عند الحجز.
 *   **عربون مقدم:** التكامل مع بوابات الدفع مثل Tap لجمع العربون بشكل آمن للخدمات، مما يزيد من التزام العملاء.
 
