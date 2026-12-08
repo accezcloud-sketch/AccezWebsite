@@ -2,7 +2,7 @@
  * The solutions Accez offers, as data.
  *
  * Accez is one platform with several solutions (today: property management
- * and 3eesh.life, the booking platform for salons, barbers and spas). Everything that presents them reads
+ * and 3eesh.life, the booking platform for service businesses). Everything that presents them reads
  * this list: the header menus, the homepage, the pricing pages, the legal
  * documents and the sign-in/sign-up links. Adding a solution means adding an
  * entry here (plus its pages, and its module and customer pages in
@@ -22,7 +22,7 @@ export type SocialNetwork = 'x' | 'facebook' | 'instagram' | 'linkedin' | 'youtu
 export interface SolutionBrand {
   /** The footer's line under the logo. */
   tagline: Bilingual
-  /** Who runs it, under the copyright (as the Terms say). */
+  /** The copyright holder line: the product and the company it belongs to (as the Terms say). */
   operator: Bilingual
   /** Its own accounts; a network left out falls back to the Accez account. */
   socials: Partial<Record<SocialNetwork, string>>
@@ -60,7 +60,7 @@ export interface PlatformSolution {
   /**
    * A solution with its own brand: on its pages (any address with its key in
    * it) the header shows its logo instead of the Accez mark, and the footer is
-   * about it alone, with its own description, operator line and social links.
+   * about it alone, with its own description, copyright line and social links.
    */
   brand?: SolutionBrand
   /** The main action for this audience, e.g. book a demo or create an account. */
@@ -102,16 +102,16 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     name: { en: '3eesh.life', ar: '3eesh.life' },
     audience: { en: 'For 3eesh.life', ar: 'لـ3eesh.life' },
     role: { en: '3eesh.life', ar: '3eesh.life' },
-    roleSummary: { en: 'Bookings for salons, barbers and spas', ar: 'حجوزات الصالونات والحلاقين والسبا' },
+    roleSummary: { en: 'Bookings for service businesses', ar: 'حجوزات الأنشطة الخدمية' },
     summary: {
       en: 'List your business on the 3eesh.life marketplace, publish your services and prices, and take bookings from your own clients and new customers.',
       ar: 'أدرج نشاطك في سوق 3eesh.life، وانشر خدماتك وأسعارك، واستقبل الحجوزات من عملائك ومن عملاء جدد.',
     },
     href: '/solutions/3eesh-life',
-    pageTitle: { en: '3eesh.life: salon booking software in Saudi Arabia', ar: '3eesh.life: برنامج حجز الصالونات في السعودية' },
+    pageTitle: { en: '3eesh.life: booking software for service businesses', ar: '3eesh.life: برنامج حجوزات الأنشطة الخدمية' },
     pageDescription: {
-      en: 'Take bookings, manage your team and customers, and list your business on the 3eesh.life marketplace. For barbers, salons, spas and coaches.',
-      ar: 'استقبل الحجوزات، وأدر فريقك وعملاءك، واعرض نشاطك في سوق 3eesh.life. للحلاقين والصالونات والسبا والمدربين وغيرهم من الأنشطة التي تعمل بالمواعيد.',
+      en: 'Take bookings, manage your team and customers, and list your business on the 3eesh.life marketplace. For any business that takes appointments.',
+      ar: 'استقبل الحجوزات، وأدر فريقك وعملاءك، واعرض نشاطك في سوق 3eesh.life. لكل نشاط يعمل بالمواعيد.',
     },
     pricingHref: '/pricing/3eesh-life',
     pricingDescription: {
@@ -124,10 +124,10 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     logo: '/images/3eesh-logo.svg',
     brand: {
       tagline: {
-        en: '3eesh.life: bookings for salons, barbers, spas and personal trainers in Saudi Arabia.',
-        ar: '3eesh.life: حجوزات الصالونات والحلاقين والسبا والمدربين الشخصيين في السعودية.',
+        en: '3eesh.life: bookings and a marketplace listing for service businesses in Saudi Arabia.',
+        ar: '3eesh.life: حجوزات وصفحة في السوق للأنشطة الخدمية في السعودية.',
       },
-      operator: { en: '3eesh.life is operated by Cloud Valley LLC', ar: '3eesh.life منصة تُشغّلها شركة كلاود فالي' },
+      operator: { en: '3eesh.life by Cloud Valley LLC', ar: '3eesh.life من شركة كلاود فالي' },
       socials: {
         x: 'https://x.com/3eeshlife',
         instagram: 'https://www.instagram.com/3eesh.life',

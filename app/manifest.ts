@@ -13,7 +13,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: 'Accez | Property Management Software for Saudi Arabia',
     short_name: 'Accez',
     description:
-      'One platform, two solutions for Saudi Arabia: property management, and booking for barbers, salons, spas and coaches. In Arabic and English.',
+      'One platform, two solutions for Saudi Arabia: property management, and booking for service businesses. In Arabic and English.',
     lang: 'en',
     dir: 'ltr',
     categories: ['business', 'productivity'],

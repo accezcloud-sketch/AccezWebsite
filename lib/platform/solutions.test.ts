@@ -1,3 +1,4 @@
+import { customerTypesOf } from './audiences'
 import { describe, expect, it } from 'vitest'
 import { PLATFORM_SOLUTIONS, brandedSolutionForPath, solutionByKey } from './solutions'
 import { TITLE_MAX, TITLE_SUFFIX } from '@/lib/site'
@@ -105,5 +106,18 @@ describe('brandedSolutionForPath', () => {
       }
       for (const url of Object.values(s.brand!.socials)) expect(url, s.key).toMatch(/^https:\/\//)
     }
+  })
+
+  // Team, 8 Dec 2026: 3eesh.life is for service businesses, never presented as
+  // for one kind of business; its footer reads "3eesh.life by Cloud Valley LLC".
+  it('presents 3eesh.life for service businesses, by Cloud Valley LLC', () => {
+    const s = PLATFORM_SOLUTIONS.find((x) => x.key === '3eesh-life')!
+    const trades = /salon|barber|spa\b|spas|trainer|coach|wellness|fitness|beauty|صالون|حلاق|سبا|منتجع|مدرب|لياقة|تجميل/i
+    for (const l of ['en', 'ar'] as const) {
+      for (const text of [s.roleSummary[l], s.summary[l], s.pageTitle[l], s.pageDescription[l], s.pricingDescription[l], s.brand!.tagline[l]]) expect(text).not.toMatch(trades)
+    }
+    for (const c of customerTypesOf('3eesh-life')) for (const l of ['en', 'ar'] as const) expect(`${c.name[l]} ${c.summary[l]}`).not.toMatch(trades)
+    expect(s.brand!.operator.en).toBe('3eesh.life by Cloud Valley LLC')
+    expect(s.brand!.operator.ar).toContain('كلاود فالي')
   })
 })

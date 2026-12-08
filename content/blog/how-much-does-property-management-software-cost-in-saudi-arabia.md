@@ -58,7 +58,7 @@ There is no single best model. A per-unit price is fair for a few scattered apar
 
 ## What Accez Costs
 
-Accez has two independent solutions, each with its own plans. Property managers use the property management solution; barbers, salons, spas, coaches and other appointment businesses use 3eesh.life. The two are priced separately.
+Accez has two independent solutions, each with its own plans. Property managers use the property management solution; service businesses that take appointments use 3eesh.life. The two are priced separately.
 
 ### Property manager plans
 
@@ -197,7 +197,7 @@ See what the Accez property management solution includes on the [property manage
 
 ## كم تكلفة أكسيز
 
-يضم أكسيز حلّين مستقلين لكل منهما باقاته. يستخدم مديرو العقارات حل إدارة العقارات، بينما يستخدم الحلاقون والصالونات والمنتجعات والمدربون وغيرهم من أنشطة المواعيد 3eesh.life، ولكل حل تسعيره المنفصل.
+يضم أكسيز حلّين مستقلين لكل منهما باقاته. يستخدم مديرو العقارات حل إدارة العقارات، بينما تستخدم الأنشطة الخدمية التي تعمل بالمواعيد 3eesh.life، ولكل حل تسعيره المنفصل.
 
 ### باقات مديري العقارات
 

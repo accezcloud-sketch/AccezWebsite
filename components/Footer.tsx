@@ -229,9 +229,9 @@ export default function Footer({ locale, solution }: { locale: Locale; solution?
           >
             <div className="text-center sm:text-start">
               <p>
-                &copy; {currentYear} {brand ? brand.solution.name[language] : 'Accez.cloud'}. {t.footer.allRightsReserved}
+                &copy; {currentYear} {brand ? brand.operator[language] : 'Accez.cloud'}. {t.footer.allRightsReserved}
               </p>
-              <p className="mt-1 text-faint">{brand ? brand.operator[language] : t.footer.companyInfo}</p>
+              {!brand && <p className="mt-1 text-faint">{t.footer.companyInfo}</p>}
             </div>
 
             <div className="flex flex-wrap items-center justify-center gap-4">

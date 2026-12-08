@@ -9,14 +9,14 @@ import { RIYADH } from '@/components/hero/photos'
 const CONTENT = {
   en: {
     title: 'Software for property managers',
-    accent: 'and for salons and barbers in Saudi Arabia',
-    subtitle: 'Accez property management software for rentals, hotels and sales. 3eesh.life booking software for barbers, salons, spas and coaches.',
+    accent: 'and for service businesses in Saudi Arabia',
+    subtitle: 'Accez property management software for rentals, hotels and sales. 3eesh.life booking software for service businesses.',
     doorsLabel: 'Choose your solution',
   },
   ar: {
     title: 'برامج لمديري العقارات',
-    accent: 'وللصالونات والحلاقين في السعودية',
-    subtitle: 'أكسيز برنامج إدارة العقارات للإيجارات والفنادق والمبيعات، و3eesh.life برنامج حجوزات الحلاقين والصالونات والمنتجعات الصحية والمدربين.',
+    accent: 'وللأنشطة الخدمية في السعودية',
+    subtitle: 'أكسيز برنامج إدارة العقارات للإيجارات والفنادق والمبيعات، و3eesh.life برنامج حجوزات للأنشطة الخدمية.',
     doorsLabel: 'اختر الحل المناسب لك',
   },
 } as const

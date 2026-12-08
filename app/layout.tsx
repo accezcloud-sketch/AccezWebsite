@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: HOME_TITLE.en,
-    description: 'One platform, two solutions for Saudi Arabia: property management for rentals, serviced apartments and owners, and booking software for barbers, salons, spas and coaches.',
+    description: 'One platform, two solutions for Saudi Arabia: property management for rentals, serviced apartments and owners, and booking software for service businesses.',
     type: 'website',
     siteName: 'Accez',
     url: 'https://www.accez.cloud',

@@ -2,10 +2,10 @@ import Image from 'next/image'
 import {
   BedDouble,
   Building2,
-  Dumbbell,
+  CalendarCheck,
   HardHat,
-  Scissors,
   TreePalm,
+  UserRound,
   type LucideIcon,
 } from 'lucide-react'
 import type { CSSProperties } from 'react'
@@ -25,8 +25,8 @@ const PARTIES: Party[] = [
   { icon: TreePalm, title: 'Vacation rentals', titleAr: 'الإيجارات قصيرة الأجل', blurb: 'Channel sync', blurbAr: 'مزامنة القنوات' },
   { icon: BedDouble, title: 'Serviced apartments', titleAr: 'الشقق المخدومة', blurb: 'Stays and add-ons', blurbAr: 'الإقامات والإضافات' },
   { icon: HardHat, title: 'Developers and sales teams', titleAr: 'المطورون وفرق المبيعات', blurb: 'Projects and sale units', blurbAr: 'المشاريع ووحدات البيع' },
-  { icon: Scissors, title: 'Barbers, salons and spas', titleAr: 'الحلاقون والصالونات والسبا', blurb: 'Bookings and clients', blurbAr: 'الحجوزات والعملاء' },
-  { icon: Dumbbell, title: 'Coaches and personal trainers', titleAr: 'المدربون الشخصيون', blurb: 'One-to-one sessions', blurbAr: 'جلسات فردية' },
+  { icon: CalendarCheck, title: 'Service businesses', titleAr: 'الأنشطة الخدمية', blurb: 'Bookings and clients', blurbAr: 'الحجوزات والعملاء' },
+  { icon: UserRound, title: 'Independent professionals', titleAr: 'المهنيون المستقلون', blurb: 'One-to-one sessions', blurbAr: 'جلسات فردية' },
 ]
 
 const CONTENT = {

@@ -5,12 +5,12 @@ import { localeHref, type Locale } from '@/lib/i18n'
 const COPY: Record<Locale, { heading: string; text: string; link: string }> = {
   en: {
     heading: 'About the Accez team',
-    text: 'This article was written by the Accez team in Riyadh, the people who build Accez property management and 3eesh.life, the booking platform for salons, barbers and spas. We write about running rentals, sales and service businesses in Saudi Arabia.',
+    text: 'This article was written by the Accez team in Riyadh, the people who build Accez property management and 3eesh.life, the booking platform for service businesses. We write about running rentals, sales and service businesses in Saudi Arabia.',
     link: 'More about Accez',
   },
   ar: {
     heading: 'عن فريق أكسيز',
-    text: 'كتب هذه المقالة فريق أكسيز في الرياض، الفريق الذي يبني أكسيز لإدارة العقارات و3eesh.life، منصة الحجز للصالونات والحلاقين والسبا. نكتب عن إدارة الإيجارات والمبيعات وأعمال الخدمات في السعودية.',
+    text: 'كتب هذه المقالة فريق أكسيز في الرياض، الفريق الذي يبني أكسيز لإدارة العقارات و3eesh.life، منصة الحجز للأنشطة الخدمية. نكتب عن إدارة الإيجارات والمبيعات وأعمال الخدمات في السعودية.',
     link: 'تعرّف على أكسيز',
   },
 }

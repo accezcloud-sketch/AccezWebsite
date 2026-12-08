@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { TERMS_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '6 December 2026'
+const LAST_UPDATED = '8 December 2026'
 const EFFECTIVE = '25 August 2026'
 
 export default function TermsContent({ audience }: { audience: AudienceView }) {
@@ -31,12 +31,23 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
       </LegalCallout>
 
       <S id="about" title="Who we are and what this covers">
-        <p>
-          {brand} is operated by <strong>Cloud Valley LLC</strong>{' '}
-          (&ldquo;{brand}&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), a company registered in the
-          Kingdom of Saudi Arabia under commercial registration number{' '}
-          <strong>1010637845</strong>.
-        </p>
+        <Only for="pm">
+          <p>
+            Accez is operated by <strong>Cloud Valley LLC</strong>{' '}
+            (&ldquo;Accez&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), a company registered in the
+            Kingdom of Saudi Arabia under commercial registration number{' '}
+            <strong>1010637845</strong>.
+          </p>
+        </Only>
+        <Only for="sp">
+          <p>
+            3eesh.life is a product of <strong>Cloud Valley LLC</strong>{' '}
+            (&ldquo;Cloud Valley&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), a company registered
+            in the Kingdom of Saudi Arabia under commercial registration number{' '}
+            <strong>1010637845</strong>. Cloud Valley LLC owns and operates 3eesh.life and is the
+            party you enter into these Terms with.
+          </p>
+        </Only>
         <p>These Terms govern your use of:</p>
         <ul>
           <Only for="pm" as="li">the Accez web platform, portals and mobile applications; and</Only>
@@ -101,8 +112,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           </Only>
           <Only for="pm" as="li">act as a real estate broker, letting agent, or property manager.</Only>
           <Only for="sp" as="li">
-            perform, supervise or inspect any service you list, whether barbering, beauty, spa,
-            fitness, coaching, photography or anything else;
+            perform, supervise or inspect any service you list, whatever kind of service it is;
           </Only>
           <Only for="sp" as="li">act as a party to any booking a customer makes with you; or</Only>
           <Only for="sp" as="li">employ you or your staff, or act as your agent.</Only>
@@ -145,11 +155,31 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </p>
         <Only for="sp">
           <p>
-            <strong>3eesh.life plans.</strong> Listings run on two plans: Free and Growth. Their
-            prices and what each includes are shown in the plan picker when you set up your business
-            and in your billing page afterwards. Some features are limited on the Free plan. Choosing Growth takes you to
-            the payment processor&apos;s checkout.
+            <strong>3eesh.life plans.</strong> Listings run on two plans: Free and Growth. Prices are
+            in Saudi riyals (SAR):
           </p>
+          <LegalTable
+            head={['Plan', 'Subscription', 'Marketplace commission']}
+            rows={[
+              ['Free', 'SAR 0', "5% of the first booking each new client makes with you through the marketplace"],
+              ['Growth', 'SAR 185 a month, renewing automatically until cancelled', "3.5% of the first booking each new client makes with you through the marketplace"],
+            ]}
+            caption="On both plans, direct bookings and later bookings from the same client carry no commission. Card processing fees are charged separately by the payment processor."
+          />
+          <p>
+            What each plan includes is shown in the plan picker when you set up your business and
+            in your billing page afterwards. Some features are limited on the Free plan. Choosing
+            Growth takes you to the payment processor&apos;s checkout.
+          </p>
+          <LegalCallout title="Who you pay and who pays you">
+            <p>
+              Every amount payable for 3eesh.life under these Terms, including the Growth
+              subscription and the marketplace commission, is charged by and payable to{' '}
+              <strong>Cloud Valley LLC</strong>. Payments your customers make through 3eesh.life
+              are collected through our payment processor, and we transfer your share to your
+              connected account after any platform fee and the processing fees are deducted, as set out in the sections on payments, platform fees and payouts.
+            </p>
+          </LegalCallout>
           <LegalCallout tone="warning" title="The free tier costs a commission instead of a fee">
             <p>
               The free tier has <strong>no time limit and no recurring fee</strong>. Instead, we

@@ -57,7 +57,7 @@ export function GET() {
     ],
     sections: [
       { heading: 'Property management solution', links: solutionPages('property-managers') },
-      { heading: '3eesh.life (salons, barbers, spas and trainers)', links: solutionPages('3eesh-life') },
+      { heading: '3eesh.life (bookings for service businesses)', links: solutionPages('3eesh-life') },
       {
         heading: 'Integrations',
         links: [page(INTEGRATIONS_HREF, integrationsHubMetadata('en'))],

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 // Product description for structured data (the page's meta description is
 // the site default, inherited from the layout).
 const PRODUCT_DESCRIPTION =
-  'Accez is one platform with two solutions for Saudi Arabia. Property management: reservations and channels, work orders, rental and sale properties, sales and developer projects, leases and rent, owner payouts, and serviced apartments. And 3eesh.life, a booking platform and marketplace where barbers, salons, spas, coaches and personal trainers are found and booked. In Arabic and English.'
+  'Accez is one platform with two solutions for Saudi Arabia. Property management: reservations and channels, work orders, rental and sale properties, sales and developer projects, leases and rent, owner payouts, and serviced apartments. And 3eesh.life, a booking platform and marketplace where service businesses are found and booked. In Arabic and English.'
 
 export default function Home() {
   return (

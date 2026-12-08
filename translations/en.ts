@@ -83,7 +83,7 @@ export const en = {
   faq: {
     title: 'Frequently asked questions',
     subtitle: 'Find answers to common questions about Accez',
-    metaDescription: 'Answers to common questions about Accez property management and 3eesh.life salon bookings in Saudi Arabia: plans, payments, channels and setup.',
+    metaDescription: 'Answers to common questions about Accez property management and 3eesh.life bookings for service businesses in Saudi Arabia: plans, payments, channels and setup.',
     eyebrow: 'FAQ',
     titleLead: 'Questions we get',
     titleAccent: 'all the time',
@@ -143,7 +143,7 @@ export const en = {
   // Footer
   footer: {
     cookieSettings: 'Cookie settings',
-    description: 'Two solutions for Saudi Arabia: Accez property management, and 3eesh.life for salons, barbers, spas and trainers.',
+    description: 'Two solutions for Saudi Arabia: Accez property management, and 3eesh.life bookings for service businesses.',
     product: 'Product',
     features: 'Features',
     pricing: 'Pricing',

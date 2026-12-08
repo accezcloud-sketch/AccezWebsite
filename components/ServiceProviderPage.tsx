@@ -28,7 +28,7 @@ const CONTENT = {
     eyebrow: '3eesh.life',
     title: 'Your bookings, customers and team',
     accent: 'in one place',
-    subtitle: '3eesh.life is the booking platform for barbers, salons, spas, coaches and other businesses that take appointments.',
+    subtitle: '3eesh.life is the booking platform for businesses that take appointments.',
     ctaPrimary: 'Get started on 3eesh.life',
     ctaPricing: 'See plans and pricing',
     areas: [
@@ -74,7 +74,7 @@ const CONTENT = {
     eyebrow: '3eesh.life',
     title: 'حجوزاتك وعملاؤك وفريقك',
     accent: 'في مكان واحد',
-    subtitle: '3eesh.life منصة الحجز للحلاقين والصالونات والمنتجعات الصحية والمدربين وغيرهم من الأنشطة التي تعمل بالمواعيد.',
+    subtitle: '3eesh.life منصة الحجز للأنشطة التي تعمل بالمواعيد.',
     ctaPrimary: 'ابدأ على 3eesh.life',
     ctaPricing: 'اطّلع على الخطط والأسعار',
     areas: [

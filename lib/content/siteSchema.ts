@@ -120,7 +120,7 @@ export function softwareApplicationSchema(locale: Locale, description: string) {
       'Billing, invoices and refunds',
       'Work orders',
       'Email templates, SMS and one inbox',
-      '3eesh.life bookings and marketplace for salons, barbers and spas',
+      '3eesh.life bookings and marketplace for service businesses',
     ],
   }
 }
@@ -134,7 +134,7 @@ export function providerMarketplaceSchema(locale: Locale, description: string) {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: '3eesh.life',
-    serviceType: 'Online booking and marketplace listing for salons, barbers, spas and trainers',
+    serviceType: 'Online booking and marketplace listing for service businesses',
     provider: { '@id': ORGANIZATION_ID },
     areaServed: 'SA',
     description,

@@ -9,7 +9,7 @@ export const PROVIDER_PRICING_COPY = {
   en: {
     pricingEyebrow: '3eesh.life pricing',
     pricingTitleLead: 'Plans for',
-    pricingTitleAccent: 'salons, barbers and spas',
+    pricingTitleAccent: 'service businesses',
     pricingSubtitle:
       'Start free. 3eesh.life plans are separate from Accez property management plans.',
     perMonth: '/mo',
@@ -53,7 +53,7 @@ export const PROVIDER_PRICING_COPY = {
   ar: {
     pricingEyebrow: 'أسعار 3eesh.life',
     pricingTitleLead: 'خطط',
-    pricingTitleAccent: 'للصالونات والحلاقين والسبا',
+    pricingTitleAccent: 'للأنشطة الخدمية',
     pricingSubtitle:
       'ابدأ مجانًا. خطط 3eesh.life منفصلة عن خطط إدارة العقارات في أكسيز.',
     perMonth: '/شهريًا',
