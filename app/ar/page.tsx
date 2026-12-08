@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import HomePage from '@/components/home/HomePage'
 import { alternatesFor, localeUrl } from '@/lib/i18n'
 import { softwareApplicationSchema } from '@/lib/content/siteSchema'
-import { HOME_TITLE } from '@/lib/site'
+import { HOME_SHARE, HOME_TITLE } from '@/lib/site'
 
 // Arabic homepage: the same page as the English one (components/home/HomePage),
 // with the locale pinned so the Arabic copy is server-rendered.
@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: alternatesFor('', 'ar'),
   openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
+    title: HOME_SHARE.ar.title,
+    description: HOME_SHARE.ar.description,
     url: localeUrl('', 'ar'),
     type: 'website',
     locale: 'ar_SA',
     siteName: 'Accez',
-    images: [{ url: 'https://www.accez.cloud/images/og-image.png', width: 1200, height: 630, alt: TITLE }],
+    images: [{ url: 'https://www.accez.cloud/images/og-image.png', width: 1200, height: 630, alt: HOME_SHARE.ar.title }],
   },
 }
 

@@ -21,7 +21,23 @@ export const HOME_TITLE = {
 
 /** The site's default meta description: what Accez is, in one sentence pair. */
 export const SITE_DESCRIPTION =
-  'One platform, two solutions for Saudi Arabia: property management for rentals, serviced apartments and owners, and 3eesh.life bookings for service businesses.'
+  'One platform, two solutions for Saudi Arabia: Accez property management for rentals, serviced apartments and owners, and 3eesh.life bookings for service businesses.'
+
+/**
+ * The homepage link preview (WhatsApp, X, LinkedIn and others read Open
+ * Graph). Unlike the search title it names both products, so a shared link
+ * says what Accez is: Accez property management and 3eesh.life.
+ */
+export const HOME_SHARE = {
+  en: {
+    title: 'Accez Property Management and 3eesh.life Booking Software in Saudi Arabia',
+    description: SITE_DESCRIPTION,
+  },
+  ar: {
+    title: 'أكسيز لإدارة العقارات و3eesh.life للحجوزات في السعودية',
+    description: 'منصة واحدة بحلّين للسعودية: أكسيز لإدارة العقارات للإيجارات والشقق المخدومة والملاك، و3eesh.life لحجوزات الأنشطة الخدمية. بالعربية والإنجليزية.',
+  },
+} as const
 
 /** The company's X (Twitter) account, attributed on link previews. */
 export const X_HANDLE = '@accez_cloud'

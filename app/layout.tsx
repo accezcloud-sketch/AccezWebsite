@@ -7,7 +7,7 @@ import LanguageSuggestion from '@/components/LanguageSuggestion'
 import ConversionTracking from '@/components/ConversionTracking'
 import ConsentBanner from '@/components/ConsentBanner'
 import { LanguageProvider } from '@/contexts/LanguageContext'
-import { HOME_TITLE, SITE_DESCRIPTION, TITLE_SUFFIX, X_HANDLE } from '@/lib/site'
+import { HOME_SHARE, HOME_TITLE, SITE_DESCRIPTION, TITLE_SUFFIX, X_HANDLE } from '@/lib/site'
 import { organizationSchema, websiteSchema } from '@/lib/content/siteSchema'
 import { THEME_INIT_SCRIPT } from '@/lib/theme/theme'
 import { CONSENT_DEFAULT_SCRIPT } from '@/lib/analytics/consent'
@@ -48,8 +48,8 @@ export const metadata: Metadata = {
     apple: [{ url: '/images/apple-touch-icon.png', sizes: '180x180' }],
   },
   openGraph: {
-    title: HOME_TITLE.en,
-    description: 'One platform, two solutions for Saudi Arabia: property management for rentals, serviced apartments and owners, and booking software for service businesses.',
+    title: HOME_SHARE.en.title,
+    description: HOME_SHARE.en.description,
     type: 'website',
     siteName: 'Accez',
     url: 'https://www.accez.cloud',
