@@ -31,11 +31,11 @@ export const SITE_DESCRIPTION =
 export const HOME_SHARE = {
   en: {
     title: 'Accez Property Management and 3eesh.life Booking Software in Saudi Arabia',
-    description: SITE_DESCRIPTION,
+    description: 'One platform, two solutions for Saudi Arabia: Accez property management, and 3eesh.life bookings for service businesses.',
   },
   ar: {
     title: 'أكسيز لإدارة العقارات و3eesh.life للحجوزات في السعودية',
-    description: 'منصة واحدة بحلّين للسعودية: أكسيز لإدارة العقارات للإيجارات والشقق المخدومة والملاك، و3eesh.life لحجوزات الأنشطة الخدمية. بالعربية والإنجليزية.',
+    description: 'منصة واحدة بحلّين للسعودية: أكسيز لإدارة العقارات، و3eesh.life لحجوزات الأنشطة الخدمية.',
   },
 } as const
 
