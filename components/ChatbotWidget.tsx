@@ -18,6 +18,11 @@ export default function ChatbotWidget() {
   const tellLanguage = () => iframeRef.current?.contentWindow?.postMessage({ type: 'accez-lang', lang }, WIDGET_ORIGIN)
   useEffect(tellLanguage, [lang])
 
+  // Tells the assistant which product the page is about, so on 3eesh.life pages its welcome and starter buttons are about 3eesh.life.
+  const product = /\/3eesh-life(\/|$)/.test(pathname) ? '3eesh' : 'accez'
+  const tellProduct = () => iframeRef.current?.contentWindow?.postMessage({ type: 'accez-page', product }, WIDGET_ORIGIN)
+  useEffect(tellProduct, [product])
+
   // The assistant switches between light and dark itself; the site tells it which
   // theme the page shows, once in its address and again on every change.
   const theme = useDocumentTheme()
@@ -95,6 +100,7 @@ export default function ChatbotWidget() {
       onLoad={() => {
         tellLanguage()
         tellTheme()
+        tellProduct()
       }}
       allow="clipboard-write"
     />
