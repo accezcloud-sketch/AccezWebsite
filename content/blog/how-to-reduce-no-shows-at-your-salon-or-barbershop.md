@@ -11,7 +11,7 @@ excerptAr: "غياب العملاء يكلف الصالونات والمحلات
 date: "2026-11-12"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
-coverImage: "/images/blog/how-to-reduce-no-shows-at-your-salon-or-barbershop.jpg"
+coverImage: "/images/blog/how-to-reduce-no-shows-at-your-salon-or-barbershop.webp"
 coverImageAlt: "Black and silver click pen beside black and silver laptop computer"
 coverImageCredit: "Photo by Steve A Johnson on Unsplash"
 coverImageCreditUrl: "https://unsplash.com/photos/black-and-silver-click-pen-beside-black-and-silver-laptop-computer-bTulpIPKxGg"
@@ -47,7 +47,7 @@ A streamlined and user-friendly booking process sets the stage for a successful 
 
 #### Make Booking Easy and Accessible
 
-Ensure your booking system is simple to navigate, whether online, via phone, or in person. Providing multiple booking channels caters to a wider range of clients. If clients book online, ensure the platform is intuitive and offers clear confirmation of their chosen service, time, and provider.
+Ensure your booking system is simple to navigate, whether online, via phone, or in person. Providing multiple booking channels caters to a wider range of clients. If clients book online, ensure the platform is intuitive and offers clear confirmation of their chosen service, time, and stylist or barber.
 
 #### Implement Appointment Confirmations and Reminders
 
@@ -110,7 +110,7 @@ Even the most well-intentioned strategies can be undermined by a few common pitf
 
 *   **Centralized Bookings:** View all upcoming appointments in a clear calendar, making it easy to spot gaps or potential conflicts.
 *   **Customer Records:** See each client's visits, spending and last visit, helping you personalize communication and identify patterns.
-*   **Automatic Messages:** Customers get a booking confirmation by email the moment they book, and an automatic reminder before their appointment to cut no-shows.
+*   **Booking Confirmations:** Customers get a booking confirmation by email the moment they book, so the service and time are clear from the start.
 *   **Policy Management:** Define your business hours and policies, which can guide client booking behaviour and expectations.
 *   **Upfront Deposits:** Integrate with payment gateways like Tap to securely collect deposits for services, increasing client commitment.
 
@@ -170,7 +170,7 @@ See how [3eesh.life](/solutions/3eesh-life/) keeps this in one place.
 
 #### تسهيل الحجز وإتاحته
 
-تأكد من أن نظام الحجز الخاص بك سهل التصفح، سواء عبر الإنترنت، أو الهاتف، أو شخصيًا. توفير قنوات حجز متعددة يلبي احتياجات شريحة أوسع من العملاء. إذا حجز العملاء عبر الإنترنت، فتأكد من أن المنصة بديهية وتقدم تأكيدًا واضحًا للخدمة المختارة والوقت والمقدم.
+تأكد من أن نظام الحجز الخاص بك سهل التصفح، سواء عبر الإنترنت، أو الهاتف، أو شخصيًا. توفير قنوات حجز متعددة يلبي احتياجات شريحة أوسع من العملاء. إذا حجز العملاء عبر الإنترنت، فتأكد من أن المنصة بديهية وتقدم تأكيدًا واضحًا للخدمة المختارة والوقت والحلاق أو المصفف.
 
 #### تطبيق تأكيدات وتذكيرات المواعيد
 
@@ -233,7 +233,7 @@ See how [3eesh.life](/solutions/3eesh-life/) keeps this in one place.
 
 *   **حجوزات مركزية:** عرض جميع المواعيد القادمة في تقويم واضح، مما يسهل اكتشاف الفجوات أو التعارضات المحتملة.
 *   **سجلات العملاء:** اطّلع على زيارات كل عميل وإنفاقه وآخر زيارة له، مما يساعدك على تخصيص الاتصال وتحديد الأنماط.
-*   **رسائل تلقائية:** يتلقى العميل تأكيد الحجز بالبريد الإلكتروني فور حجزه، وتذكيرًا تلقائيًا قبل موعده لتقليل حالات الغياب.
+*   **تأكيدات الحجز:** يتلقى العميل تأكيد الحجز بالبريد الإلكتروني فور حجزه، فتكون الخدمة والموعد واضحين من البداية.
 *   **إدارة السياسات:** تحديد ساعات عمل عملك وسياساته، والتي يمكن أن توجه سلوك وتوقعات العملاء عند الحجز.
 *   **عربون مقدم:** التكامل مع بوابات الدفع مثل Tap لجمع العربون بشكل آمن للخدمات، مما يزيد من التزام العملاء.
 

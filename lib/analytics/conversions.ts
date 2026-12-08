@@ -34,7 +34,7 @@ export function classifyClick(href: string): { event: ConversionEvent; params: E
   const clean = `${url.origin}${url.pathname}`.replace(/\/+$/, '')
 
   if (clean === PORTAL_SIGN_UP.replace(/\/+$/, '')) return { event: 'sign_up_click', params: { audience: 'property_manager' } }
-  if (clean === PROVIDER_SIGN_UP.replace(/\/+$/, '')) return { event: 'sign_up_click', params: { audience: 'service_provider' } }
+  if (clean === PROVIDER_SIGN_UP.replace(/\/+$/, '')) return { event: 'sign_up_click', params: { audience: '3eesh_life' } }
   if (url.hostname === 'wa.me' || url.hostname === 'api.whatsapp.com') {
     // A share link carries ?text=; a contact link does not.
     return url.searchParams.has('text') ? null : { event: 'whatsapp_click', params: {} }
