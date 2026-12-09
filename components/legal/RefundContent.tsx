@@ -266,7 +266,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         </p>
         <p>
           If you do raise a dispute with your bank, the disputed amount and any dispute fee are
-          debited from {brand}, and we recover them from the business that received the payment. Both
+          debited from {brand}, and we recover them from the business that received the payment. Both{' '}
           {brand} and that business may submit evidence to the card network, including booking
           records, messages and cancellation history.
         </p>
