@@ -61,7 +61,7 @@ export const MODULE_PAGES: SolutionSubpage[] = [
     ],
     faqs: [
       { q: { en: 'Which booking channels does Accez sync with?', ar: 'ما قنوات الحجز التي يتزامن معها أكسيز؟' }, a: { en: 'Airbnb, Booking.com and Expedia, through the RoomCloud channel manager.', ar: 'Airbnb وBooking.com وExpedia، عبر مدير القنوات RoomCloud.' } },
-      { q: { en: 'How much does the channel manager cost?', ar: 'كم تكلفة مدير القنوات؟' }, a: { en: `It is an optional add-on at ${ADD_ON_EN}, billed monthly. It is priced as an add-on because the channel management provider sets its own charges.`, ar: `هو إضافة اختيارية بـ ${ADD_ON_AR}، تُفوتر شهريًا. وتُسعَّر كإضافة لأن مزوّد إدارة القنوات يحدد رسومه الخاصة.` } },
+      { q: { en: 'How much does the channel manager cost?', ar: 'كم تكلفة مدير القنوات؟' }, a: { en: `It is an optional add-on at ${ADD_ON_EN}, VAT included where it applies, billed monthly. It is priced as an add-on because the channel management provider sets its own charges. Reservations that come in from Airbnb, Booking.com or Expedia carry no Accez platform fee, because those channels collect the payment.`, ar: `هو إضافة اختيارية بـ ${ADD_ON_AR}، تشمل ضريبة القيمة المضافة حيثما تنطبق، وتُفوتر شهريًا. وتُسعَّر كإضافة لأن مزوّد إدارة القنوات يحدد رسومه الخاصة. ولا تُحتسب رسوم منصة أكسيز على الحجوزات القادمة من Airbnb أو Booking.com أو Expedia، لأن هذه القنوات هي التي تحصّل الدفع.` } },
       { q: { en: 'Can I change prices for many dates at once?', ar: 'هل يمكنني تغيير أسعار تواريخ كثيرة مرة واحدة؟' }, a: { en: 'Yes. The availability calendar has a bulk update for prices.', ar: 'نعم. في تقويم التوفر تحديث جماعي للأسعار.' } },
       ARABIC_AND_ENGLISH,
     ],

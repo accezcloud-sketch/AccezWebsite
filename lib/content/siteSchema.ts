@@ -106,7 +106,7 @@ export function softwareApplicationSchema(locale: Locale, description: string) {
       {
         '@type': 'Offer',
         name: 'Accez property management',
-        description: `Free to join, with a ${PLATFORM_FEE} platform fee on each unit reservation and service booking.`,
+        description: `Free to join, with a ${PLATFORM_FEE} platform fee on each unit reservation and service booking paid through Accez. Prices include VAT where it applies.`,
         price: 0,
         priceCurrency: 'SAR',
         availability: 'https://schema.org/InStock',
@@ -115,6 +115,7 @@ export function softwareApplicationSchema(locale: Locale, description: string) {
       {
         '@type': 'Offer',
         name: 'Channel manager add-on',
+        description: 'Optional RoomCloud channel manager, billed monthly. VAT included where it applies.',
         price: CHANNEL_MANAGER_ADD_ON.monthlySar,
         priceCurrency: 'SAR',
         priceSpecification: { '@type': 'UnitPriceSpecification', price: CHANNEL_MANAGER_ADD_ON.monthlySar, priceCurrency: 'SAR', billingDuration: 'P1M' },
@@ -151,7 +152,7 @@ export function providerMarketplaceSchema(locale: Locale, description: string) {
     inLanguage: locale,
     offers: {
       '@type': 'Offer',
-      description: `Free to join, with a ${PLATFORM_FEE} platform fee on each booking.`,
+      description: `Free to join, with a ${PLATFORM_FEE} platform fee on each booking a customer makes through 3eesh.life. Prices include VAT where it applies.`,
       price: 0,
       priceCurrency: 'SAR',
       availability: 'https://schema.org/InStock',

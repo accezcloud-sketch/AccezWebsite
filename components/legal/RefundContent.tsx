@@ -42,6 +42,11 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
                 <>Non-refundable for the month already paid; the add-on stays active to the end of that month (section <SectionNo to="billing" />)</>,
               ],
               [
+                <strong key="f">The Accez 3% platform fee</strong>,
+                'Accez',
+                <>Follows the money you keep: reversed in full on a full refund, reduced in proportion on a partial refund (section <SectionNo to="fees-on-refund" />)</>,
+              ],
+              [
                 <strong key="d">A property purchase payment</strong>,
                 'The seller and the sale contract',
                 <>Handled outside the platform (section <SectionNo to="sales" />)</>,
@@ -56,7 +61,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
               [
                 <strong key="c">A 3eesh.life platform fee</strong>,
                 '3eesh.life',
-                <>Refunded where we charged it in error or Saudi law requires it (section <SectionNo to="billing" />)</>,
+                <>Follows the money you keep: reversed in full on a full refund, reduced in proportion on a partial refund (section <SectionNo to="fees-on-refund" />)</>,
               ],
             ]}
           />
@@ -80,9 +85,9 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           </p>
         </LegalCallout>
         <p>
-          Payment processing fees are not returned by the payment processor when a payment is
-          refunded, so the amount that reaches the guest is the amount you approve less those fees
-          (see section <SectionNo to="fees-on-refund" />).
+          Payment processing fees on a refund follow the payment processor&apos;s own rules. Where
+          the processor does not return its fee, the amount that reaches the guest is the amount you
+          approve less that fee (see section <SectionNo to="fees-on-refund" />).
         </p>
       </S>
 
@@ -99,8 +104,9 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         </Only>
         <ul>
           <Only for="pm" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value;</Only>
-          <Only for="sp" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value; and</Only>
-          <Only for="pm" as="li">the platform fee charged on the deposit is not automatically returned (section <SectionNo to="fees-on-refund" />).</Only>
+          <Only for="sp" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value;</Only>
+          <Only for="pm" as="li">the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 3% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />).</Only>
+          <Only for="sp" as="li">the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 3% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />); and</Only>
           <Only for="sp" as="li">any balance a customer paid you directly, outside the platform, is a matter between you and that customer. We do not hold that money and cannot refund it.</Only>
         </ul>
         <Only for="pm">
@@ -135,10 +141,12 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         </Only>
         <Only for="sp">
           <p>
-            Joining 3eesh.life is free and there is no subscription. We charge a platform fee on
-            bookings, as set out in our <DocLink to="terms">Terms of Service</DocLink>.
+            Joining 3eesh.life is free and there is no monthly fee. We charge a 3% platform fee on
+            bookings, as set out in our <DocLink to="terms">Terms of Service</DocLink>. When a
+            booking is refunded, cancelled or a no-show, the platform fee follows the money you keep,
+            as set out in section <SectionNo to="fees-on-refund" />.
           </p>
-          <p>We will refund a platform fee where:</p>
+          <p>In addition, we will refund a platform fee where:</p>
           <ul>
             <li>we charged it in error, or charged an amount you did not agree to; or</li>
             <li>a refund is required by applicable Saudi law.</li>
@@ -156,37 +164,39 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           actually comes back, so it is set out here explicitly.
         </p>
 
+        <h3>{brand} platform fee (3%)</h3>
+        <p>The platform fee follows the money you keep:</p>
+        <ul>
+          <li>if the customer receives a full refund, the platform fee on that booking is reversed in full;</li>
+          <li>if the customer receives a partial refund, the platform fee is reduced in proportion;</li>
+          <li>
+            if a booking is cancelled or the customer does not show up and you keep nothing, there
+            is no platform fee; and
+          </li>
+          <li>
+            if you keep a deposit, or a cancellation or no-show charge, the platform fee is 3% of
+            the amount you keep.
+          </li>
+        </ul>
+        <p>
+          For example, a SAR 200 booking carries a platform fee of SAR 6. If SAR 100 is refunded to
+          the customer, the fee drops to SAR 3.
+        </p>
+
         <h3>Payment processing fees</h3>
         <p>
-          Our payment processor does <strong>not</strong> return its processing fee when a payment
-          is refunded. The only exception is a payment cancelled very soon after it is taken, which
-          may be processed as a reversal, in which case no processing fee is retained.
+          Payment processing fees on a refunded payment follow the payment processor&apos;s own
+          rules (Stripe or Tap). The processor sets them, not us, and we cannot promise they are
+          returned.
         </p>
         <Only for="pm">
           <LegalCallout tone="warning" title="Processing fees on reservation refunds">
             <p>
-              For unit reservation refunds, the processing fee retained by the payment processor is{' '}
+              For unit reservation refunds, any processing fee the payment processor keeps is{' '}
               <strong>deducted from the refund</strong>. The refund record shows the deduction, so
               you can see exactly what was withheld and why.
             </p>
           </LegalCallout>
-        </Only>
-
-        <Only for="pm">
-          <h3>Accez platform fee (3%)</h3>
-          <p>We would rather state this plainly than let it be discovered later:</p>
-          <p>
-            On a <strong>unit reservation</strong>, the 3% platform fee is{' '}
-            <strong>not automatically returned</strong>. The refund is funded from the amount
-            transferred to you, so you bear the refund while the platform fee already charged
-            remains charged.
-          </p>
-          <p>
-            Property managers should take this into account when setting cancellation policies and
-            pricing. If you believe a platform fee should be returned in a particular case (for
-            example where a booking was cancelled because of a platform fault), contact{' '}
-            <a href="/support/">our support form</a> and we will review it.
-          </p>
         </Only>
       </S>
 
@@ -197,7 +207,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
             rows={[
               [
                 'A guest who booked a stay with you',
-                'They cancel through the platform, or contact you. Cancelling applies the unit policy automatically.',
+                'They cancel through the platform, or contact you. Cancelling applies the cancellation policy set for the unit.',
               ],
               [
                 'You, the property manager',
@@ -233,11 +243,12 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         <p>
           Once approved, the refund is submitted to our payment processor, which submits it to the
           customer&apos;s bank or card issuer. <strong>From that point the timing is set by the
-          processor and the bank, not by us.</strong> The figures below are the payment
-          processor&apos;s own published statements about its refund handling.
+          processor and the bank, not by us.</strong> The figures below are Stripe&apos;s own
+          published statements about its refund handling. Where Tap processes the payment,
+          Tap&apos;s own timings apply.
         </p>
         <LegalTable
-          head={['What the payment processor states', 'Time it gives']}
+          head={['What Stripe states', 'Time it gives']}
           rows={[
             [
               'A refund appears on the customer’s statement as a credit',
@@ -252,11 +263,11 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
               'Up to 7 business days after the refund is initiated, where the financial partner supports one',
             ],
           ]}
-          caption="These are the payment processor’s published figures at the date of this policy and it may change them. We do not control them and cannot shorten them."
+          caption="These are Stripe’s published figures at the date of this policy and it may change them. We do not control them and cannot shorten them."
         />
         <LegalCallout title="A refund issued soon after payment looks different">
           <p>
-            The payment processor states that a refund issued shortly after the original charge is
+            Stripe states that a refund issued shortly after the original charge is
             handled as a <strong>reversal</strong> rather than a refund: the original charge drops
             off the statement and <strong>no separate credit is issued</strong>. A trace reference
             is not available for a reversal, because the original charge is not processed.

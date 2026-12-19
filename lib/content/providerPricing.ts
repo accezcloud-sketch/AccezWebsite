@@ -1,8 +1,9 @@
 /**
  * 3eesh.life pricing copy, in both languages. Plain data, shared by the
  * 3eesh.life page and its pricing page. Team decision, 18 Dec 2026: free to
- * join, no monthly plans, and a platform fee on every booking, whether the
- * customer pays online or at the venue.
+ * join, no monthly fee, no plans, and a platform fee on each booking a
+ * customer makes through 3eesh.life, whether they pay online or at the venue
+ * (pricing spec v2, 19 Dec 2026).
  */
 import type { Locale } from '@/lib/i18n'
 import { PROVIDER_SIGN_UP } from '@/lib/links'
@@ -13,14 +14,14 @@ export const PROVIDER_PRICING_COPY: Record<Locale, PricingCopy> = {
     eyebrow: '3eesh.life pricing',
     titleLead: 'Free to join,',
     titleAccent: `${PLATFORM_FEE} per booking`,
-    subtitle: `No monthly fee and no plans. 3eesh.life takes a ${PLATFORM_FEE} platform fee on each booking, whether your customer pays online or at your venue. Card processing is charged separately.`,
+    subtitle: `No monthly fee and no plans. 3eesh.life takes a ${PLATFORM_FEE} platform fee on each booking a customer makes through 3eesh.life, whether they pay online or at your venue. Prices include VAT where it applies. Payment processing fees are separate from the ${PLATFORM_FEE}.`,
     cards: [
       {
         name: '3eesh.life',
         tagline: 'Everything included, for a team of any size.',
         price: 'Free',
         priceNote: 'to join',
-        fee: { value: PLATFORM_FEE, suffix: 'of every booking' },
+        fee: { value: PLATFORM_FEE, suffix: 'of each booking made through 3eesh.life' },
         cta: { label: 'Start free', href: PROVIDER_SIGN_UP, external: true },
         highlight: true,
         features: [
@@ -31,7 +32,7 @@ export const PROVIDER_PRICING_COPY: Record<Locale, PricingCopy> = {
           'Promo codes, deals, gift cards and loyalty points',
           'Ratings and reviews',
           'Basic analytics',
-          'Card processing through Stripe or Tap, charged separately',
+          `Payments through Stripe or Tap, with processing fees separate from the ${PLATFORM_FEE}`,
         ],
       },
     ],
@@ -40,14 +41,14 @@ export const PROVIDER_PRICING_COPY: Record<Locale, PricingCopy> = {
     eyebrow: 'أسعار 3eesh.life',
     titleLead: 'الانضمام مجاني،',
     titleAccent: `و${PLATFORM_FEE} لكل حجز`,
-    subtitle: `بلا رسوم شهرية وبلا باقات. تأخذ 3eesh.life رسوم منصة ${PLATFORM_FEE} على كل حجز، سواء دفع عميلك عبر الإنترنت أو في مقر نشاطك. ومعالجة البطاقات تُحتسب بشكل منفصل.`,
+    subtitle: `بلا رسوم شهرية وبلا باقات. تأخذ 3eesh.life رسوم منصة ${PLATFORM_FEE} على كل حجز يجريه العميل عبر 3eesh.life، سواء دفع عبر الإنترنت أو في مقر نشاطك. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم معالجة المدفوعات منفصلة عن رسوم ${PLATFORM_FEE}.`,
     cards: [
       {
         name: '3eesh.life',
         tagline: 'كل المزايا متاحة، لفريق بأي حجم.',
         price: 'مجانًا',
         priceNote: 'للانضمام',
-        fee: { value: PLATFORM_FEE, suffix: 'من كل حجز' },
+        fee: { value: PLATFORM_FEE, suffix: 'من كل حجز عبر 3eesh.life' },
         cta: { label: 'ابدأ مجانًا', href: PROVIDER_SIGN_UP, external: true },
         highlight: true,
         features: [
@@ -58,7 +59,7 @@ export const PROVIDER_PRICING_COPY: Record<Locale, PricingCopy> = {
           'أكواد الخصم والعروض وبطاقات الهدايا ونقاط الولاء',
           'التقييمات والمراجعات',
           'التحليلات الأساسية',
-          'معالجة البطاقات عبر Stripe أو Tap، وتُحتسب بشكل منفصل',
+          `المدفوعات عبر Stripe أو Tap، ورسوم معالجتها منفصلة عن رسوم ${PLATFORM_FEE}`,
         ],
       },
     ],

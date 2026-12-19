@@ -22,8 +22,8 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
       <LegalCallout title="Summary">
         <p>
           We collect what we need to run the platform.
-          We do not sell personal data. Card details never reach our servers. Stripe handles
-          them. Much of the data in the platform belongs to the business that uploaded it, not to
+          We do not sell personal data. Card details never reach our servers. Our payment
+          provider (Stripe or Tap) handles them. Much of the data in the platform belongs to the business that uploaded it, not to
           us, and in those cases you should contact that business first. You can reach us any time
           at <a href="/support/">our support form</a>.
         </p>
@@ -87,11 +87,22 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
         <p>
           Transaction amounts, currency, status, references and payout records. Where you receive
           money through the platform, bank account details you enter are{' '}
-          <strong>passed directly to Stripe</strong>, which holds them.
+          <strong>passed directly to our payment provider (Stripe or Tap)</strong>, which holds
+          them.
         </p>
+        <Only for="sp">
+          <p>
+            <strong>Card or bank account on file for platform fees.</strong> To bill the platform
+            fee on bookings your customers pay for at the venue rather than through the platform,
+            you keep a card or bank account on file. Its details are held and processed by our
+            payment provider (Stripe or Tap), which uses them to charge these fees. We keep only the
+            provider&apos;s reference to it, never a full card number.
+          </p>
+        </Only>
         <LegalCallout title="We never see or store card numbers">
           <p>
-            Card details are entered into fields hosted by Stripe and go straight to Stripe. Card
+            Card details are entered into fields hosted by our payment provider (Stripe or Tap) and
+            go straight to it. Card
             numbers, expiry dates and security codes do not pass through or rest on {brand} servers.
           </p>
         </LegalCallout>
@@ -146,11 +157,11 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
           </Only>
           <Only for="pm" as="li">
             <strong>From connected services</strong>: for example, guest details supplied by a
-            connected reservation channel, or verification status supplied by Stripe.
+            connected reservation channel, or verification status supplied by our payment provider.
           </Only>
           <Only for="sp" as="li">
             <strong>From connected services</strong>: for example, verification status supplied by
-            Stripe.
+            our payment provider.
           </Only>
           <li><strong>Automatically</strong>: technical data generated as you use the platform.</li>
         </ul>
@@ -211,7 +222,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
         <p>
           Some data is <strong>required</strong>: without it we cannot provide the service. That
           includes your name, email address and, for accounts that receive money, the identity and
-          bank information Stripe needs for verification. If you do not provide it, you will not be
+          bank information our payment provider needs for verification. If you do not provide it, you will not be
           able to create an account, take payments or receive payouts.
         </p>
         <p>
@@ -269,7 +280,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
           <LegalTable
             head={['Category', 'What they receive']}
             rows={[
-              ['Payment processing', 'Name, email, phone, transaction and verification data'],
+              ['Payment processing', 'Name, email, phone, transaction and verification data, and the card or bank account you keep on file for platform fees'],
               ['SMS and WhatsApp messaging', 'Phone number and message content'],
               ['Email delivery', 'Recipient address and message content'],
               ['File and media storage', 'Uploaded images and documents'],

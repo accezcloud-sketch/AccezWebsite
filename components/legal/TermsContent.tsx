@@ -152,10 +152,10 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           Joining {brand} is <strong>free</strong>,{' '}
           {audience === 'pm'
             ? 'with no plans to buy; the only monthly charge is the optional channel manager add-on.'
-            : 'and there is no monthly subscription.'}{' '}
-          We charge a
-          platform fee on bookings taken through the platform, as set out in section{' '}
-          <SectionNo to="fees" />.
+            : 'and there is no monthly fee.'}{' '}
+          We charge a 3% platform fee on the bookings set out in section{' '}
+          <SectionNo to="fees" />, which is also where you will find how it is calculated and
+          collected.
         </p>
         <Only for="sp">
           <LegalCallout title="Who you pay and who pays you">
@@ -171,9 +171,9 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         <Only for="pm">
           <p>
             <strong>Channel manager add-on.</strong> You can choose to add channel management, which
-            synchronises availability, rates and reservations with external booking channels
+            synchronises availability, rates and reservations with Airbnb, Booking.com and Expedia
             through a third-party channel management provider (currently RoomCloud). It costs{' '}
-            <strong>SAR 112.50 a month (USD 30)</strong>. It is offered as a paid add-on because the
+            <strong>SAR 112.50 a month (USD 30)</strong>, VAT included where it applies. It is offered as a paid add-on because the
             channel management provider sets its own charges for the service.
           </p>
           <p>
@@ -197,28 +197,29 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
 
       <S id="payments" title="Payments, our processor and merchant of record">
         <p>
-          Card payments are handled by a licensed third-party{' '}
-          <strong>payment processor</strong>. Our payment processor is currently{' '}
-          <strong>Stripe</strong>, and every reference to Stripe in these Terms means the payment
-          processor we use at that time. We may appoint an additional or different payment
-          processor. If we do, we will identify it in your account before it is used for your
-          transactions, and the processor&apos;s own agreement and fees will apply in place of the
-          ones described here. Changing processor does not change the platform fees we charge.
+          Card payments are handled by licensed third-party{' '}
+          <strong>payment processors</strong>: <strong>Stripe</strong> or <strong>Tap</strong>.
+          The processor that handles your transactions is shown in your account, and its own
+          agreement and fees apply to the transactions it handles. We may appoint an additional or
+          different payment processor. If we do, we will identify it in your account before it is
+          used for your transactions. Changing processor does not change the platform fees we
+          charge.
         </p>
         <p>
-          Where you receive money through
-          the platform, you must complete Stripe onboarding and are bound by the{' '}
+          Where you receive money through the platform, you must complete your payment
+          processor&apos;s onboarding and are bound by its agreement in addition to these Terms.
+          Where the processor is Stripe, that is the{' '}
           <a href="https://stripe.com/legal/connect-account" target="_blank" rel="noopener noreferrer">
             Stripe Connected Account Agreement
-          </a>{' '}
-          in addition to these Terms. Stripe carries out its own identity and business
-          verification. We do not control its decisions, and Stripe may limit or suspend a
-          connected account independently of us.
+          </a>
+          . The processor carries out its own identity and business verification. We do not
+          control its decisions, and it may limit or suspend your account with it independently
+          of us.
         </p>
         <p>
           <strong>Card details are never held by {brand}.</strong> Card data is entered directly into
-          Stripe&apos;s hosted fields and does not reach our servers. We store only Stripe
-          references, never a card number.
+          fields hosted by the payment processor and does not reach our servers. We store only the
+          processor&apos;s references, never a card number.
         </p>
         <LegalCallout title="Who the merchant of record is">
           <p>
@@ -240,19 +241,24 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
       <S id="fees" title="Platform fees">
         <p>
           {audience === 'sp'
-            ? 'We charge a platform fee of 3% on every booking taken through 3eesh.life, whether the customer books on the 3eesh.life marketplace or on your own booking page, and whether the customer pays online or at the venue.'
-            : 'We charge a platform fee of 3% on every unit reservation and every service booking taken through the platform.'} Where a booking is paid through the platform, the fee is deducted at the time the payment is processed, before
-          funds reach you.
+            ? 'We charge a platform fee of 3% on every booking a customer makes through 3eesh.life, whether they book on the 3eesh.life marketplace or on your own 3eesh.life booking page, and whether they pay online or at the venue. Bookings you add yourself, for example a phone or walk-in booking you enter in your calendar, carry no platform fee, unless the customer pays for that booking through the platform, in which case the 3% applies.'
+            : 'We charge a platform fee of 3% on every unit reservation and every service booking paid through Accez. Reservations that come in from Airbnb, Booking.com or Expedia carry no Accez platform fee, because those channels collect the payment. Reservations you or your staff enter yourselves carry the fee only when they are paid through Accez.'}{' '}
+          Where a booking is paid online through the platform, the fee is deducted from your payout
+          at the time the payment is processed, before funds reach you.
         </p>
         <Only for="pm">
           <p>The fee depends on the type of transaction:</p>
           <LegalTable
             head={['Transaction type', 'Fee basis']}
             rows={[
-              ['Unit reservations', '3% of the reservation value.'],
+              ['Unit reservations paid through Accez', '3% of the amount paid through Accez.'],
               [
-                "Resident and guest bookings of your property's services",
-                '3% of the booking value.',
+                "Resident and guest bookings of your property's services paid through Accez",
+                '3% of the amount paid through Accez.',
+              ],
+              [
+                'Reservations from Airbnb, Booking.com or Expedia',
+                'No Accez platform fee.',
               ],
             ]}
             caption="The rate applicable to your account is shown in the platform and in your order form."
@@ -264,47 +270,66 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             head={['Transaction type', 'Fee basis']}
             rows={[
               [
-                'Bookings on the 3eesh.life marketplace and on your own booking page',
+                'Bookings customers make on the 3eesh.life marketplace or on your own 3eesh.life booking page',
                 '3% of the booking value, whether the customer pays online or at the venue.',
+              ],
+              [
+                'Bookings you add yourself, for example a phone or walk-in booking',
+                'No platform fee, unless the customer pays for the booking through the platform, in which case 3% applies.',
               ],
             ]}
             caption="The fee applicable to your account is shown in your 3eesh.life dashboard. We may agree different rates with individual businesses."
           />
           <p>
-            <strong>Bookings not paid through the platform.</strong> Where a customer does not pay for
-            a booking through the platform, for example because they pay you at the venue, the 3%
-            platform fee is still due and we bill it to you afterwards. For this you must keep a
-            credit card or bank account on file with us, or sign an agreement with us to be invoiced.
-            You authorise us to charge that card or debit that account for these fees. Unpaid fees
+            <strong>Bookings paid at the venue.</strong> Where a customer books through 3eesh.life and
+            pays you at the venue rather than through the platform, the 3% platform fee is still due
+            and we bill it to you later. For this you must keep a credit card or bank account on file
+            with us, or sign an agreement with us to be invoiced. The card or bank account is held
+            and processed by our payment processor (Stripe or Tap). When you add the card or bank
+            account for this purpose, you authorise us to charge it for these fees. Unpaid fees
             remain payable, including after your account is closed.
           </p>
         </Only>
         <p><strong>How the fee is calculated:</strong></p>
         <ul>
+          <li>
+            it is 3% of the amount the customer pays for the booking, after any discount, and
+            including any extras booked with it;
+          </li>
           <Only for="sp" as="li">
-            it is charged on the service subtotal. <strong>Tips are not subject to platform fees</strong>{' '}
-            and pass to you in full; and
+            <strong>tips are not subject to platform fees</strong> and pass to you in full;
           </Only>
           <Only for="pm" as="li">
-            where a booking is taken with a partial deposit, the fee is charged proportionately on
-            the amount actually collected.
+            where only part of a reservation or booking is paid through Accez, for example a
+            deposit, the fee is charged on the amount actually paid through Accez; and
           </Only>
           <Only for="sp" as="li">
-            where a booking is taken with a partial deposit, the fee is still 3% of the booking
-            value: the part on the deposit is charged when the deposit is paid, and the rest is billed
-            to you as set out above.
+            where a booking is taken with a deposit, the fee is still 3% of the booking value: the
+            part on the deposit is charged when the deposit is paid, and the rest is billed to you
+            later, as for bookings paid at the venue; and
           </Only>
+          <li>
+            where a booking is refunded, cancelled or a no-show, the fee follows the money you
+            keep, as set out in section <SectionNo to="refunds" />.
+          </li>
         </ul>
         <p>
-          <strong>Two separate charges on every card payment.</strong> Each card payment taken
-          through the platform carries two separate charges: our 3% platform fee, and the
-          processing fee charged by the bank or payment processor. The processing fee is not part
-          of our platform fee, and our platform fee does not include it.
+          {audience === 'sp'
+            ? 'For example, a SAR 200 booking paid online carries a platform fee of SAR 6, deducted from your payout. The same SAR 200 booking paid at the venue carries a platform fee of SAR 6, billed to you later. If SAR 100 of a SAR 200 booking is refunded to the customer, the fee drops to SAR 3.'
+            : 'For example, a SAR 200 booking paid online carries a platform fee of SAR 6, deducted from your payout. If SAR 100 of it is refunded to the customer, the fee drops to SAR 3.'}
         </p>
-        <LegalCallout tone="warning" title="Payment processing fees are set by Stripe, not by us">
+        <p>
+          <strong>Payment processing fees.</strong> The 3% platform fee is separate from any
+          payment processing fees that apply. Processing fees depend on the provider (Stripe or
+          Tap), the payment method and the merchant agreement. They are not part of our platform
+          fee, and our platform fee does not include them.
+        </p>
+        <LegalCallout tone="warning" title="Payment processing fees are set by the processor, not by us">
           <p>
-            Stripe charges its own fees on each transaction. They are deducted by Stripe, borne by
-            the party receiving the funds, and we add nothing on top. The rates below are Stripe&apos;s
+            Each payment processor charges its own fees on the transactions it handles. They are
+            deducted by the processor, borne by the party receiving the funds, and we add nothing on
+            top. Where Tap processes the payment, its fees are set by Tap and by the merchant
+            agreement. Where Stripe processes the payment, the rates below are Stripe&apos;s
             published rates, and each links to the page we took it from.
           </p>
           <LegalTable
@@ -326,10 +351,11 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
                 <a key="s3" href="https://stripe.com/pricing" target="_blank" rel="noopener noreferrer">stripe.com/pricing</a>,
               ],
             ]}
-            caption="Stripe’s published rates as at 26 August 2026. Stripe sets them and may change them; its published page prevails over this table. The three are cumulative where all apply. Stripe does not offer accounts established in Saudi Arabia, so the international card fee applies to most Saudi-issued cards."
+            caption="Stripe’s published rates as at 26 August 2026. They apply only to payments Stripe processes, not to payments Tap processes. Stripe sets them and may change them; its published page prevails over this table. The three are cumulative where all apply. Stripe does not offer accounts established in Saudi Arabia, so the international card fee applies to most Saudi-issued cards it processes."
           />
           <p>
-            Stripe does not return its processing fee when a payment is refunded (
+            When a payment is refunded, the processing fee follows the processor&apos;s own rules,
+            and we cannot promise it is returned (for Stripe, see{' '}
             <a href="https://docs.stripe.com/refunds" target="_blank" rel="noopener noreferrer">docs.stripe.com/refunds</a>
             ). If we change payment processor, the fees that apply may change and the processor then
             in use will be identified in your account.
@@ -343,16 +369,16 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
 
       <S id="payouts" title="Payouts">
         <p>
-          Funds owed to you accumulate in your connected Stripe account after platform fees and
-          processing fees are deducted. <strong>Payouts are initiated on request</strong> through
+          Funds owed to you accumulate in your connected account with the payment processor after
+          platform fees and processing fees are deducted. <strong>Payouts are initiated on request</strong> through
           the platform rather than on an automatic schedule, so you control when funds move to your
           bank account.
         </p>
-        <p>Payouts are only available once Stripe has completed verification of your connected account and enabled payouts on it. Until then, funds accumulate but cannot be withdrawn. We do not control the timing of Stripe&apos;s verification.</p>
+        <p>Payouts are only available once the payment processor has completed verification of your connected account and enabled payouts on it. Until then, funds accumulate but cannot be withdrawn. We do not control the timing of the processor&apos;s verification.</p>
         <p>
           We may delay the release of funds where a booking is still within a cancellation or
           refund window, where we are investigating suspected fraud or a breach of these Terms, or
-          where we are required to do so by law or by Stripe.
+          where we are required to do so by law or by the payment processor.
         </p>
       </S>
 
@@ -363,8 +389,10 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           the applicable Saudi rate, and for issuing compliant tax invoices to your customers.
         </p>
         <p>
-          Amounts we charge you may be exclusive of tax, in which case applicable tax is added. We
-          do not provide tax or legal advice.
+          {audience === 'pm'
+            ? 'Our prices, the 3% platform fee and the channel manager add-on, include VAT where it applies.'
+            : 'Our prices, including the 3% platform fee, include VAT where it applies.'}{' '}
+          We do not provide tax or legal advice.
         </p>
       </S>
 
@@ -382,6 +410,26 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             </li>
           </ul>
         </Only>
+        <p>
+          <strong>Our platform fee on refunds, cancellations and no-shows.</strong> The platform fee
+          follows the money you keep:
+        </p>
+        <ul>
+          <li>if the customer receives a full refund, the platform fee on that booking is reversed in full;</li>
+          <li>if the customer receives a partial refund, the platform fee is reduced in proportion;</li>
+          <li>
+            if a booking is cancelled or the customer does not show up and you keep nothing, there
+            is no platform fee; and
+          </li>
+          <li>
+            if you keep a deposit, or a cancellation or no-show charge, the platform fee is 3% of
+            the amount you keep.
+          </li>
+        </ul>
+        <p>
+          Payment processing fees on a refunded payment follow the payment processor&apos;s own
+          rules, and we cannot promise they are returned.
+        </p>
         <p>
           <strong>Chargebacks.</strong> If a customer disputes a card payment, the disputed amount
           and any dispute fee are debited from the {brand} platform account, and we are entitled to
@@ -693,7 +741,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         <p>
           We may suspend or restrict access immediately where we reasonably believe it is necessary
           to prevent fraud, protect the platform or its users, comply with law or a request from
-          Stripe or a card network, or address a serious breach of these Terms. Where practical we
+          a payment processor or a card network, or address a serious breach of these Terms. Where practical we
           will tell you why and what is needed to restore access.
         </p>
         <p>

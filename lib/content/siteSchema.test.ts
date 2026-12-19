@@ -19,14 +19,15 @@ describe('site schema', () => {
   it('gives property management the free offer with its fee, and the add-on price', () => {
     const [main, addOn] = softwareApplicationSchema('en', 'd').offers
     expect(main).toMatchObject({ price: 0, priceCurrency: 'SAR' })
-    expect(main.description).toContain('3% platform fee')
+    expect(main.description).toContain('3% platform fee on each unit reservation and service booking paid through Accez')
+    expect(main.description).toContain('Prices include VAT where it applies.')
     expect(addOn).toMatchObject({ name: 'Channel manager add-on', price: 112.5, priceCurrency: 'SAR' })
   })
 
   it('gives the marketplace its free offer and fee, and no second Organization', () => {
     const s = providerMarketplaceSchema('en', 'desc')
     expect(s.offers).toMatchObject({ price: 0, priceCurrency: 'SAR' })
-    expect(s.offers.description).toContain('3% platform fee on each booking')
+    expect(s.offers.description).toContain('3% platform fee on each booking a customer makes through 3eesh.life')
     expect(s.provider).toEqual({ '@id': ORGANIZATION_ID })
     expect(s.offers.url).toBe('https://www.accez.cloud/pricing/3eesh-life/')
     expect(providerMarketplaceSchema('ar', 'd').offers.url).toBe('https://www.accez.cloud/ar/pricing/3eesh-life/')

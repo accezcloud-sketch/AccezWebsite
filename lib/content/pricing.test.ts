@@ -5,10 +5,13 @@ import { FAQS, pricingFaqsFor } from './faqs'
 import { CHANNEL_MANAGER_ADD_ON, PLATFORM_FEE, PLATFORM_FEE_PERCENT, formatSar } from './pricing'
 import { PM_PRICING_COPY } from './pmPlans'
 import { PROVIDER_PRICING_COPY } from './providerPricing'
+import { solutionByKey } from '@/lib/platform/solutions'
 
 const ALL_COPY = [PM_PRICING_COPY.en, PM_PRICING_COPY.ar, PROVIDER_PRICING_COPY.en, PROVIDER_PRICING_COPY.ar]
 
-describe('pricing (team decision, 18 Dec 2026)', () => {
+const COST_FAQS = FAQS.filter((f) => /^How much does .* cost\?$/.test(f.question))
+
+describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
   it('charges one platform fee on every booking, and prices the add-on at USD 30 in riyals', () => {
     expect(PLATFORM_FEE_PERCENT).toBe(3)
     expect(PLATFORM_FEE).toBe('3%')
@@ -38,11 +41,55 @@ describe('pricing (team decision, 18 Dec 2026)', () => {
     }
   })
 
-  it('always says card processing is charged separately', () => {
-    for (const copy of ALL_COPY) expect(copy.subtitle).toMatch(/charged separately|تُحتسب بشكل منفصل/)
-    for (const f of pricingFaqsFor('property-managers').concat(pricingFaqsFor('3eesh-life')).filter((f) => /cost\?$/.test(f.question))) {
-      expect(f.answer).toContain('charged separately')
-      expect(f.answerAr).toContain('تُحتسب بشكل منفصل')
+  it('says payment processing fees are separate from the 3%, never that processing is included', () => {
+    for (const copy of ALL_COPY) expect(copy.subtitle).toMatch(/Payment processing fees are separate from the 3%|رسوم معالجة المدفوعات منفصلة عن رسوم 3%/)
+    expect(COST_FAQS).toHaveLength(2)
+    for (const f of COST_FAQS) {
+      expect(f.answer).toContain('The 3% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.')
+      expect(f.answerAr).toContain('منفصلة عن أي رسوم لمعالجة المدفوعات قد تنطبق')
+    }
+    const text = JSON.stringify([ALL_COPY, FAQS])
+    for (const wrong of [/charged separately/, /processing (is )?(free|included)/i, /bank fee/i, /تُحتسب بشكل منفصل/]) expect(text, String(wrong)).not.toMatch(wrong)
+  })
+
+  it('says prices include VAT where it applies, on both pricing pages and in both cost answers', () => {
+    for (const copy of [PM_PRICING_COPY.en, PROVIDER_PRICING_COPY.en]) expect(copy.subtitle).toContain('Prices include VAT where it applies.')
+    for (const copy of [PM_PRICING_COPY.ar, PROVIDER_PRICING_COPY.ar]) expect(copy.subtitle).toContain('الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق.')
+    for (const f of COST_FAQS) {
+      expect(f.answer).toContain('Prices include VAT where it applies.')
+      expect(f.answerAr).toContain('الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق.')
+    }
+  })
+
+  it('never says property management has no monthly fee or no subscription (the add-on is monthly)', () => {
+    const pm = solutionByKey('property-managers')!
+    const text = JSON.stringify([PM_PRICING_COPY, pricingFaqsFor('property-managers').filter((f) => f.solution), pm.pricingNote, pm.pricingDescription])
+    for (const wrong of [/no monthly (fee|plans?)/i, /no subscription/i, /رسوم شهرية/, /باقات شهرية/, /اشتراك/]) expect(text, String(wrong)).not.toMatch(wrong)
+    expect(PM_PRICING_COPY.en.subtitle).toContain('No plans to buy')
+  })
+
+  it('states which bookings carry the fee, for each solution', () => {
+    for (const s of [PM_PRICING_COPY.en.subtitle, COST_FAQS[0].answer]) {
+      expect(s).toContain('paid through Accez')
+      expect(s).toMatch(/Airbnb, Booking\.com or Expedia/)
+    }
+    for (const s of [PROVIDER_PRICING_COPY.en.subtitle, COST_FAQS[1].answer]) expect(s).toContain('each booking a customer makes through 3eesh.life')
+    expect(JSON.stringify([ALL_COPY, FAQS])).not.toMatch(/every (booking|reservation)/i)
+  })
+
+  it('gives the worked examples from the spec: PM online and refund, 3eesh.life all three', () => {
+    const worked = (solution: string) => pricingFaqsFor(solution).find((f) => f.question === 'How is the 3% platform fee worked out?')!
+    const pm = worked('property-managers')
+    const sp = worked('3eesh-life')
+    for (const f of [pm, sp]) {
+      expect(f.answer).toContain('a SAR 200 booking paid online carries a SAR 6 platform fee, deducted from your payout')
+      expect(f.answer).toContain('refund SAR 100 of that booking to the customer, the fee drops to SAR 3')
+      expect(f.answerAr).toMatch(/200 ريال[\s\S]*6 ريالات[\s\S]*100 ريال[\s\S]*3 ريالات/)
+    }
+    expect(sp.answer).toContain('The same SAR 200 booking paid at your venue carries the same SAR 6, billed to you later.')
+    expect(pm.answer).not.toMatch(/venue/)
+    for (const s of ['property-managers', '3eesh-life']) {
+      expect(pricingFaqsFor(s).some((f) => f.solution === s && /refunds, cancellations and no shows/.test(f.question))).toBe(true)
     }
   })
 
@@ -52,13 +99,13 @@ describe('pricing (team decision, 18 Dec 2026)', () => {
     expect(pm.answer).toContain('SAR 112.50 a month (USD 30)')
     expect(pm.answerAr).toContain('112.50 ريال شهريًا')
     const sp = FAQS.find((f) => f.question === 'How much does 3eesh.life cost?')!
-    expect(sp.answer).toContain('3% platform fee on every booking')
+    expect(sp.answer).toContain('3% platform fee on each booking a customer makes through 3eesh.life')
     expect(sp.answerAr).toContain('رسوم منصة 3%')
   })
 
-  it('shows no discount, launch, trial or VAT claims', () => {
+  it('shows no discount, launch, trial or VAT breakdown', () => {
     const text = JSON.stringify([PM_PRICING_COPY, FAQS])
-    for (const word of [/50 ?%/, /launch/i, /discount/i, /\boff\b/i, /trial/i, /\bVAT\b/, /خصم/, /(?<!ت)وفر/, /تجربة/, /ضريبة/]) expect(text, String(word)).not.toMatch(word)
+    for (const word of [/50 ?%/, /launch/i, /discount/i, /\boff\b/i, /trial/i, /\b1 ?%/, /300/, /1,000/, /15 ?%/, /excl/i, /\+ ?VAT/, /plus VAT/i, /VAT (of|at) /i, /خصم/, /(?<!ت)وفر/, /تجربة/, /غير شامل/]) expect(text, String(word)).not.toMatch(word)
   })
 
   it('lists no feature the product does not have', () => {

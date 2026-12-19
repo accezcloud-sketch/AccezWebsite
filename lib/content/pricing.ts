@@ -1,14 +1,15 @@
 /**
- * Pricing shared by both solutions (team decision, 18 Dec 2026): free to
- * join, no monthly plans, and one platform fee on every booking. Property
- * management also offers an optional channel manager add-on.
+ * Pricing shared by both solutions (team decision, 18 Dec 2026, spec v2 of
+ * 19 Dec 2026): free to join, no plans, and one platform fee on bookings made
+ * through 3eesh.life or paid through Accez. Property management also offers
+ * an optional channel manager add-on. Prices include VAT where it applies.
  *
  * Every page, FAQ answer, structured data block and llms.txt line reads its
  * numbers from here, so a price reads the same everywhere it appears.
  */
 import type { Locale } from '@/lib/i18n'
 
-/** The platform fee on every booking, in percent. */
+/** The platform fee on each booking it applies to, in percent. */
 export const PLATFORM_FEE_PERCENT = 3
 
 /** The platform fee as it is written on the site: "3%". */

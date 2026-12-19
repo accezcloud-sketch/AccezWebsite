@@ -47,9 +47,29 @@ export const FAQS: FaqItem[] = [
     question: 'How much does Accez property management cost?',
     questionAr: 'كم تكلفة أكسيز لإدارة العقارات؟',
     answer:
-      `Accez property management is free to join, with no monthly plans and no limits on properties or units. It takes a ${FEE} platform fee on every unit reservation and service booking made through the platform. The optional channel manager add-on costs ${ADD_ON_EN}. Card processing through Stripe or Tap is charged separately.`,
+      `Accez property management is free to join, with no plans to buy and no limits on properties or units. It takes a ${FEE} platform fee on each unit reservation and service booking paid through Accez. Reservations from Airbnb, Booking.com or Expedia carry no Accez platform fee, because those channels collect the payment. The optional channel manager add-on costs ${ADD_ON_EN}. Prices include VAT where it applies. The ${FEE} platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.`,
     answerAr:
-      `الانضمام إلى أكسيز لإدارة العقارات مجاني، بلا باقات شهرية وبلا حدود على عدد العقارات أو الوحدات. وتُحتسب رسوم منصة ${FEE} على كل حجز وحدة وكل حجز خدمة يتم عبر المنصة. وتكلفة إضافة مدير القنوات الاختيارية ${ADD_ON_AR}. ومعالجة البطاقات عبر Stripe أو Tap تُحتسب بشكل منفصل.`,
+      `الانضمام إلى أكسيز لإدارة العقارات مجاني، بلا باقات تشتريها وبلا حدود على عدد العقارات أو الوحدات. وتأخذ أكسيز رسوم منصة ${FEE} على كل حجز وحدة وكل حجز خدمة يُدفع عبر أكسيز. ولا تُحتسب رسوم منصة أكسيز على الحجوزات القادمة من Airbnb أو Booking.com أو Expedia، لأن هذه القنوات هي التي تحصّل الدفع. وتكلفة إضافة مدير القنوات الاختيارية ${ADD_ON_AR}. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم المنصة ${FEE} منفصلة عن أي رسوم لمعالجة المدفوعات قد تنطبق، وتعتمد رسوم المعالجة على مزوّد الدفع (Stripe أو Tap) وطريقة الدفع واتفاقية التاجر.`,
+  },
+  {
+    category: 'pricingBilling',
+    solution: 'property-managers',
+    question: `How is the ${FEE} platform fee worked out?`,
+    questionAr: `كيف تُحتسب رسوم المنصة ${FEE}؟`,
+    answer:
+      `It is ${FEE} of the amount paid through Accez for the unit reservation or service booking. For example, a SAR 200 booking paid online carries a SAR 6 platform fee, deducted from your payout. If you then refund SAR 100 of that booking to the customer, the fee drops to SAR 3. Reservations from Airbnb, Booking.com or Expedia carry no Accez platform fee.`,
+    answerAr:
+      `هي ${FEE} من المبلغ المدفوع عبر أكسيز لحجز الوحدة أو حجز الخدمة. مثلًا، حجز بقيمة 200 ريال مدفوع عبر الإنترنت تُحتسب عليه رسوم منصة 6 ريالات، تُقتطع من مستحقاتك. وإذا رددت بعد ذلك 100 ريال من قيمة الحجز للعميل، تنخفض الرسوم إلى 3 ريالات. ولا تُحتسب رسوم منصة أكسيز على الحجوزات القادمة من Airbnb أو Booking.com أو Expedia.`,
+  },
+  {
+    category: 'pricingBilling',
+    solution: 'property-managers',
+    question: 'What happens to the platform fee on refunds, cancellations and no shows?',
+    questionAr: 'ماذا يحدث لرسوم المنصة عند الاسترداد أو الإلغاء أو عدم الحضور؟',
+    answer:
+      `The platform fee follows the money you keep. If you refund a customer in full, the platform fee on that booking is reversed in full; a partial refund reduces it in proportion. A cancellation or no show where you keep nothing carries no platform fee. If you keep a deposit or a cancellation or no show charge, the fee is ${FEE} of the amount you keep. Processing fees on refunds follow the payment provider's own rules.`,
+    answerAr:
+      `تتبع رسوم المنصة المبلغ الذي تحتفظ به. فإذا رددت للعميل المبلغ كاملًا أُلغيت رسوم المنصة على ذلك الحجز بالكامل، والاسترداد الجزئي يخفضها بالنسبة نفسها. ولا رسوم منصة على الإلغاء أو عدم الحضور إذا لم تحتفظ بأي مبلغ. وإذا احتفظت بعربون أو برسوم إلغاء أو عدم حضور، فالرسوم ${FEE} من المبلغ الذي تحتفظ به. أما رسوم المعالجة على المبالغ المستردة فتخضع لقواعد مزوّد الدفع نفسه.`,
   },
   {
     category: 'pricingBilling',
@@ -57,9 +77,9 @@ export const FAQS: FaqItem[] = [
     question: 'How much does 3eesh.life cost?',
     questionAr: 'كم تكلفة 3eesh.life؟',
     answer:
-      `3eesh.life is free to join, with no monthly fee and no plans. It takes a ${FEE} platform fee on every booking, whether the customer pays online or at your venue. Card processing through Stripe or Tap is charged separately.`,
+      `3eesh.life is free to join, with no monthly fee and no plans. It takes a ${FEE} platform fee on each booking a customer makes through 3eesh.life (the marketplace or your own 3eesh.life booking page), whether they pay online or at your venue. Prices include VAT where it applies. The ${FEE} platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.`,
     answerAr:
-      `الانضمام إلى 3eesh.life مجاني، بلا رسوم شهرية وبلا باقات. وتُحتسب رسوم منصة ${FEE} على كل حجز، سواء دفع العميل عبر الإنترنت أو في مقر نشاطك. ومعالجة البطاقات عبر Stripe أو Tap تُحتسب بشكل منفصل.`,
+      `الانضمام إلى 3eesh.life مجاني، بلا رسوم شهرية وبلا باقات. وتأخذ 3eesh.life رسوم منصة ${FEE} على كل حجز يجريه العميل عبر 3eesh.life (السوق أو صفحة الحجز الخاصة بك على 3eesh.life)، سواء دفع عبر الإنترنت أو في مقر نشاطك. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم المنصة ${FEE} منفصلة عن أي رسوم لمعالجة المدفوعات قد تنطبق، وتعتمد رسوم المعالجة على مزوّد الدفع (Stripe أو Tap) وطريقة الدفع واتفاقية التاجر.`,
   },
   {
     category: 'pricingBilling',
@@ -67,9 +87,29 @@ export const FAQS: FaqItem[] = [
     question: 'Do I pay the platform fee on bookings paid at my venue?',
     questionAr: 'هل أدفع رسوم المنصة على الحجوزات المدفوعة في مقر نشاطي؟',
     answer:
-      `Yes. The ${FEE} applies to every booking taken through 3eesh.life, however the customer pays. For a booking that is not paid through the platform, the fee is billed to you later, so you keep a credit card or bank account on file, or sign an agreement to be invoiced.`,
+      `Yes. The ${FEE} applies to each booking a customer makes through 3eesh.life, whether they pay online or at your venue. For a booking paid at your venue, the fee is billed to you later, so you keep a card or bank account on file, or sign an agreement to be invoiced. Bookings you add yourself, such as a phone or walk-in booking entered in your calendar, carry no platform fee unless the customer pays for them through the platform.`,
     answerAr:
-      `نعم. تنطبق رسوم ${FEE} على كل حجز يتم عبر 3eesh.life أيًّا كانت طريقة دفع العميل. وللحجز الذي لا يُدفع عبر المنصة تُفوتر الرسوم عليك لاحقًا، لذا تحتفظ ببطاقة ائتمانية أو حساب بنكي في حسابك، أو توقّع اتفاقية للفوترة.`,
+      `نعم. تنطبق رسوم ${FEE} على كل حجز يجريه العميل عبر 3eesh.life، سواء دفع عبر الإنترنت أو في مقر نشاطك. وللحجز المدفوع في مقر نشاطك تُفوتر الرسوم عليك لاحقًا، لذا تحتفظ ببطاقة أو حساب بنكي في حسابك، أو توقّع اتفاقية للفوترة. أما الحجوزات التي تضيفها بنفسك، مثل حجز هاتفي أو حجز حضوري تدخله في تقويمك، فلا تُحتسب عليها رسوم منصة، إلا إذا دفع العميل قيمتها عبر المنصة.`,
+  },
+  {
+    category: 'pricingBilling',
+    solution: '3eesh-life',
+    question: `How is the ${FEE} platform fee worked out?`,
+    questionAr: `كيف تُحتسب رسوم المنصة ${FEE}؟`,
+    answer:
+      `It is ${FEE} of what the customer pays for the booking; tips are not included and pass to you in full. For example, a SAR 200 booking paid online carries a SAR 6 platform fee, deducted from your payout. The same SAR 200 booking paid at your venue carries the same SAR 6, billed to you later. If you then refund SAR 100 of that booking to the customer, the fee drops to SAR 3.`,
+    answerAr:
+      `هي ${FEE} مما يدفعه العميل مقابل الحجز، ولا تشمل الإكراميات التي تصلك كاملة. مثلًا، حجز بقيمة 200 ريال مدفوع عبر الإنترنت تُحتسب عليه رسوم منصة 6 ريالات، تُقتطع من مستحقاتك. والحجز نفسه بقيمة 200 ريال إذا دُفع في مقر نشاطك تُحتسب عليه الرسوم نفسها، 6 ريالات، تُفوتر عليك لاحقًا. وإذا رددت بعد ذلك 100 ريال من قيمة الحجز للعميل، تنخفض الرسوم إلى 3 ريالات.`,
+  },
+  {
+    category: 'pricingBilling',
+    solution: '3eesh-life',
+    question: 'What happens to the platform fee on refunds, cancellations and no shows?',
+    questionAr: 'ماذا يحدث لرسوم المنصة عند الاسترداد أو الإلغاء أو عدم الحضور؟',
+    answer:
+      `The platform fee follows the money you keep. If you refund a customer in full, the platform fee on that booking is reversed in full; a partial refund reduces it in proportion. A cancellation or no show where you keep nothing carries no platform fee. If you keep a deposit or a cancellation or no show charge, the fee is ${FEE} of the amount you keep. Processing fees on refunds follow the payment provider's own rules.`,
+    answerAr:
+      `تتبع رسوم المنصة المبلغ الذي تحتفظ به. فإذا رددت للعميل المبلغ كاملًا أُلغيت رسوم المنصة على ذلك الحجز بالكامل، والاسترداد الجزئي يخفضها بالنسبة نفسها. ولا رسوم منصة على الإلغاء أو عدم الحضور إذا لم تحتفظ بأي مبلغ. وإذا احتفظت بعربون أو برسوم إلغاء أو عدم حضور، فالرسوم ${FEE} من المبلغ الذي تحتفظ به. أما رسوم المعالجة على المبالغ المستردة فتخضع لقواعد مزوّد الدفع نفسه.`,
   },
   {
     category: 'channelsIntegrations',

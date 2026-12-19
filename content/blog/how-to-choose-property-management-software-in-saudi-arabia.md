@@ -128,13 +128,13 @@ Accez is one platform with two independent solutions: Accez property management,
 | Accez does | Accez does not |
 |---|---|
 | Works in Arabic and English, in the browser on desktop or phone (it is designed mainly for desktop) | Offer a native mobile app |
-| Keeps an availability calendar with bulk price updates, import and export, and syncs it with Airbnb, Booking.com and Expedia through the optional channel manager add-on (SAR 112.50 a month) | Connect to booking channels other than Airbnb, Booking.com and Expedia |
+| Keeps an availability calendar with bulk price updates, import and export, and syncs it with Airbnb, Booking.com and Expedia through the optional channel manager add-on (SAR 112.50 a month, VAT included where it applies) | Connect to booking channels other than Airbnb, Booking.com and Expedia |
 | Keeps leases and rent payments, showing what is paid and what is due | Integrate with Ejar; contract registration and Ejar rent payments stay on Ejar |
 | Takes online payments through Stripe and Tap, with revenue, invoices and refunds in one billing view | Offer a tenant or resident app or portal |
 | Sends email templates and SMS, with conversations in one inbox | Send automatic payment reminders |
 | Handles work orders, owners and payouts, staff roles, and sales and projects for unit sales | Provide electronic signing of leases |
 
-If your list from Step 1 is mostly in the left column, Accez is worth trying: it is free to join, with no plans or limits, and takes a 3% platform fee on unit reservations and service bookings taken through the platform. If you depend on items in the right column, plan how you will cover them with other tools. For a wider comparison, read [Accez compared with Saudi property management platforms](/blog/accez-cloud-vs-saudi-property-management-platforms/), and if you run short-term rentals, our explainer on [channel managers versus property management systems](/blog/channel-manager-vs-property-management-system/) clarifies which kind of tool you need.
+If your list from Step 1 is mostly in the left column, Accez is worth trying: it is free to join, with no plans or limits, and takes a 3% platform fee on unit reservations and service bookings paid through Accez; reservations from Airbnb, Booking.com or Expedia carry no Accez platform fee, because those channels collect the payment. Prices include VAT where it applies, and payment processing fees are separate from the 3%. If you depend on items in the right column, plan how you will cover them with other tools. For a wider comparison, read [Accez compared with Saudi property management platforms](/blog/accez-cloud-vs-saudi-property-management-platforms/), and if you run short-term rentals, our explainer on [channel managers versus property management systems](/blog/channel-manager-vs-property-management-system/) clarifies which kind of tool you need.
 
 ## Frequently Asked Questions
 
@@ -275,13 +275,13 @@ See how the Accez property management solution works on the [property managers p
 | ما يفعله أكسيز | ما لا يفعله أكسيز |
 |---|---|
 | يعمل بالعربية والإنجليزية عبر المتصفح على الحاسوب أو الجوال (وهو مصمم أساسًا للحاسوب) | لا يقدم تطبيقًا أصليًا للجوال |
-| يوفر تقويم توفر مع تحديث الأسعار بالجملة والاستيراد والتصدير، ويزامنه مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية (112.50 ريال شهريًا) | لا يرتبط بقنوات حجز غير Airbnb وBooking.com وExpedia |
+| يوفر تقويم توفر مع تحديث الأسعار بالجملة والاستيراد والتصدير، ويزامنه مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية (112.50 ريال شهريًا، شاملة ضريبة القيمة المضافة حيثما تنطبق) | لا يرتبط بقنوات حجز غير Airbnb وBooking.com وExpedia |
 | يحفظ العقود ومدفوعات الإيجار ويُظهر المدفوع والمستحق | لا يتكامل مع إيجار، فتسجيل العقود ومدفوعات إيجار تبقى في منصة إيجار |
 | يستقبل المدفوعات الإلكترونية عبر Stripe وTap، مع الإيرادات والفواتير والمبالغ المستردة في عرض فوترة واحد | لا يقدم تطبيقًا أو بوابة للمستأجرين أو السكان |
 | يرسل قوالب البريد الإلكتروني ورسائل SMS، مع المحادثات في صندوق وارد واحد | لا يرسل تذكيرات دفع تلقائية |
 | يدير أوامر العمل، والملاك ومستحقاتهم، وأدوار الموظفين، والمبيعات والمشاريع لبيع الوحدات | لا يوفر التوقيع الإلكتروني للعقود |
 
-إذا كانت معظم قائمتك من الخطوة الأولى في العمود الأيمن، فأكسيز يستحق التجربة: الانضمام مجاني، بلا باقات ولا حدود، ويأخذ رسوم منصة 3% على حجوزات الوحدات وحجوزات الخدمات التي تتم عبر المنصة. وإذا كنت تعتمد على بنود في العمود الأيسر، فخطط لتغطيتها بأدوات أخرى. ولمقارنة أوسع، اقرأ [مقارنة أكسيز بمنصات إدارة العقارات السعودية](/ar/blog/accez-cloud-vs-saudi-property-management-platforms/)، وإذا كنت تدير إيجارات قصيرة الأجل فإن شرحنا للفرق بين [مدير القنوات ونظام إدارة العقارات](/ar/blog/channel-manager-vs-property-management-system/) يوضح نوع الأداة التي تحتاجها.
+إذا كانت معظم قائمتك من الخطوة الأولى في العمود الأيمن، فأكسيز يستحق التجربة: الانضمام مجاني، بلا باقات ولا حدود، ويأخذ رسوم منصة 3% على حجوزات الوحدات وحجوزات الخدمات التي تُدفع عبر أكسيز، ولا تُحتسب رسوم منصة أكسيز على الحجوزات القادمة من Airbnb أو Booking.com أو Expedia، لأن هذه القنوات هي التي تحصّل الدفع. والأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق، ورسوم معالجة المدفوعات منفصلة عن رسوم 3%. وإذا كنت تعتمد على بنود في العمود الأيسر، فخطط لتغطيتها بأدوات أخرى. ولمقارنة أوسع، اقرأ [مقارنة أكسيز بمنصات إدارة العقارات السعودية](/ar/blog/accez-cloud-vs-saudi-property-management-platforms/)، وإذا كنت تدير إيجارات قصيرة الأجل فإن شرحنا للفرق بين [مدير القنوات ونظام إدارة العقارات](/ar/blog/channel-manager-vs-property-management-system/) يوضح نوع الأداة التي تحتاجها.
 
 ## الأسئلة الشائعة
 
