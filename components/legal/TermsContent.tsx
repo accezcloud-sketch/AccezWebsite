@@ -261,7 +261,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
                 'No Accez platform fee.',
               ],
             ]}
-            caption="The rate applicable to your account is shown in the platform and in your order form."
+            caption="The 3% platform fee is the same for every account and is shown in the platform."
           />
         </Only>
         <Only for="sp">
@@ -278,7 +278,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
                 'No platform fee, unless the customer pays for the booking through the platform, in which case 3% applies.',
               ],
             ]}
-            caption="The fee applicable to your account is shown in your 3eesh.life dashboard. We may agree different rates with individual businesses."
+            caption="The 3% platform fee is the same for every business and is shown in your 3eesh.life dashboard."
           />
           <p>
             <strong>Bookings paid at the venue.</strong> Where a customer books through 3eesh.life and
