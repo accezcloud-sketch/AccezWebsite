@@ -33,7 +33,7 @@ export function pricingRoute(locale: Locale) {
           <div style={{ paddingTop: 'var(--nav-h)' }}>
             <Plans headingLevel="h1" locale={locale} />
           </div>
-          <Band shade="alt"><PricingFaq locale={locale} /></Band>
+          <Band shade="alt"><PricingFaq locale={locale} solution={solution.key} /></Band>
           <RelatedPosts
             about={`${solution.pageTitle.en} pricing: how much it costs, plans, price, fees, subscription and billing.`}
             audience={solution.key as PostAudience}

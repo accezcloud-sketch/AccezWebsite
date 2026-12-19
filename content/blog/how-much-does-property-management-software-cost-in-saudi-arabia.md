@@ -66,7 +66,7 @@ These are the plans shown on the [Accez property manager pricing page](/pricing/
 
 | Plan | Price | What the plan includes, as listed on the pricing page |
 |---|---|---|
-| Free | SAR 0 | 1 property, unlimited services, 10 check-ins and 10 work orders per month, a basic dashboard and property management. No premium support |
+| Free | SAR 0 | 1 property, 10 check-ins and 10 work orders per month, a basic dashboard and property management. No premium support |
 | Basic | SAR 40 per month, or SAR 480 per year billed yearly | 3 properties with unlimited units, property management, work orders management |
 | Professional | SAR 150 per month, or SAR 1,800 per year billed yearly | Everything in Basic, 10 properties with unlimited units, up to 3 channels |
 | Enterprise | Tailored to your needs | Everything in Professional, plus priority support, for large portfolios |
@@ -205,7 +205,7 @@ See what the Accez property management solution includes on the [property manage
 
 | الباقة | السعر | ما تتضمنه الباقة كما تذكره صفحة الأسعار |
 |---|---|---|
-| المجانية | 0 ريال | عقار واحد، وخدمات غير محدودة، و10 تسجيلات دخول و10 أوامر عمل شهريًا، ولوحة تحكم أساسية، وإدارة العقارات، دون دعم متميز |
+| المجانية | 0 ريال | عقار واحد، و10 تسجيلات دخول و10 أوامر عمل شهريًا، ولوحة تحكم أساسية، وإدارة العقارات، دون دعم متميز |
 | الأساسية | 40 ريالًا شهريًا، أو 480 ريالًا سنويًا عند الفوترة السنوية | 3 عقارات بوحدات غير محدودة، وإدارة العقارات، وإدارة أوامر العمل |
 | الاحترافية | 150 ريالًا شهريًا، أو 1,800 ريال سنويًا عند الفوترة السنوية | كل ما في الأساسية، و10 عقارات بوحدات غير محدودة، وربط حتى 3 قنوات |
 | المؤسسات | مصممة حسب احتياجاتك | كل ما في الاحترافية، إضافة إلى دعم ذي أولوية، للمحافظ الكبيرة |

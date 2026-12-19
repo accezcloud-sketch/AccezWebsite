@@ -22,7 +22,7 @@ describe('property-manager plan prices', () => {
   })
 
   it('quotes the same prices in the pricing FAQ, in both languages', () => {
-    const cost = FAQS.find((f) => f.question === 'How much does Accez.cloud cost?')!
+    const cost = FAQS.find((f) => f.question === 'How much does Accez property management cost?')!
     expect(cost.answer).toContain(`SAR ${PM_PLAN_PRICES.basic.monthly}/month`)
     expect(cost.answer).toContain(`SAR ${PM_PLAN_PRICES.professional.monthly}/month`)
     expect(cost.answerAr).toContain(`${PM_PLAN_PRICES.basic.monthly} ريالًا`)

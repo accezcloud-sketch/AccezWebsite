@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { localeHref, type Locale } from '@/lib/i18n'
 import { translations } from '@/translations'
 import { PM_PLAN_PRICES, formatSar } from '@/lib/content/pmPlans'
+import { PORTAL_SIGN_UP } from '@/lib/links'
 
 interface Feature {
   textKey: string
@@ -45,7 +46,7 @@ const PLANS: PlanConfig[] = [
     glowShadow: '0 1px 2px rgb(var(--shadow-rgb) / calc(0.14 * var(--shadow-k)))',
     ctaStyle: 'secondary',
     ctaLabelKey: 'startFree',
-    ctaHref: 'https://portal.accez.cloud/sign-up',
+    ctaHref: PORTAL_SIGN_UP,
     features: [
       { textKey: 'freeProperty1', highlight: true },
       { textKey: 'freeCheckIns10', highlight: true },
@@ -69,7 +70,7 @@ const PLANS: PlanConfig[] = [
     glowShadow: '0 1px 2px rgb(var(--shadow-rgb) / calc(0.14 * var(--shadow-k)))',
     ctaStyle: 'secondary',
     ctaLabelKey: 'getStarted',
-    ctaHref: 'https://portal.accez.cloud/sign-up',
+    ctaHref: PORTAL_SIGN_UP,
     features: [
       { textKey: 'properties3', highlight: true, suffixKey: 'unitsEach' },
       { textKey: 'propertyManagement' },
@@ -91,7 +92,7 @@ const PLANS: PlanConfig[] = [
     glowShadow: '0 0 0 1px var(--accent-line), 0 8px 24px rgb(var(--shadow-rgb) / calc(0.16 * var(--shadow-k)))',
     ctaStyle: 'primary',
     ctaLabelKey: 'getStarted',
-    ctaHref: 'https://portal.accez.cloud/sign-up',
+    ctaHref: PORTAL_SIGN_UP,
     features: [
       { textKey: 'everythingInBasic' },
       { textKey: 'properties6', highlight: true, suffixKey: 'unitsEach' },

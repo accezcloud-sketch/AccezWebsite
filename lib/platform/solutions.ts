@@ -115,8 +115,8 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     },
     pricingHref: '/pricing/3eesh-life',
     pricingDescription: {
-      en: '3eesh.life plans and prices: Free, or Growth at SAR 185 a month. No per seat fee and no fee on direct bookings.',
-      ar: 'باقات وأسعار 3eesh.life: المجانية، أو النمو بـ185 ريالًا شهريًا. بلا رسوم لكل موظف وبلا رسوم على الحجوزات المباشرة.',
+      en: '3eesh.life plans and prices: Free, or Growth at SAR 185 a month. No per seat fee and no platform fee on direct bookings.',
+      ar: 'باقات وأسعار 3eesh.life: المجانية، أو النمو بـ185 ريالًا شهريًا. بلا رسوم لكل موظف وبلا رسوم منصة على الحجوزات المباشرة.',
     },
     pricingNote: { en: 'Free, or Growth at SAR 185 a month', ar: 'المجانية، أو النمو بـ185 ريالًا شهريًا' },
     signUpUrl: PROVIDER_SIGN_UP,

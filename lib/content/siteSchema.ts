@@ -7,6 +7,7 @@
  */
 import { localeUrl, SITE_URL, type Locale } from '@/lib/i18n'
 import { solutionByKey } from '@/lib/platform/solutions'
+import { SITE_DESCRIPTION } from '@/lib/site'
 import { providerPlanPrices } from './providerPricing'
 import { PM_PLAN_COUNT, pmMonthlyPrices } from './pmPlans'
 
@@ -39,7 +40,7 @@ export function organizationSchema() {
       url: 'https://www.accez.cloud/images/accez-logo.png',
     },
     description:
-      'Property operations platform for Saudi Arabia. Reservations, rent, maintenance, owners, sales and serviced apartments in one system, in Arabic and English.',
+      SITE_DESCRIPTION,
     // The office shown on the About page and in the contact section.
     address: {
       '@type': 'PostalAddress',

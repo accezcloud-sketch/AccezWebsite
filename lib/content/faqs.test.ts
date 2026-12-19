@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { CATEGORY_KEYS, FAQS, faqsInCategory, localizedFaq } from './faqs'
+import { CATEGORY_KEYS, FAQS, faqsInCategory, localizedFaq, pricingFaqsFor } from './faqs'
 
 describe('FAQ data', () => {
   it('gives every question and answer in both languages', () => {
@@ -18,6 +18,14 @@ describe('FAQ data', () => {
     expect(pricing.every((f) => f.category === 'pricingBilling')).toBe(true)
     expect(localizedFaq(pricing[0], 'ar').question).toBe(pricing[0].questionAr)
     expect(localizedFaq(pricing[0], 'en').answer).toBe(pricing[0].answer)
+  })
+
+  it('shows each pricing page only its own solution\'s prices', () => {
+    const pm = pricingFaqsFor('property-managers').map((f) => f.answer).join('\n')
+    const sp = pricingFaqsFor('3eesh-life').map((f) => f.answer).join('\n')
+    expect(pm).not.toMatch(/Growth|marketplace booking/)
+    expect(sp).not.toMatch(/Basic|Professional|Enterprise/)
+    expect(sp).toContain('platform fee')
   })
 
   it('makes none of the claims the product does not support', () => {

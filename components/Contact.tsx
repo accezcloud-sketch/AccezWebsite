@@ -4,6 +4,7 @@ import { useEffect } from 'react'
 import Script from 'next/script'
 import { useLanguage } from '@/contexts/LanguageContext'
 import { thankYouUrl } from '@/lib/analytics/conversions'
+import { WHATSAPP } from '@/lib/links'
 import { campaignNote, storedCampaign } from '@/lib/analytics/campaign'
 
 export default function Contact() {
@@ -103,7 +104,7 @@ export default function Contact() {
 
                   {/* WhatsApp: themed to the site, still clearly WhatsApp */}
                   <a
-                    href="https://wa.me/18444603371"
+                    href={WHATSAPP}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-6 inline-flex items-center justify-center gap-2.5 w-full px-5 py-3.5 rounded-xl font-semibold transition-colors duration-150"

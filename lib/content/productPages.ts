@@ -20,7 +20,7 @@ export interface ProductCtaContent {
   learnMore: string
   bookDemo: string
   startFree: string
-  /** The 3eesh.life box has one button: open the 3eesh.life partner login. */
+  /** The 3eesh.life box has one button: open the 3eesh.life partner sign-up. */
   providerSignUp?: string
 }
 

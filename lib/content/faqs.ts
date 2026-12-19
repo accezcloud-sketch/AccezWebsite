@@ -8,11 +8,12 @@
  */
 import type { Locale } from '@/lib/i18n'
 import { PM_PLAN_PRICES } from './pmPlans'
-import { providerPlanPrices } from './providerPricing'
+import { PROVIDER_PRICING_COPY, providerPlanPrices } from './providerPricing'
 
-// Prices in the answers come from the plans data, so they always match the plans.
+// Prices and fees in the answers come from the plans data, so they always match the plans.
 const PM = PM_PLAN_PRICES
 const [, SP_GROWTH] = providerPlanPrices()
+const [SP_FREE_FEE, SP_GROWTH_FEE] = PROVIDER_PRICING_COPY.en.plans.map((p) => p.platformFee)
 
 export type FaqCategory =
   | 'gettingStarted'
@@ -23,6 +24,8 @@ export type FaqCategory =
 
 export interface FaqItem {
   category: FaqCategory
+  /** Set when the answer is about one solution only, so that solution's pricing page shows it and the other's does not. */
+  solution?: 'property-managers' | '3eesh-life'
   question: string
   questionAr: string
   answer: string
@@ -41,12 +44,23 @@ export const FAQS: FaqItem[] = [
   },
   {
     category: 'pricingBilling',
-    question: 'How much does Accez.cloud cost?',
-    questionAr: 'كم تكلفة Accez.cloud؟',
+    solution: 'property-managers',
+    question: 'How much does Accez property management cost?',
+    questionAr: 'كم تكلفة أكسيز لإدارة العقارات؟',
     answer:
-      `Each solution has its own plans. For property managers there is a Free plan, Basic at SAR ${PM.basic.monthly}/month (3 properties with unlimited units), Professional at SAR ${PM.professional.monthly}/month (10 properties with unlimited units), and Enterprise for larger portfolios. On 3eesh.life there is a Free plan and Growth at SAR ${SP_GROWTH}/month; there is no fee on direct bookings, and a 5% (Free) or 3.5% (Growth) fee applies once, to a new client's first marketplace booking.`,
+      `There is a Free plan, Basic at SAR ${PM.basic.monthly}/month (3 properties with unlimited units), Professional at SAR ${PM.professional.monthly}/month (10 properties with unlimited units), and Enterprise for larger portfolios. Property management plans are separate from 3eesh.life plans.`,
     answerAr:
-      `لكل حل خططه الخاصة. لمديري العقارات: خطة مجانية، والأساسية بـ ${PM.basic.monthly} ريالًا شهريًا (3 عقارات بوحدات غير محدودة)، والاحترافية بـ ${PM.professional.monthly} ريالًا شهريًا (10 عقارات بوحدات غير محدودة)، وخطة المؤسسات للمحافظ الأكبر. وفي 3eesh.life: خطة مجانية، والنمو بـ ${SP_GROWTH} ريالًا شهريًا، بلا رسوم على الحجوزات المباشرة، ورسوم 5% (المجانية) أو 3.5% (النمو) مرة واحدة على أول حجز لعميل جديد من السوق.`,
+      `هناك خطة مجانية، والأساسية بـ ${PM.basic.monthly} ريالًا شهريًا (3 عقارات بوحدات غير محدودة)، والاحترافية بـ ${PM.professional.monthly} ريالًا شهريًا (10 عقارات بوحدات غير محدودة)، وخطة المؤسسات للمحافظ الأكبر. وخطط إدارة العقارات منفصلة عن خطط 3eesh.life.`,
+  },
+  {
+    category: 'pricingBilling',
+    solution: '3eesh-life',
+    question: 'How much does 3eesh.life cost?',
+    questionAr: 'كم تكلفة 3eesh.life؟',
+    answer:
+      `There is a Free plan and Growth at SAR ${SP_GROWTH}/month. A ${SP_FREE_FEE} (Free) or ${SP_GROWTH_FEE} (Growth) platform fee applies once, to a new client's first marketplace booking; direct bookings carry no platform fee. Card processing through Stripe or Tap is charged separately.`,
+    answerAr:
+      `هناك خطة مجانية، والنمو بـ ${SP_GROWTH} ريالًا شهريًا. وتُحتسب رسوم منصة ${SP_FREE_FEE} (المجانية) أو ${SP_GROWTH_FEE} (النمو) مرة واحدة على أول حجز لعميل جديد من السوق، ولا رسوم منصة على الحجوزات المباشرة. ومعالجة البطاقات عبر Stripe أو Tap تُحتسب بشكل منفصل.`,
   },
   {
     category: 'channelsIntegrations',
@@ -71,9 +85,9 @@ export const FAQS: FaqItem[] = [
     question: 'How do I register my business on 3eesh.life?',
     questionAr: 'كيف أسجل نشاطي على 3eesh.life؟',
     answer:
-      'Go to the 3eesh.life partner portal at partners.3eesh.life/sp/login. Your business account starts there, then you build your listing with your photos, category, location, opening hours and priced services.',
+      'Create your business account on the 3eesh.life partner portal at partners.3eesh.life/sp/signup, then build your listing with your photos, category, location, opening hours and priced services.',
     answerAr:
-      'انتقل إلى بوابة شركاء 3eesh.life على partners.3eesh.life/sp/login. يبدأ حساب نشاطك هناك، ثم تجهّز صفحتك بالصور والفئة والموقع وساعات العمل والخدمات المسعّرة.',
+      'أنشئ حساب نشاطك في بوابة شركاء 3eesh.life على partners.3eesh.life/sp/signup، ثم جهّز صفحتك بالصور والفئة والموقع وساعات العمل والخدمات المسعّرة.',
   },
   {
     category: 'serviceMarketplace',
@@ -115,6 +129,11 @@ export const CATEGORY_KEYS: FaqCategory[] = [
 /** The questions in one category, in their FAQ order. */
 export function faqsInCategory(category: FaqCategory): FaqItem[] {
   return FAQS.filter((f) => f.category === category)
+}
+
+/** The pricing and billing questions for one solution's pricing page: its own, plus those about both. */
+export function pricingFaqsFor(solution: string): FaqItem[] {
+  return faqsInCategory('pricingBilling').filter((f) => !f.solution || f.solution === solution)
 }
 
 /** A question and its answer in one language. */

@@ -8,7 +8,6 @@ export const en = {
     blog: 'Blog',
     support: 'Support',
     contact: 'Contact',
-    startFreeTrial: 'Start free trial',
     bookDemo: 'Book a demo',
     product: 'Solutions',
     about: 'About',
@@ -26,7 +25,6 @@ export const en = {
   hero: {
     title: 'Modern Property Management Made Simple',
     subtitle: 'Streamline your property operations with our all-in-one platform. Manage tenants, maintenance, payments, and more.',
-    startFreeTrial: 'Start free trial',
     bookDemo: 'Book a demo',
     watchDemo: 'Watch demo',
     trustedBy: 'Trusted by property managers worldwide',
@@ -135,7 +133,6 @@ export const en = {
   cta: {
     title: 'Ready to Transform Your Property Management?',
     subtitle: 'Join property managers worldwide who are streamlining operations and increasing revenue',
-    startFreeTrial: 'Start free trial',
     bookDemo: 'Book a demo',
     scheduleDemo: 'Schedule a demo',
   },
