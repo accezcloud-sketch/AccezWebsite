@@ -9,6 +9,7 @@ primaryKeyword: "commercial vs residential leases on ejar"
 excerpt: "Navigating Ejar for commercial and residential leases requires understanding distinct fee structures, VAT implications, and payment rules. This guide clarifies the key differences for property managers in Saudi Arabia."
 excerptAr: "يستلزم التعامل مع منصة إيجار للعقود السكنية والتجارية فهم هياكل الرسوم المختلفة، وتطبيق ضريبة القيمة المضافة، وبروتوكولات الدفع. يوضح هذا الدليل الاختلافات الرئيسية لمديري العقارات في السعودية."
 date: "2026-11-24"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/commercial-vs-residential-leases-on-ejar-fees-vat.jpg"
@@ -212,7 +213,5 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 *   يمكن أن يساعد استخدام حل إدارة العقارات في تبسيط تتبع أنواع عقود الإيجار المختلفة والرسوم والتزامات الدفع.
 
 *هذه المقالة هي معلومات عامة لمشغلي العقارات وليست نصيحة قانونية أو ضريبية أو مالية. تأكد من التفاصيل مع متخصص مؤهل.*
-
-شاهد كيف يحتفظ حل أكسيز لإدارة العقارات بجميع هذه المعلومات في مكان واحد.
 
 اكتشف كيف يجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) هذه الأعمال في مكان واحد.

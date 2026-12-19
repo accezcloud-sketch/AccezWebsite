@@ -9,6 +9,7 @@ primaryKeyword: "ejar lease documentation fees"
 excerpt: "Navigating Ejar lease documentation fees is crucial for property owners and managers in Saudi Arabia. Learn about costs and payment responsibilities."
 excerptAr: "فهم رسوم توثيق عقود إيجار إيجار أمر بالغ الأهمية لملاك ومديري العقارات في السعودية. تعرف على التكاليف ومسؤوليات الدفع."
 date: "2026-11-08"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/ejar-lease-documentation-fees-what-they-cost-and-who-pays.jpg"
@@ -146,7 +147,5 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 *   يعد الامتثال لجميع لوائح إيجار، بما في ذلك دفع الرسوم، أمرًا ضروريًا لتجنب العقوبات.
 
 *هذا المقال يقدم معلومات عامة لمشغلي العقارات ولا يعتبر استشارة قانونية أو ضريبية أو مالية. يرجى التأكد من التفاصيل مع متخصص مؤهل.*
-
-اكتشف كيف يقوم حل أكسيز لإدارة العقارات بجمع كل ذلك في مكان واحد.
 
 اكتشف كيف يجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) هذه الأعمال في مكان واحد.

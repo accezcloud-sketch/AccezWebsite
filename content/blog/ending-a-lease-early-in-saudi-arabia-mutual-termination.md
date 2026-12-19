@@ -9,6 +9,7 @@ primaryKeyword: "mutual termination ejar"
 excerpt: "Understand the process of mutually terminating a lease agreement on Saudi Arabia's Ejar platform. This guide outlines key steps and considerations for property managers and owners."
 excerptAr: "نفهم خطوات إنهاء عقد الإيجار بالتراضي على منصة إيجار السعودية. هذا الدليل يلخص الخطوات والاعتبارات الأساسية لمديري العقارات والملاك."
 date: "2026-11-18"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/ending-a-lease-early-in-saudi-arabia-mutual-termination.jpg"
@@ -232,7 +233,5 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 *   يمكن أن تساعد Accez مديري العقارات في تنظيم تفاصيل عقود الإيجار، وتتبع المدفوعات، وإدارة بيانات الملاك، مما يبسط الجوانب الإدارية لإدارة عقود الإيجار.
 
 *هذا المقال هو معلومات عامة لمشغلي العقارات وليس استشارة قانونية أو ضريبية أو مالية. قم بتأكيد التفاصيل مع متخصص مؤهل.*
-
-شاهد كيف يجمع حل أكسيز لإدارة العقارات كل ذلك في مكان واحد.
 
 اكتشف كيف يجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) هذه الأعمال في مكان واحد.

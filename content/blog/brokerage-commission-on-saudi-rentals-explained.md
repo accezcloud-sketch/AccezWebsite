@@ -9,6 +9,7 @@ primaryKeyword: "brokerage commission saudi rentals"
 excerpt: "Navigate brokerage commissions in Saudi Arabia's rental market. Understand fees, regulations, and best practices for property owners and managers."
 excerptAr: "دليلك لفهم عمولات السمسرة في سوق الإيجارات السعودي، بما في ذلك الرسوم واللوائح وأفضل الممارسات لأصحاب العقارات والمديرين."
 date: "2026-11-10"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/brokerage-commission-on-saudi-rentals-explained.jpg"
@@ -184,7 +185,5 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 *   توقيت دفع العمولة هو نقطة رئيسية للتفاوض بين الملاك والوسطاء.
 
 *هذا المقال هو معلومات عامة لمشغلي العقارات ولا يعتبر استشارة قانونية أو ضريبية أو مالية. تحقق من التفاصيل مع متخصص مؤهل.*
-
-شاهد كيف يحافظ حل أكسيز لإدارة العقارات على كل شيء في مكان واحد.
 
 اكتشف كيف يجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) هذه الأعمال في مكان واحد.

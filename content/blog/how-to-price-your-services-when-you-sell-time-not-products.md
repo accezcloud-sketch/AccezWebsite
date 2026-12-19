@@ -9,6 +9,7 @@ primaryKeyword: "pricing property management services"
 excerpt: "Selling time as a property manager requires a different pricing strategy than selling products. Understand how to set rates that reflect value."
 excerptAr: "يتطلب بيع الوقت كمدير عقارات استراتيجية تسعير مختلفة عن بيع المنتجات. فهم كيفية تحديد الأسعار التي تعكس القيمة."
 date: "2026-12-10"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/how-to-price-your-services-when-you-sell-time-not-products.jpg"
@@ -278,7 +279,5 @@ Run all of this in one place with [Accez property management solution](/solution
 *   قم بمراجعة وتعديل استراتيجية التسعير الخاصة بك بانتظام بناءً على تغيرات السوق.
 
 *هذا المقال هو معلومات عامة لمشغلي العقارات وليس نصيحة قانونية أو ضريبية أو مالية. تحقق من التفاصيل مع متخصص مؤهل.*
-
-قم بتشغيل كل هذا في مكان واحد مع حل أكسيز لإدارة العقارات.
 
 اكتشف كيف يجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) هذه الأعمال في مكان واحد.

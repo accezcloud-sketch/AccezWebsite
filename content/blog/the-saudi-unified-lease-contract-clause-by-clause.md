@@ -9,6 +9,7 @@ primaryKeyword: "Saudi Unified Lease Contract"
 excerpt: "Navigate the Saudi Unified Lease Contract with confidence. This clause-by-clause guide clarifies key terms for property owners and managers."
 excerptAr: "تعامل مع العقد الموحد للإيجار في السعودية بثقة. هذا الدليل يوضح الشروط الأساسية لمديري العقارات والملاك."
 date: "2026-11-16"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/the-saudi-unified-lease-contract-clause-by-clause.jpg"
@@ -332,7 +333,5 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 *   يمكن أن يؤدي استخدام برامج إدارة العقارات إلى تبسيط تتبع تفاصيل عقود الإيجار والمدفوعات.
 
 *هذه المقالة هي معلومات عامة لمشغلي العقارات وليست استشارة قانونية أو ضريبية أو مالية. تأكد من التفاصيل مع متخصص مؤهل.*
-
-اكتشف كيف يقوم "حل أكسيز لإدارة العقارات" بتجميع كل ذلك في مكان واحد.
 
 اكتشف كيف يجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) هذه الأعمال في مكان واحد.

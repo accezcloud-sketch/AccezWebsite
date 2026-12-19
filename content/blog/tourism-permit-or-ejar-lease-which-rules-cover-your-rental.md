@@ -9,6 +9,7 @@ primaryKeyword: "tourism permit vs ejar lease"
 excerpt: "Navigating rental regulations in Saudi Arabia can be complex. Understand if your property needs a tourism permit or an Ejar lease."
 excerptAr: "قد يكون فهم لوائح الإيجار في السعودية أمراً معقداً. تعرف على ما إذا كانت وحدتك تتطلب تصريحاً سياحياً أم عقداً عبر منصة إيجار."
 date: "2026-11-30"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/tourism-permit-or-ejar-lease-which-rules-cover-your-rental.jpg"
@@ -91,7 +92,7 @@ By clearly defining your operational model and target audience, you can confiden
 For property managers and operators who handle both residential and short-term rental units, keeping track of various financial aspects can become complex. Accez’s property management solution offers features to help streamline these operations. While Accez does not handle Ejar registration or tourism permit applications, it can help you manage the financial and administrative records associated with your rental units.
 
 *   **Lease and Rent Tracking:** The platform allows you to record and monitor long-term leases, track rent payments, and view outstanding dues. This helps in managing the financial obligations of residential tenants.
-*   **Reservations and Payments:** For short-term rentals, Accez helps manage reservations from booking channels, track payments associated with each stay, and record any additional services sold with the reservation, like meals or cleaning.
+*   **Reservations and Payments:** For short-term rentals, Accez helps manage reservations from booking channels (through the optional channel manager add-on), track payments associated with each stay, and record any additional services sold with the reservation, like meals or cleaning.
 *   **Owners and Payouts:** You can manage statements and payouts for property owners, ensuring transparency in financial distributions.
 *   **Work Orders:** The system facilitates the tracking of maintenance requests from initiation to completion, crucial for both residential and serviced accommodation.
 
@@ -199,7 +200,7 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 بالنسبة لمديري العقارات والمشغلين الذين يتعاملون مع وحدات سكنية ووحدات تأجير قصيرة الأجل على حد سواء، يمكن أن يصبح تتبع الجوانب المالية المختلفة معقداً. تقدم حلول Accez لإدارة العقارات ميزات للمساعدة في تبسيط هذه العمليات. بينما لا تتعامل Accez مع تسجيل "إيجار" أو طلبات تصاريح السياحة، إلا أنها يمكن أن تساعدك في إدارة السجلات المالية والإدارية المتعلقة بوحداتك الإيجارية.
 
 *   **تتبع عقود الإيجار والإيجارات:** تسمح لك المنصة بتسجيل وتتبع عقود الإيجار طويلة الأجل، وتتبع مدفوعات الإيجار، وعرض المستحقات المعلقة. يساعد هذا في إدارة الالتزامات المالية للمستأجرين السكنيين.
-*   **الحجوزات والمدفوعات:** بالنسبة للإيجارات قصيرة الأجل، تساعد Accez في إدارة الحجوزات من قنوات الحجز، وتتبع المدفوعات المرتبطة بكل إقامة، وتسجيل أي خدمات إضافية تم بيعها مع الحجز، مثل الوجبات أو التنظيف.
+*   **الحجوزات والمدفوعات:** بالنسبة للإيجارات قصيرة الأجل، تساعد Accez في إدارة الحجوزات من قنوات الحجز (عبر إضافة مدير القنوات الاختيارية)، وتتبع المدفوعات المرتبطة بكل إقامة، وتسجيل أي خدمات إضافية تم بيعها مع الحجز، مثل الوجبات أو التنظيف.
 *   **الملاك والمدفوعات:** يمكنك إدارة الكشوفات والمدفوعات لملاك العقارات، مما يضمن الشفافية في التوزيعات المالية.
 *   **أوامر العمل:** تسهل النظام تتبع طلبات الصيانة من البداية إلى الاكتمال، وهو أمر بالغ الأهمية لكل من الإقامات السكنية والشقق المخدومة.
 
@@ -232,6 +233,4 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 *   اختر الإطار الذي يتوافق مع جمهورك المستهدف واستراتيجية الاستثمار الخاصة بك.
 
 هذا المقال هو معلومات عامة لمشغلي العقارات ولا يعتبر استشارة قانونية أو ضريبية أو مالية. تحقق من التفاصيل مع متخصص مؤهل.
-تعرف على كيف يقوم حل أكسيز لإدارة العقارات بتنظيم كل شيء في مكان واحد.
-
 اكتشف كيف يجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) هذه الأعمال في مكان واحد.

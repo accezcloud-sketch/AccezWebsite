@@ -9,6 +9,7 @@ primaryKeyword: "document residential lease on ejar"
 excerpt: "Mastering the Ejar platform for residential leases is crucial for property managers in Saudi Arabia. Follow this step-by-step guide to ensure compliance and smooth operations."
 excerptAr: "إتقان منصة إيجار للعقود السكنية أمر حيوي لمديري العقارات في السعودية. اتبع هذا الدليل لضمان الامتثال وسلاسة العمليات."
 date: "2026-11-07"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/how-to-document-a-residential-lease-on-ejar-step-by-step.webp"
@@ -318,7 +319,5 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 *   يمكن لـ Accez أن يكمل عملية إيجار الخاصة بك من خلال مساعدتك في إدارة سجلات عقود الإيجار، وتتبع المدفوعات، والتواصل مع المستأجرين داخليًا.
 
 *هذه المقالة هي معلومات عامة لمشغلي العقارات ولا تعتبر استشارة قانونية أو ضريبية أو مالية. تأكد من التفاصيل مع متخصص مؤهل.*
-
-اكتشف كيف يحتفظ حل أكسيز لإدارة العقارات بكل هذا في مكان واحد.
 
 اكتشف كيف يجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) هذه الأعمال في مكان واحد.

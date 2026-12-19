@@ -9,6 +9,7 @@ primaryKeyword: "ejar digital rent payment"
 excerpt: "Navigating Ejar's digital payment system is crucial for landlords in Saudi Arabia. This guide covers key aspects for smooth rent collection and compliance."
 excerptAr: "يُعد فهم آلية الدفع الرقمي للإيجار عبر منصة إيجار أمرًا حيويًا للملاك في المملكة العربية السعودية. هذا الدليل يغطي الجوانب الأساسية لضمان سلاسة تحصيل الإيجارات والامتثال للأنظمة."
 date: "2026-11-22"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/paying-rent-through-ejars-digital-channels-what-landlords.jpg"
@@ -172,7 +173,5 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 *   تتوافق القنوات الرقمية لمنصة إيجار مع رؤية المملكة العربية السعودية لاقتصاد أكثر رقمية وشفافية.
 
 هذه المقالة هي معلومات عامة لمشغلي العقارات ولا تشكل استشارة قانونية أو ضريبية أو مالية. يرجى التأكد من التفاصيل مع متخصص مؤهل.
-
-اكتشف كيف يجمع حل أكسيز لإدارة العقارات كل هذا في مكان واحد.
 
 اكتشف كيف يجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) هذه الأعمال في مكان واحد.
