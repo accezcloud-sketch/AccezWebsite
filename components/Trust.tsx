@@ -70,7 +70,7 @@ const POINTS: TrustPoint[] = [
     title: 'Based in Riyadh',
     titleAr: 'مقرّنا في الرياض',
     desc: 'Cloud Valley LLC, Almalqa, Riyadh. Built for the Saudi market, in your timezone.',
-    descAr: 'شركة وادي السحاب، الملقا، الرياض. مبنية للسوق السعودي، وبتوقيتك.',
+    descAr: 'شركة كلاود فالي، الملقا، الرياض. مبنية للسوق السعودي، وبتوقيتك.',
   },
 ]
 

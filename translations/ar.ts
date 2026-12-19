@@ -120,6 +120,6 @@ export const ar = {
     terms: 'شروط الخدمة',
     allRightsReserved: 'جميع الحقوق محفوظة.',
     // companyInfo: 'Accez.cloud هي شركة تابعة لـ Cloud Valley LLC',
-    companyInfo: 'أكسيز كلاود منتج تابع لشركة وادي السحاب لتقنية المعلومات',
+    companyInfo: 'أكسيز كلاود منتج تابع لشركة كلاود فالي',
   },
 }
