@@ -51,7 +51,7 @@ export interface PlatformSolution {
   pricingHref: string
   /** The pricing page's search description (about 140 to 155 characters). */
   pricingDescription: Bilingual
-  /** One line for the pricing menu, e.g. what the plans start at. */
+  /** One line for the pricing menu, e.g. what it costs. */
   pricingNote: Bilingual
   signUpUrl: string
   loginUrl: string
@@ -88,10 +88,10 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     },
     pricingHref: '/pricing/property-managers',
     pricingDescription: {
-      en: 'Plans and prices for Accez property management: reservations, channels, leases, rent, work orders and owner payouts. Compare the plans and choose yours.',
-      ar: 'باقات وأسعار أكسيز لإدارة العقارات: الحجوزات والقنوات وعقود الإيجار والإيجارات وأوامر العمل ومدفوعات الملاك. قارن الباقات واختر ما يناسبك.',
+      en: 'Accez property management pricing: free to join, no plans and no limits on properties or units, 3% per booking, and an optional channel manager add-on.',
+      ar: 'أسعار أكسيز لإدارة العقارات: الانضمام مجاني، بلا باقات وبلا حدود على عدد العقارات أو الوحدات، ورسوم 3% لكل حجز، وإضافة اختيارية لمدير القنوات.',
     },
-    pricingNote: { en: 'From a free plan to Enterprise', ar: 'من الخطة المجانية إلى خطة المؤسسات' },
+    pricingNote: { en: '3% per booking, no subscription', ar: '3% لكل حجز، بلا اشتراك' },
     signUpUrl: PORTAL_SIGN_UP,
     loginUrl: PORTAL_LOGIN,
     legalAudience: 'pm',
@@ -115,10 +115,10 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     },
     pricingHref: '/pricing/3eesh-life',
     pricingDescription: {
-      en: '3eesh.life plans and prices: Free, or Growth at SAR 185 a month. No per seat fee and no platform fee on direct bookings.',
-      ar: 'باقات وأسعار 3eesh.life: المجانية، أو النمو بـ185 ريالًا شهريًا. بلا رسوم لكل موظف وبلا رسوم منصة على الحجوزات المباشرة.',
+      en: '3eesh.life pricing: free to join, no monthly fee, no plans and no per seat fee. A 3% platform fee on each booking; card processing is charged separately.',
+      ar: 'أسعار 3eesh.life: الانضمام مجاني، بلا رسوم شهرية وبلا باقات وبلا رسوم لكل موظف. رسوم منصة 3% على كل حجز، ومعالجة البطاقات تُحتسب بشكل منفصل.',
     },
-    pricingNote: { en: 'Free, or Growth at SAR 185 a month', ar: 'المجانية، أو النمو بـ185 ريالًا شهريًا' },
+    pricingNote: { en: '3% per booking, no monthly fee', ar: '3% لكل حجز، بلا رسوم شهرية' },
     signUpUrl: PROVIDER_SIGN_UP,
     loginUrl: PROVIDER_LOGIN,
     logo: '/images/3eesh-logo.svg',

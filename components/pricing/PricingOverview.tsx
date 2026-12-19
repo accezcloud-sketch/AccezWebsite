@@ -12,7 +12,7 @@ function Arrow({ locale }: { locale: Locale }) {
   )
 }
 
-/** One card per solution, each leading to that solution's plans. */
+/** One card per solution, each leading to that solution's pricing. */
 export function SolutionPricingCards({ locale }: { locale: Locale }) {
   const c = PRICING_OVERVIEW_COPY[locale]
   return (
@@ -38,7 +38,7 @@ export function SolutionPricingCards({ locale }: { locale: Locale }) {
   )
 }
 
-/** The homepage pricing section: one card per solution, each leading to its plans. */
+/** The homepage pricing section: one card per solution, each leading to its pricing. */
 export default function PricingOverview({ locale }: { locale: Locale }) {
   const c = PRICING_OVERVIEW_COPY[locale]
   return (

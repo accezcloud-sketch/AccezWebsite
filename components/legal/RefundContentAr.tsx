@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { REFUND_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '٦ ديسمبر ٢٠٢٦'
+const LAST_UPDATED = '١٩ ديسمبر ٢٠٢٦'
 const EFFECTIVE = '٢٥ أغسطس ٢٠٢٦'
 
 export default function RefundContentAr({ audience }: { audience: AudienceView }) {
@@ -12,7 +12,7 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
     <LegalLayout
       locale="ar"
       title="سياسة الاسترداد والإلغاء"
-      subtitle={audience === 'pm' ? 'كيف يعمل الإلغاء والاسترداد في حجوزات الوحدات واشتراكات أكسيز، ومن يتحمل أي رسوم.' : 'كيف يعمل الإلغاء والاسترداد في حجوزات 3eesh.life واشتراكاتها، ومن يتحمل أي رسوم.'}
+      subtitle={audience === 'pm' ? 'كيف يعمل الإلغاء والاسترداد في حجوزات الوحدات وفي ما تفوتره لك أكسيز، ومن يتحمل أي رسوم.' : 'كيف يعمل الإلغاء والاسترداد في حجوزات 3eesh.life ورسوم منصتها، ومن يتحمل أي رسوم.'}
       lastUpdated={LAST_UPDATED}
       effectiveDate={EFFECTIVE}
       doc="refund-policy"
@@ -38,9 +38,9 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
                 <>سياسة الإلغاء المحددة للوحدة (البند <SectionNo to="reservations" />)</>,
               ],
               [
-                <strong key="c">اشتراك في أكسيز</strong>,
+                <strong key="c">إضافة مدير القنوات في أكسيز</strong>,
                 'أكسيز',
-                <>غير قابل للاسترداد؛ ويستمر الوصول حتى نهاية المدة (البند <SectionNo to="subscriptions" />)</>,
+                <>غير قابلة للاسترداد عن الشهر المدفوع؛ وتبقى الإضافة مفعّلة حتى نهاية ذلك الشهر (البند <SectionNo to="billing" />)</>,
               ],
               [
                 <strong key="d">دفعة شراء عقار</strong>,
@@ -55,9 +55,9 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
             head={['ما الذي دُفع مقابله', 'من يحدد الشروط', 'التفاصيل']}
             rows={[
               [
-                <strong key="c">اشتراك في 3eesh.life</strong>,
+                <strong key="c">رسوم منصة 3eesh.life</strong>,
                 '3eesh.life',
-                <>غير قابل للاسترداد؛ ويستمر الوصول حتى نهاية المدة (البند <SectionNo to="subscriptions" />)</>,
+                <>تُردّ إذا تقاضيناها بالخطأ أو أوجب النظام السعودي ردّها (البند <SectionNo to="billing" />)</>,
               ],
             ]}
           />
@@ -112,24 +112,36 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
         </Only>
       </S>
 
-      <S id="subscriptions" title={`رسوم اشتراك ${brand}`}>
+      <S id="billing" title={audience === 'pm' ? 'رسوم إضافة مدير القنوات' : 'رسوم منصة 3eesh.life'}>
+        <Only for="pm">
+          <p>
+            تُفوتر إضافة مدير القنوات شهريًا مقدمًا، ورسومها <strong>غير قابلة للاسترداد</strong>، بما
+            في ذلك جزء الشهر والمدة غير المستخدمة بعد الإلغاء.
+          </p>
+          <p>
+            وعند الإلغاء تبقى الإضافة مفعّلة حتى نهاية الشهر المدفوع مسبقًا، ولا تتجدد بعده.
+          </p>
+          <p>ونرد رسوم الإضافة في الحالات الآتية:</p>
+          <ul>
+            <li>إذا حصّلنا منك مبلغًا بالخطأ أو مبلغًا لم توافق عليه؛</li>
+            <li>إذا سحبنا الإضافة أو جزءًا جوهريًا منها خلال شهر سددت رسومه، فيُرد المبلغ بالتناسب عن المدة المتبقية غير المستخدمة؛</li>
+            <li>أو إذا أوجب النظام السعودي الاسترداد.</li>
+          </ul>
+        </Only>
+        <Only for="sp">
+          <p>
+            الانضمام إلى 3eesh.life مجاني، ولا يوجد اشتراك. ونتقاضى رسوم منصة على الحجوزات، على النحو
+            المبيّن في <DocLink to="terms">شروط الخدمة</DocLink>.
+          </p>
+          <p>ونرد رسوم المنصة في الحالات الآتية:</p>
+          <ul>
+            <li>إذا تقاضيناها منك بالخطأ أو تقاضينا مبلغًا لم توافق عليه؛</li>
+            <li>أو إذا أوجب النظام السعودي الاسترداد.</li>
+          </ul>
+        </Only>
         <p>
-          تُفوتر رسوم الاشتراك مقدمًا وهي <strong>غير قابلة للاسترداد</strong>، بما في ذلك المدد
-          الجزئية والمدد غير المستخدمة بعد الإلغاء.
-        </p>
-        <p>
-          وعند الإلغاء يبقى اشتراكك نشطًا حتى نهاية المدة المدفوعة مسبقًا، ولا يتجدد بعدها. وتُحتسب
-          الترقيات والتخفيضات بالتناسب عبر مزود الدفع.
-        </p>
-        <p>ونرد رسوم الاشتراك في الحالات الآتية:</p>
-        <ul>
-          <li>إذا حصّلنا منك مبلغًا بالخطأ أو مبلغًا لم توافق عليه؛</li>
-          <li>إذا سحبنا جزءًا جوهريًا من باقة مدفوعة خلال مدة سددتها، فيُرد المبلغ بالتناسب عن المدة المتبقية غير المستخدمة؛</li>
-          <li>أو إذا أوجب النظام السعودي الاسترداد.</li>
-        </ul>
-        <p>
-          وتُقدَّم طلبات استرداد الاشتراك عبر <a href="/ar/support/">نموذج الدعم</a> مع ذكر مرجع
-          الفاتورة.
+          وتُقدَّم طلبات استرداد الرسوم التي تقاضيناها منك عبر <a href="/ar/support/">نموذج الدعم</a> مع
+          ذكر مرجع الفاتورة أو الحجز.
         </p>
       </S>
 
@@ -155,10 +167,10 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
         </Only>
 
         <Only for="pm">
-          <h3>رسوم منصة أكسيز</h3>
+          <h3>رسوم منصة أكسيز (٣٪)</h3>
           <p>ونفضّل بيان معاملة رسوم المنصة صراحةً بدلًا من أن تُكتشف لاحقًا:</p>
           <p>
-            في <strong>حجز الوحدة</strong>، لا تُردّ رسوم المنصة <strong>تلقائيًا</strong>. فالاسترداد
+            في <strong>حجز الوحدة</strong>، لا تُردّ رسوم المنصة البالغة ٣٪ <strong>تلقائيًا</strong>. فالاسترداد
             يُموَّل من المبلغ المحوَّل إليك، بحيث تتحمل أنت الاسترداد بينما تبقى رسوم المنصة المحصَّلة
             كما هي.
           </p>
@@ -181,7 +193,7 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
               ],
               ['أنت، بصفتك مدير العقارات', 'اعتمد طلبات الاسترداد أو ارفضها من لوحتك، أو أصدر استردادًا مباشرة.'],
               [
-                'أنت، بصفتك مشتركًا في أكسيز',
+                'أنت، بشأن رسوم تقاضتها منك أكسيز',
                 <>تواصل عبر <a key="e" href="/ar/support/">نموذج الدعم</a> مع ذكر مرجع الفاتورة.</>,
               ],
             ]}
@@ -192,7 +204,7 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
             head={['من', 'كيف يُعالَج الاسترداد']}
             rows={[
               [
-                'أنت، بصفتك مشتركًا في 3eesh.life',
+                'أنت، بشأن رسوم تقاضتها منك 3eesh.life',
                 <>تواصل عبر <a key="f" href="/ar/support/">نموذج الدعم</a> مع ذكر مرجع الفاتورة.</>,
               ],
             ]}

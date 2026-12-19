@@ -19,8 +19,8 @@ export const DETAIL_COPY = {
     faq: 'Common questions',
     links: 'Keep exploring',
     posts: 'Related reading',
-    pricing: 'Plans and pricing',
-    seePricing: 'See plans and pricing',
+    pricing: 'Pricing',
+    seePricing: 'See pricing',
     overview: 'Overview',
   },
   ar: {
@@ -28,8 +28,8 @@ export const DETAIL_COPY = {
     faq: 'أسئلة شائعة',
     links: 'اكتشف المزيد',
     posts: 'مقالات ذات صلة',
-    pricing: 'الخطط والأسعار',
-    seePricing: 'اطّلع على الخطط والأسعار',
+    pricing: 'الأسعار',
+    seePricing: 'اطّلع على الأسعار',
     overview: 'نظرة عامة',
   },
 } as const

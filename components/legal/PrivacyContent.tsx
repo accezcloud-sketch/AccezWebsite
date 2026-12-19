@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { PRIVACY_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '6 December 2026'
+const LAST_UPDATED = '19 December 2026'
 const EFFECTIVE = '25 August 2026'
 
 export default function PrivacyContent({ audience }: { audience: AudienceView }) {
@@ -186,7 +186,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
               ['Creating and administering your account', 'Performance of a contract with you'],
               ['Publishing your listing on the 3eesh.life marketplace so customers can find and book you', 'Performance of a contract'],
               ['Running the 3eesh.life partner portal: services, calendar, availability, staff and bookings', 'Performance of a contract'],
-              ['Processing payments, payouts, commission, refunds and disputes', 'Performance of a contract; legal obligation'],
+              ['Processing payments, payouts, platform fees, refunds and disputes', 'Performance of a contract; legal obligation'],
               ['Sending service messages: booking confirmations, reminders, alerts', 'Performance of a contract'],
               ['Support and troubleshooting', 'Performance of a contract; legitimate interest'],
               ['Security, fraud detection and abuse prevention', 'Legitimate interest; legal obligation'],

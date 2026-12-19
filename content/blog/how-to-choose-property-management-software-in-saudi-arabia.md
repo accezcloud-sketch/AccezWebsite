@@ -9,6 +9,7 @@ primaryKeyword: "choose property management software saudi arabia"
 excerpt: "Choosing property management software in Saudi Arabia means checking more than features. This buyer's checklist covers fit with your rental type, Arabic support, Ejar, tourism licensing, PDPL, payments, VAT and e-invoicing, and the questions to ask every vendor."
 excerptAr: "اختيار برنامج إدارة العقارات في السعودية يتطلب أكثر من مقارنة المزايا. تغطي قائمة التحقق هذه ملاءمة البرنامج لنوع التأجير، ودعم العربية، ومنصة إيجار، وتراخيص السياحة، وحماية البيانات، والمدفوعات، والضريبة والفوترة الإلكترونية، والأسئلة التي تطرحها على كل مزود."
 date: "2026-10-26"
+updated: "2026-12-19"
 reviewed: "2026-10-26"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
@@ -127,13 +128,13 @@ Accez is one platform with two independent solutions: Accez property management,
 | Accez does | Accez does not |
 |---|---|
 | Works in Arabic and English, in the browser on desktop or phone (it is designed mainly for desktop) | Offer a native mobile app |
-| Syncs an availability calendar with Airbnb, Booking.com and Expedia, with bulk price updates, import and export | Connect to booking channels other than Airbnb, Booking.com and Expedia |
+| Keeps an availability calendar with bulk price updates, import and export, and syncs it with Airbnb, Booking.com and Expedia through the optional channel manager add-on (SAR 112.50 a month) | Connect to booking channels other than Airbnb, Booking.com and Expedia |
 | Keeps leases and rent payments, showing what is paid and what is due | Integrate with Ejar; contract registration and Ejar rent payments stay on Ejar |
 | Takes online payments through Stripe and Tap, with revenue, invoices and refunds in one billing view | Offer a tenant or resident app or portal |
 | Sends email templates and SMS, with conversations in one inbox | Send automatic payment reminders |
 | Handles work orders, owners and payouts, staff roles, and sales and projects for unit sales | Provide electronic signing of leases |
 
-If your list from Step 1 is mostly in the left column, Accez is worth a trial: there is a Free plan for one property. If you depend on items in the right column, plan how you will cover them with other tools. For a wider comparison, read [Accez compared with Saudi property management platforms](/blog/accez-cloud-vs-saudi-property-management-platforms/), and if you run short-term rentals, our explainer on [channel managers versus property management systems](/blog/channel-manager-vs-property-management-system/) clarifies which kind of tool you need.
+If your list from Step 1 is mostly in the left column, Accez is worth a trial: it is free to join, with no plans or limits, and takes a 3% platform fee on unit reservations and service bookings taken through the platform. If you depend on items in the right column, plan how you will cover them with other tools. For a wider comparison, read [Accez compared with Saudi property management platforms](/blog/accez-cloud-vs-saudi-property-management-platforms/), and if you run short-term rentals, our explainer on [channel managers versus property management systems](/blog/channel-manager-vs-property-management-system/) clarifies which kind of tool you need.
 
 ## Frequently Asked Questions
 
@@ -274,13 +275,13 @@ See how the Accez property management solution works on the [property managers p
 | ما يفعله أكسيز | ما لا يفعله أكسيز |
 |---|---|
 | يعمل بالعربية والإنجليزية عبر المتصفح على الحاسوب أو الجوال (وهو مصمم أساسًا للحاسوب) | لا يقدم تطبيقًا أصليًا للجوال |
-| يزامن تقويم التوفر مع Airbnb وBooking.com وExpedia، مع تحديث الأسعار بالجملة والاستيراد والتصدير | لا يرتبط بقنوات حجز غير Airbnb وBooking.com وExpedia |
+| يوفر تقويم توفر مع تحديث الأسعار بالجملة والاستيراد والتصدير، ويزامنه مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية (112.50 ريال شهريًا) | لا يرتبط بقنوات حجز غير Airbnb وBooking.com وExpedia |
 | يحفظ العقود ومدفوعات الإيجار ويُظهر المدفوع والمستحق | لا يتكامل مع إيجار، فتسجيل العقود ومدفوعات إيجار تبقى في منصة إيجار |
 | يستقبل المدفوعات الإلكترونية عبر Stripe وTap، مع الإيرادات والفواتير والمبالغ المستردة في عرض فوترة واحد | لا يقدم تطبيقًا أو بوابة للمستأجرين أو السكان |
 | يرسل قوالب البريد الإلكتروني ورسائل SMS، مع المحادثات في صندوق وارد واحد | لا يرسل تذكيرات دفع تلقائية |
 | يدير أوامر العمل، والملاك ومستحقاتهم، وأدوار الموظفين، والمبيعات والمشاريع لبيع الوحدات | لا يوفر التوقيع الإلكتروني للعقود |
 
-إذا كانت معظم قائمتك من الخطوة الأولى في العمود الأيمن، فأكسيز يستحق التجربة، وهناك باقة مجانية لعقار واحد. وإذا كنت تعتمد على بنود في العمود الأيسر، فخطط لتغطيتها بأدوات أخرى. ولمقارنة أوسع، اقرأ [مقارنة أكسيز بمنصات إدارة العقارات السعودية](/ar/blog/accez-cloud-vs-saudi-property-management-platforms/)، وإذا كنت تدير إيجارات قصيرة الأجل فإن شرحنا للفرق بين [مدير القنوات ونظام إدارة العقارات](/ar/blog/channel-manager-vs-property-management-system/) يوضح نوع الأداة التي تحتاجها.
+إذا كانت معظم قائمتك من الخطوة الأولى في العمود الأيمن، فأكسيز يستحق التجربة: الانضمام مجاني، بلا خطط ولا حدود، ويأخذ رسوم منصة 3% على حجوزات الوحدات وحجوزات الخدمات التي تتم عبر المنصة. وإذا كنت تعتمد على بنود في العمود الأيسر، فخطط لتغطيتها بأدوات أخرى. ولمقارنة أوسع، اقرأ [مقارنة أكسيز بمنصات إدارة العقارات السعودية](/ar/blog/accez-cloud-vs-saudi-property-management-platforms/)، وإذا كنت تدير إيجارات قصيرة الأجل فإن شرحنا للفرق بين [مدير القنوات ونظام إدارة العقارات](/ar/blog/channel-manager-vs-property-management-system/) يوضح نوع الأداة التي تحتاجها.
 
 ## الأسئلة الشائعة
 

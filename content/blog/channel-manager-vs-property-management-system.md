@@ -9,6 +9,7 @@ primaryKeyword: "channel manager vs property management system"
 excerpt: "A channel manager and a property management system are often confused, and sometimes sold together. This explainer shows what each one does, how they differ, and when a short-term rental business needs one, the other, or both."
 excerptAr: "كثيرًا ما يُخلط بين مدير القنوات ونظام إدارة العقارات، وأحيانًا يُباعان معًا. يوضح هذا الشرح ما يفعله كل منهما، والفرق بينهما، ومتى يحتاج نشاط الإيجارات قصيرة الأجل إلى أحدهما أو إلى الآخر أو إلى كليهما."
 date: "2026-10-26"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/how-vacation-rental-managers-are-losing-20-of-bookings-to-po.webp"
@@ -97,7 +98,7 @@ Most professional short-term rental operators need both functions: distribution 
 | A PMS with built-in channel sync | One system, one login, one set of data; no connection between two vendors to maintain | Check the PMS supports the channels you actually use |
 | A separate channel manager connected to a PMS | You can pick a specialist tool for each job | Two subscriptions, two support teams, and a connection between them that must stay healthy |
 
-Whichever you choose, avoid paying twice for the same function. If your PMS already syncs the channels you use, a separate channel manager adds cost without adding much. Our article on [how much property management software costs in Saudi Arabia](/blog/how-much-does-property-management-software-cost-in-saudi-arabia/) shows how to compare total costs.
+Whichever you choose, avoid paying twice for the same function. If your PMS already syncs the channels you use, a separate channel manager adds cost without adding much. On Accez, channel sync is itself an optional channel manager add-on at SAR 112.50 a month (USD 30), so you pay for it only if you switch it on. Our article on [how much property management software costs in Saudi Arabia](/blog/how-much-does-property-management-software-cost-in-saudi-arabia/) shows how to compare total costs.
 
 ## Questions to Ask Before You Buy
 
@@ -122,7 +123,7 @@ Language matters too. If your team works in Arabic, check that both the channel 
 
 ## Where Accez Fits
 
-Accez is a property management system with channel sync built into its availability calendar. The calendar syncs with Airbnb, Booking.com and Expedia, connects to RoomCloud, imports iCal calendars and supports bulk price updates, import and export. Around it, Accez handles reservations (each stay with its timeline, payment and accepted policies), add-ons sold with stays, leases and rent payments, billing through Stripe and Tap, email templates and SMS with one inbox, work orders, owners and payouts, and staff roles. If you sell on channels other than those three, you would need another tool for them.
+Accez is a property management system with an availability calendar that imports iCal calendars and supports bulk price updates, import and export. Syncing availability, rates and reservations with Airbnb, Booking.com and Expedia is an optional channel manager add-on, which runs on RoomCloud and costs SAR 112.50 a month (USD 30). Around it, Accez handles reservations (each stay with its timeline, payment and accepted policies), add-ons sold with stays, leases and rent payments, billing through Stripe and Tap, email templates and SMS with one inbox, work orders, owners and payouts, and staff roles. If you sell on channels other than those three, you would need another tool for them.
 
 ## Frequently Asked Questions
 
@@ -148,7 +149,7 @@ No. Annual tenants do not book through travel sites, so a long-term leasing busi
 - Many PMSs include channel sync, so check before buying a separate channel manager.
 - Ask each vendor which channels it connects to, what is synced (availability, rates, bookings) and how quickly.
 - Connecting software can change channel fees: Airbnb makes its single fee structure mandatory for hosts using property management software.
-- Accez is a PMS whose availability calendar syncs with Airbnb, Booking.com and Expedia, connects to RoomCloud and imports iCal calendars.
+- Accez is a PMS whose availability calendar imports iCal calendars; its optional channel manager add-on, which runs on RoomCloud, syncs with Airbnb, Booking.com and Expedia for SAR 112.50 a month.
 
 *This article is general information. Booking channel terms and fees change; check each channel's current terms.*
 
@@ -230,7 +231,7 @@ See how Accez handles reservations and channel sync on the [property managers pa
 | نظام إدارة عقارات بمزامنة قنوات مدمجة | نظام واحد ودخول واحد ومجموعة بيانات واحدة، دون ربط بين مزودين يحتاج إلى صيانة | تحقق من أن النظام يدعم القنوات التي تستخدمها فعلًا |
 | مدير قنوات منفصل مرتبط بنظام إدارة عقارات | تختار أداة متخصصة لكل مهمة | اشتراكان، وفريقا دعم، وربط بينهما يجب أن يبقى سليمًا |
 
-وأيًا كان اختيارك، تجنب دفع ثمن الوظيفة نفسها مرتين. فإذا كان نظامك يزامن القنوات التي تستخدمها، فإن مدير القنوات المنفصل يضيف تكلفة دون فائدة تُذكر. ويوضح مقالنا عن [تكلفة برامج إدارة العقارات في السعودية](/ar/blog/how-much-does-property-management-software-cost-in-saudi-arabia/) كيف تقارن التكاليف الإجمالية.
+وأيًا كان اختيارك، تجنب دفع ثمن الوظيفة نفسها مرتين. فإذا كان نظامك يزامن القنوات التي تستخدمها، فإن مدير القنوات المنفصل يضيف تكلفة دون فائدة تُذكر. وفي أكسيز، مزامنة القنوات نفسها إضافة اختيارية لمدير القنوات بسعر 112.50 ريال شهريًا (30 دولارًا)، فلا تدفع مقابلها إلا إذا فعّلتها. ويوضح مقالنا عن [تكلفة برامج إدارة العقارات في السعودية](/ar/blog/how-much-does-property-management-software-cost-in-saudi-arabia/) كيف تقارن التكاليف الإجمالية.
 
 ## أسئلة تطرحها قبل الشراء
 
@@ -255,7 +256,7 @@ See how Accez handles reservations and channel sync on the [property managers pa
 
 ## أين يأتي دور أكسيز
 
-أكسيز نظام لإدارة العقارات يتضمن مزامنة القنوات ضمن تقويم التوفر. ويتزامن التقويم مع Airbnb وBooking.com وExpedia، ويتصل بـRoomCloud ويستورد تقاويم iCal، ويدعم تحديث الأسعار بالجملة والاستيراد والتصدير. وحوله يتولى أكسيز الحجوزات (كل إقامة بمسارها الزمني ودفعها والسياسات المقبولة)، والإضافات المباعة مع الإقامات، والعقود ومدفوعات الإيجار، والفوترة عبر Stripe وTap، وقوالب البريد الإلكتروني ورسائل SMS مع صندوق وارد واحد، وأوامر العمل، والملاك ومستحقاتهم، وأدوار الموظفين. وإذا كنت تبيع عبر قنوات غير هذه الثلاث، فستحتاج إلى أداة أخرى لها.
+أكسيز نظام لإدارة العقارات فيه تقويم توفر يستورد تقاويم iCal، ويدعم تحديث الأسعار بالجملة والاستيراد والتصدير. أما مزامنة التوفر والأسعار والحجوزات مع Airbnb وBooking.com وExpedia فهي إضافة اختيارية لمدير القنوات، تعمل عبر RoomCloud وتكلف 112.50 ريال شهريًا (30 دولارًا). وحوله يتولى أكسيز الحجوزات (كل إقامة بمسارها الزمني ودفعها والسياسات المقبولة)، والإضافات المباعة مع الإقامات، والعقود ومدفوعات الإيجار، والفوترة عبر Stripe وTap، وقوالب البريد الإلكتروني ورسائل SMS مع صندوق وارد واحد، وأوامر العمل، والملاك ومستحقاتهم، وأدوار الموظفين. وإذا كنت تبيع عبر قنوات غير هذه الثلاث، فستحتاج إلى أداة أخرى لها.
 
 ## الأسئلة الشائعة
 
@@ -281,7 +282,7 @@ See how Accez handles reservations and channel sync on the [property managers pa
 - كثير من أنظمة إدارة العقارات تتضمن مزامنة القنوات، فتحقق من ذلك قبل شراء مدير قنوات منفصل.
 - اسأل كل مزود عن القنوات التي يرتبط بها، وما الذي يتزامن (التوفر والأسعار والحجوزات)، وبأي سرعة.
 - قد يغيّر ربط البرامج رسوم القنوات، إذ تجعل Airbnb هيكل الرسوم الموحدة إلزاميًا للمضيفين الذين يستخدمون برامج إدارة العقارات.
-- أكسيز نظام لإدارة العقارات يتزامن تقويم التوفر فيه مع Airbnb وBooking.com وExpedia، ويتصل بـRoomCloud ويستورد تقاويم iCal.
+- أكسيز نظام لإدارة العقارات يستورد تقويم التوفر فيه تقاويم iCal، وتزامنه إضافة مدير القنوات الاختيارية، التي تعمل عبر RoomCloud، مع Airbnb وBooking.com وExpedia بسعر 112.50 ريال شهريًا.
 
 *هذه المقالة معلومات عامة. شروط قنوات الحجز ورسومها تتغير، فراجع الشروط الحالية لكل قناة.*
 

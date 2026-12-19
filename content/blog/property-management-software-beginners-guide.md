@@ -8,7 +8,7 @@ metaTitleAr: "ما برنامج إدارة العقارات؟ دليل المب�
 metaDescription: "New to property management software? Learn what it is, the main types, the features that matter, how pricing works and how to get started step by step."
 metaDescriptionAr: "هل أنت جديد على برامج إدارة العقارات؟ تعرّف على ماهيتها وأنواعها الرئيسية والميزات المهمة وطريقة تسعيرها وكيف تبدأ باستخدامها خطوة بخطوة في محفظتك."
 date: "2024-12-15"
-updated: "2026-10-26"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/property-management-software-beginners-guide.webp"
@@ -72,7 +72,7 @@ Other features, such as tenant screening, matter more in some markets than other
 
 ## How Pricing Works
 
-Pricing models vary. Some platforms charge per unit, so the cost grows with your portfolio; others use tiers based on the number of properties, flat monthly fees or a free entry plan with paid upgrades. Watch for setup fees, payment processing fees on each card transaction, paid add-ons and data migration costs. Accez, for example, has a free plan for one property, a Basic plan at SAR 40 a month for up to 3 properties and a Professional plan at SAR 150 a month for up to 10 properties, each with unlimited units, plus custom Enterprise pricing; see [Accez pricing for property managers](/pricing/property-managers/). For a full breakdown of costs in the Kingdom, read [how much property management software costs in Saudi Arabia](/blog/how-much-does-property-management-software-cost-in-saudi-arabia/).
+Pricing models vary. Some platforms charge per unit, so the cost grows with your portfolio; others use tiers based on the number of properties, flat monthly fees or a free entry plan with paid upgrades. Watch for setup fees, payment processing fees on each card transaction, paid add-ons and data migration costs. Accez, for example, is free to join, with no plans and no limits on properties or units; it takes a 3% platform fee on every unit reservation and service booking taken through the platform, and channel sync with Airbnb, Booking.com and Expedia is an optional channel manager add-on at SAR 112.50 a month (USD 30); see [Accez pricing for property managers](/pricing/property-managers/). For a full breakdown of costs in the Kingdom, read [how much property management software costs in Saudi Arabia](/blog/how-much-does-property-management-software-cost-in-saudi-arabia/).
 
 ## How to Choose the Right Platform
 
@@ -125,7 +125,7 @@ As soon as manual tracking becomes unreliable: when rent, requests or bookings s
 
 ### How much does it cost?
 
-It depends on the pricing model and the size of your portfolio. Accez has a free plan for one property, with paid plans from SAR 40 a month. See [how much property management software costs in Saudi Arabia](/blog/how-much-does-property-management-software-cost-in-saudi-arabia/) for a full breakdown.
+It depends on the pricing model and the size of your portfolio. Accez is free to join and takes a 3% platform fee on every unit reservation and service booking taken through the platform, with an optional channel manager add-on at SAR 112.50 a month. See [how much property management software costs in Saudi Arabia](/blog/how-much-does-property-management-software-cost-in-saudi-arabia/) for a full breakdown.
 
 ### Can one platform handle both long-term and short-term rentals?
 
@@ -198,7 +198,7 @@ See how Accez brings every part of property management into one platform on the 
 
 ## كيف يعمل التسعير
 
-تختلف نماذج التسعير. فبعض المنصات تحاسب لكل وحدة فتزيد التكلفة مع نمو محفظتك، وبعضها يعتمد باقات بحسب عدد العقارات، أو رسومًا شهرية ثابتة، أو خطة مجانية للبدء مع ترقيات مدفوعة. وانتبه إلى رسوم الإعداد، ورسوم معالجة كل عملية دفع بالبطاقة، والإضافات المدفوعة، وتكاليف نقل البيانات. فعلى سبيل المثال، يقدم Accez خطة مجانية لعقار واحد، وخطة Basic بسعر 40 ريالًا شهريًا لما يصل إلى 3 عقارات، وخطة Professional بسعر 150 ريالًا شهريًا لما يصل إلى 10 عقارات، مع وحدات غير محدودة في كل منها، إضافة إلى تسعير مخصص لخطة Enterprise، واطلع على [أسعار Accez لمديري العقارات](/ar/pricing/property-managers/). وللاطلاع على تفصيل كامل للتكاليف في المملكة، اقرأ [كم تكلف برامج إدارة العقارات في السعودية](/ar/blog/how-much-does-property-management-software-cost-in-saudi-arabia/).
+تختلف نماذج التسعير. فبعض المنصات تحاسب لكل وحدة فتزيد التكلفة مع نمو محفظتك، وبعضها يعتمد باقات بحسب عدد العقارات، أو رسومًا شهرية ثابتة، أو خطة مجانية للبدء مع ترقيات مدفوعة. وانتبه إلى رسوم الإعداد، ورسوم معالجة كل عملية دفع بالبطاقة، والإضافات المدفوعة، وتكاليف نقل البيانات. فعلى سبيل المثال، الانضمام إلى Accez مجاني، بلا خطط ولا حدود على عدد العقارات أو الوحدات، ويأخذ رسوم منصة 3% من كل حجز وحدة وكل حجز خدمة يتم عبر المنصة، أما مزامنة القنوات مع Airbnb وBooking.com وExpedia فهي إضافة اختيارية لمدير القنوات بسعر 112.50 ريال شهريًا (30 دولارًا)، واطلع على [أسعار Accez لمديري العقارات](/ar/pricing/property-managers/). وللاطلاع على تفصيل كامل للتكاليف في المملكة، اقرأ [كم تكلف برامج إدارة العقارات في السعودية](/ar/blog/how-much-does-property-management-software-cost-in-saudi-arabia/).
 
 ## كيف تختار المنصة المناسبة
 
@@ -251,7 +251,7 @@ See how Accez brings every part of property management into one platform on the 
 
 ### كم يكلف؟
 
-يعتمد ذلك على نموذج التسعير وحجم محفظتك. ويقدم Accez خطة مجانية لعقار واحد، وخططًا مدفوعة تبدأ من 40 ريالًا شهريًا. واطلع على [كم تكلف برامج إدارة العقارات في السعودية](/ar/blog/how-much-does-property-management-software-cost-in-saudi-arabia/) للتفصيل الكامل.
+يعتمد ذلك على نموذج التسعير وحجم محفظتك. فالانضمام إلى Accez مجاني، ويأخذ رسوم منصة 3% من كل حجز وحدة وكل حجز خدمة يتم عبر المنصة، مع إضافة اختيارية لمدير القنوات بسعر 112.50 ريال شهريًا. واطلع على [كم تكلف برامج إدارة العقارات في السعودية](/ar/blog/how-much-does-property-management-software-cost-in-saudi-arabia/) للتفصيل الكامل.
 
 ### هل يمكن لمنصة واحدة إدارة الإيجارات طويلة الأجل وقصيرة الأجل معًا؟
 

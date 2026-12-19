@@ -35,7 +35,7 @@ const CONTENT = {
     titleLead: 'One platform,',
     titleAccent: 'two solutions',
     subtitle:
-      'Property management, and bookings for service businesses. Two separate solutions, each with its own app, plans and sign-in.',
+      'Property management, and bookings for service businesses. Two separate solutions, each with its own app, pricing and sign-in.',
     hub: 'Accez',
     hubSub: 'Two solutions',
   },
@@ -44,7 +44,7 @@ const CONTENT = {
     titleLead: 'منصة واحدة،',
     titleAccent: 'وحلّان',
     subtitle:
-      'إدارة العقارات، والحجوزات للأنشطة الخدمية. حلّان منفصلان، لكل منهما تطبيقه وباقاته وتسجيل دخوله.',
+      'إدارة العقارات، والحجوزات للأنشطة الخدمية. حلّان منفصلان، لكل منهما تطبيقه وأسعاره وتسجيل دخوله.',
     hub: 'أكسيز',
     hubSub: 'حلّان',
   },

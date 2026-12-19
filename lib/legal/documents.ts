@@ -27,8 +27,8 @@ export const LEGAL_DOCUMENTS: LegalDocument[] = [
     key: 'terms',
     title: { en: 'Terms of Service', ar: 'شروط الخدمة' },
     summary: {
-      en: 'The agreement that governs your use of Accez: plans, fees, payments, payouts and liability.',
-      ar: 'الاتفاقية التي تحكم استخدامك لأكسيز: الباقات والرسوم والمدفوعات والتحويلات والمسؤولية.',
+      en: 'The agreement that governs your use of Accez: pricing, fees, payments, payouts and liability.',
+      ar: 'الاتفاقية التي تحكم استخدامك لأكسيز: الأسعار والرسوم والمدفوعات والتحويلات والمسؤولية.',
     },
     perSolution: true,
   },

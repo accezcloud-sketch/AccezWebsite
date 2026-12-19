@@ -7,13 +7,12 @@
  * without shipping it as JavaScript.
  */
 import type { Locale } from '@/lib/i18n'
-import { PM_PLAN_PRICES } from './pmPlans'
-import { PROVIDER_PRICING_COPY, providerPlanPrices } from './providerPricing'
+import { CHANNEL_MANAGER_ADD_ON, PLATFORM_FEE, formatSar } from './pricing'
 
-// Prices and fees in the answers come from the plans data, so they always match the plans.
-const PM = PM_PLAN_PRICES
-const [, SP_GROWTH] = providerPlanPrices()
-const [SP_FREE_FEE, SP_GROWTH_FEE] = PROVIDER_PRICING_COPY.en.plans.map((p) => p.platformFee)
+// Prices and fees in the answers come from the pricing data, so they always match the pricing pages.
+const FEE = PLATFORM_FEE
+const ADD_ON_EN = `${formatSar(CHANNEL_MANAGER_ADD_ON.monthlySar, 'en')} a month (USD ${CHANNEL_MANAGER_ADD_ON.monthlyUsd})`
+const ADD_ON_AR = `${formatSar(CHANNEL_MANAGER_ADD_ON.monthlySar, 'ar')} شهريًا (${CHANNEL_MANAGER_ADD_ON.monthlyUsd} دولارًا أمريكيًا)`
 
 export type FaqCategory =
   | 'gettingStarted'
@@ -48,9 +47,9 @@ export const FAQS: FaqItem[] = [
     question: 'How much does Accez property management cost?',
     questionAr: 'كم تكلفة أكسيز لإدارة العقارات؟',
     answer:
-      `There is a Free plan, Basic at SAR ${PM.basic.monthly}/month (3 properties with unlimited units), Professional at SAR ${PM.professional.monthly}/month (10 properties with unlimited units), and Enterprise for larger portfolios. Property management plans are separate from 3eesh.life plans.`,
+      `Accez property management is free to join, with no monthly plans and no limits on properties or units. It takes a ${FEE} platform fee on every unit reservation and service booking made through the platform. The optional channel manager add-on costs ${ADD_ON_EN}. Card processing through Stripe or Tap is charged separately.`,
     answerAr:
-      `هناك خطة مجانية، والأساسية بـ ${PM.basic.monthly} ريالًا شهريًا (3 عقارات بوحدات غير محدودة)، والاحترافية بـ ${PM.professional.monthly} ريالًا شهريًا (10 عقارات بوحدات غير محدودة)، وخطة المؤسسات للمحافظ الأكبر. وخطط إدارة العقارات منفصلة عن خطط 3eesh.life.`,
+      `الانضمام إلى أكسيز لإدارة العقارات مجاني، بلا باقات شهرية وبلا حدود على عدد العقارات أو الوحدات. وتُحتسب رسوم منصة ${FEE} على كل حجز وحدة وكل حجز خدمة يتم عبر المنصة. وتكلفة إضافة مدير القنوات الاختيارية ${ADD_ON_AR}. ومعالجة البطاقات عبر Stripe أو Tap تُحتسب بشكل منفصل.`,
   },
   {
     category: 'pricingBilling',
@@ -58,18 +57,28 @@ export const FAQS: FaqItem[] = [
     question: 'How much does 3eesh.life cost?',
     questionAr: 'كم تكلفة 3eesh.life؟',
     answer:
-      `There is a Free plan and Growth at SAR ${SP_GROWTH}/month. A ${SP_FREE_FEE} (Free) or ${SP_GROWTH_FEE} (Growth) platform fee applies once, to a new client's first marketplace booking; direct bookings carry no platform fee. Card processing through Stripe or Tap is charged separately.`,
+      `3eesh.life is free to join, with no monthly fee and no plans. It takes a ${FEE} platform fee on every booking, whether the customer pays online or at your venue. Card processing through Stripe or Tap is charged separately.`,
     answerAr:
-      `هناك خطة مجانية، والنمو بـ ${SP_GROWTH} ريالًا شهريًا. وتُحتسب رسوم منصة ${SP_FREE_FEE} (المجانية) أو ${SP_GROWTH_FEE} (النمو) مرة واحدة على أول حجز لعميل جديد من السوق، ولا رسوم منصة على الحجوزات المباشرة. ومعالجة البطاقات عبر Stripe أو Tap تُحتسب بشكل منفصل.`,
+      `الانضمام إلى 3eesh.life مجاني، بلا رسوم شهرية وبلا باقات. وتُحتسب رسوم منصة ${FEE} على كل حجز، سواء دفع العميل عبر الإنترنت أو في مقر نشاطك. ومعالجة البطاقات عبر Stripe أو Tap تُحتسب بشكل منفصل.`,
+  },
+  {
+    category: 'pricingBilling',
+    solution: '3eesh-life',
+    question: 'Do I pay the platform fee on bookings paid at my venue?',
+    questionAr: 'هل أدفع رسوم المنصة على الحجوزات المدفوعة في مقر نشاطي؟',
+    answer:
+      `Yes. The ${FEE} applies to every booking taken through 3eesh.life, however the customer pays. For a booking that is not paid through the platform, the fee is billed to you later, so you keep a credit card or bank account on file, or sign an agreement to be invoiced.`,
+    answerAr:
+      `نعم. تنطبق رسوم ${FEE} على كل حجز يتم عبر 3eesh.life أيًّا كانت طريقة دفع العميل. وللحجز الذي لا يُدفع عبر المنصة تُفوتر الرسوم عليك لاحقًا، لذا تحتفظ ببطاقة ائتمانية أو حساب بنكي في حسابك، أو توقّع اتفاقية للفوترة.`,
   },
   {
     category: 'channelsIntegrations',
     question: 'Which booking platforms does Accez.cloud integrate with?',
     questionAr: 'ما هي منصات الحجز التي يتكامل معها Accez.cloud؟',
     answer:
-      'Accez.cloud connects with Airbnb, Booking.com and Expedia, and syncs calendars through the RoomCloud channel manager and iCal. You manage all your bookings from one dashboard.',
+      `Accez property management syncs with Airbnb, Booking.com and Expedia through the RoomCloud channel manager, an optional add-on at ${ADD_ON_EN}. You manage all your bookings from one dashboard.`,
     answerAr:
-      'يتكامل Accez.cloud مع Airbnb وBooking.com وExpedia، ويزامن التقاويم عبر مدير القنوات RoomCloud وiCal. تدير جميع حجوزاتك من لوحة تحكم واحدة.',
+      `تتزامن أكسيز لإدارة العقارات مع Airbnb وBooking.com وExpedia عبر مدير القنوات RoomCloud، وهو إضافة اختيارية بـ ${ADD_ON_AR}. تدير جميع حجوزاتك من لوحة تحكم واحدة.`,
   },
   {
     category: 'serviceMarketplace',
@@ -109,12 +118,13 @@ export const FAQS: FaqItem[] = [
   },
   {
     category: 'pricingBilling',
-    question: 'What happens if I cancel my subscription?',
-    questionAr: 'ماذا يحدث إذا ألغيت اشتراكي؟',
+    solution: 'property-managers',
+    question: 'What happens if I cancel the channel manager add-on?',
+    questionAr: 'ماذا يحدث إذا ألغيت إضافة مدير القنوات؟',
     answer:
-      'When you cancel, your subscription stays active until the end of the period you have already paid for, and then it does not renew. The Refund & Cancellation Policy for your solution explains which subscription fees can be refunded.',
+      'The add-on stays active until the end of the month you have already paid for, and then it does not renew. The property management Refund & Cancellation Policy explains which fees can be refunded.',
     answerAr:
-      'عند الإلغاء يبقى اشتراكك نشطًا حتى نهاية المدة المدفوعة مسبقًا، ولا يتجدد بعدها. وتوضح سياسة الاسترداد والإلغاء الخاصة بحلّك أي رسوم اشتراك يمكن استردادها.',
+      'تبقى الإضافة نشطة حتى نهاية الشهر المدفوع مسبقًا، ولا تتجدد بعده. وتوضح سياسة الاسترداد والإلغاء الخاصة بإدارة العقارات أي رسوم يمكن استردادها.',
   },
 ]
 

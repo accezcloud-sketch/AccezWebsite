@@ -1,102 +1,66 @@
 /**
- * Copy for the 3eesh.life plans,
- * in both languages. Plain data, shared by the 3eesh.life page and the
- * Pricing page. Plans confirmed by the owner's team, 26 Nov 2026: Free and
- * Growth only; the fee applies once, to a new client's first booking through
- * the 3eesh.life marketplace, never to direct or later bookings.
+ * 3eesh.life pricing copy, in both languages. Plain data, shared by the
+ * 3eesh.life page and its pricing page. Team decision, 18 Dec 2026: free to
+ * join, no monthly plans, and a platform fee on every booking, whether the
+ * customer pays online or at the venue.
  */
-export const PROVIDER_PRICING_COPY = {
+import type { Locale } from '@/lib/i18n'
+import { PROVIDER_SIGN_UP } from '@/lib/links'
+import { PLATFORM_FEE, type PricingCopy } from './pricing'
+
+export const PROVIDER_PRICING_COPY: Record<Locale, PricingCopy> = {
   en: {
-    pricingEyebrow: '3eesh.life pricing',
-    pricingTitleLead: 'Plans for',
-    pricingTitleAccent: 'service businesses',
-    pricingSubtitle:
-      'Start free. 3eesh.life plans are separate from Accez property management plans.',
-    perMonth: '/mo',
-    mostPopular: 'Recommended',
-    feeSuffix: "on a new client's first marketplace booking",
-    plans: [
+    eyebrow: '3eesh.life pricing',
+    titleLead: 'Free to join,',
+    titleAccent: `${PLATFORM_FEE} per booking`,
+    subtitle: `No monthly fee and no plans. 3eesh.life takes a ${PLATFORM_FEE} platform fee on each booking, whether your customer pays online or at your venue. Card processing is charged separately.`,
+    cards: [
       {
-        name: 'Free',
+        name: '3eesh.life',
+        tagline: 'Everything included, for a team of any size.',
         price: 'Free',
-        platformFee: '5%',
-        tagline: 'Get listed and start taking bookings.',
-        cta: 'Start free',
-        highlight: false,
+        priceNote: 'to join',
+        fee: { value: PLATFORM_FEE, suffix: 'of every booking' },
+        cta: { label: 'Start free', href: PROVIDER_SIGN_UP, external: true },
+        highlight: true,
         features: [
           'Public listing on the 3eesh.life marketplace',
           'Online booking and calendar',
-          'Ratings and reviews',
-          'Direct bookings: no platform fee',
-          'Card processing through Stripe or Tap, charged separately',
-        ],
-      },
-      {
-        name: 'Growth',
-        price: 'SAR 185',
-        platformFee: '3.5%',
-        tagline: 'For growing teams.',
-        cta: 'Choose Growth',
-        highlight: true,
-        features: [
-          'Everything in Free',
+          'Your own booking page',
           'Unlimited staff and services',
-          'Promo codes',
-          'Priority listing in the marketplace',
+          'Promo codes, deals, gift cards and loyalty points',
+          'Ratings and reviews',
           'Basic analytics',
-          'Direct bookings: no platform fee',
           'Card processing through Stripe or Tap, charged separately',
         ],
       },
     ],
   },
   ar: {
-    pricingEyebrow: 'أسعار 3eesh.life',
-    pricingTitleLead: 'خطط',
-    pricingTitleAccent: 'للأنشطة الخدمية',
-    pricingSubtitle:
-      'ابدأ مجانًا. خطط 3eesh.life منفصلة عن خطط إدارة العقارات في أكسيز.',
-    perMonth: '/شهريًا',
-    mostPopular: 'موصى بها',
-    feeSuffix: 'على أول حجز لعميل جديد من السوق',
-    plans: [
+    eyebrow: 'أسعار 3eesh.life',
+    titleLead: 'الانضمام مجاني،',
+    titleAccent: `و${PLATFORM_FEE} لكل حجز`,
+    subtitle: `بلا رسوم شهرية وبلا باقات. تأخذ 3eesh.life رسوم منصة ${PLATFORM_FEE} على كل حجز، سواء دفع عميلك عبر الإنترنت أو في مقر نشاطك. ومعالجة البطاقات تُحتسب بشكل منفصل.`,
+    cards: [
       {
-        name: 'المجانية',
+        name: '3eesh.life',
+        tagline: 'كل المزايا متاحة، لفريق بأي حجم.',
         price: 'مجانًا',
-        platformFee: '5%',
-        tagline: 'احصل على صفحتك وابدأ باستقبال الحجوزات.',
-        cta: 'ابدأ مجانًا',
-        highlight: false,
+        priceNote: 'للانضمام',
+        fee: { value: PLATFORM_FEE, suffix: 'من كل حجز' },
+        cta: { label: 'ابدأ مجانًا', href: PROVIDER_SIGN_UP, external: true },
+        highlight: true,
         features: [
           'صفحة عامة في سوق 3eesh.life',
           'الحجز عبر الإنترنت والتقويم',
-          'التقييمات والمراجعات',
-          'الحجوزات المباشرة: بلا رسوم منصة',
-          'معالجة البطاقات عبر Stripe أو Tap، وتُحتسب بشكل منفصل',
-        ],
-      },
-      {
-        name: 'النمو',
-        price: '185 ريال',
-        platformFee: '3.5%',
-        tagline: 'للفرق التي تنمو.',
-        cta: 'اختر النمو',
-        highlight: true,
-        features: [
-          'كل ما في الخطة المجانية',
+          'صفحة حجز خاصة بك',
           'عدد غير محدود من الموظفين والخدمات',
-          'أكواد الخصم',
-          'الأولوية في الظهور بالسوق',
+          'أكواد الخصم والعروض وبطاقات الهدايا ونقاط الولاء',
+          'التقييمات والمراجعات',
           'التحليلات الأساسية',
-          'الحجوزات المباشرة: بلا رسوم منصة',
           'معالجة البطاقات عبر Stripe أو Tap، وتُحتسب بشكل منفصل',
         ],
       },
     ],
   },
-} as const
-
-/** Monthly 3eesh.life plan prices in SAR, read from the plans copy ("Free" is 0). */
-export function providerPlanPrices(): number[] {
-  return PROVIDER_PRICING_COPY.en.plans.map((plan) => Number(plan.price.match(/\d+/)?.[0] ?? 0))
 }

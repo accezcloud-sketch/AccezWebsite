@@ -72,7 +72,7 @@ export default function Header() {
     { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.name[language], href: href(s.href), logo: s.logo })) },
   ]
 
-  // Pricing: one entry per audience, straight to that solution's plans.
+  // Pricing: one entry per audience, straight to that solution's pricing.
   const pricingSections: NavSection[] = [
     {
       links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.audience[language], href: href(s.pricingHref), logo: s.logo })),

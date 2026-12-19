@@ -11,14 +11,14 @@ import type { PlatformSolution } from './solutions'
 export const PRICING_OVERVIEW_COPY = {
   en: {
     title: 'Pricing for every side of the platform',
-    subtitle: 'Accez is one platform with two solutions, each with its own plans. Choose yours.',
-    see: 'See plans',
+    subtitle: 'Accez is one platform with two solutions. Both are free to join, with a 3% platform fee per booking.',
+    see: 'See pricing',
     startsFree: 'Start free',
   },
   ar: {
     title: 'أسعار لكل جانب من المنصة',
-    subtitle: 'أكسيز منصة واحدة بحلّين، لكل منهما خططه الخاصة. اختر ما يناسبك.',
-    see: 'عرض الخطط',
+    subtitle: 'أكسيز منصة واحدة بحلّين. الانضمام إلى كليهما مجاني، مع رسوم منصة 3% لكل حجز.',
+    see: 'عرض الأسعار',
     startsFree: 'ابدأ مجانًا',
   },
 } as const
@@ -31,7 +31,7 @@ export function solutionPricingMetadata(solution: PlatformSolution, locale: Loca
     // A branded solution (3eesh.life, same name in both languages) leads with its brand.
     title:
       solution.name.en === solution.name.ar
-        ? ar ? `أسعار ${solution.name.ar} للأنشطة الخدمية` : `${solution.name.en} Pricing: Plans for Service Businesses`
+        ? ar ? `أسعار ${solution.name.ar} للأنشطة الخدمية` : `${solution.name.en} Pricing for Service Businesses`
         : ar ? `الأسعار ${solution.audience.ar}` : `Pricing ${solution.audience.en.replace(/^For /, 'for ')}`,
     description: solution.pricingDescription[locale],
   })

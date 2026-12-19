@@ -30,58 +30,11 @@ export const en = {
     trustedBy: 'Trusted by property managers worldwide',
   },
 
-  // Pricing
-  pricing: {
-    eyebrow: 'Pricing',
-    titleLead: 'Simple pricing,',
-    titleAccent: 'for every portfolio',
-    newSubtitle: 'Start free and move to a bigger plan when you need it.',
-    freeDescription: 'Try the platform with one property.',
-    basicDescription: 'For independent landlords getting started.',
-    professionalDescription: 'For growing property managers.',
-    enterpriseDescription: 'For large portfolios and property management companies.',
-    perMonth: '/mo',
-    perYear: '/yr',
-    title: 'Flexible Pricing for Every Portfolio Size',
-    monthly: 'Monthly',
-    yearly: 'Yearly',
-    popular: 'Recommended',
-    current: 'Current',
-    billedMonthly: 'Billed monthly',
-    getStarted: 'Get started',
-    contactSales: 'Contact sales',
-    tailored: 'Tailored to your needs',
-    // Plan names
-    free: 'Free',
-    basic: 'Basic',
-    professional: 'Professional',
-    enterprise: 'Enterprise',
-    // CTA buttons
-    startFree: 'Start free',
-    // Billing notes
-    // Free plan features
-    freeProperty1: '1 property only',
-    freeCheckIns10: '10 check-ins per month',
-    freeWorkOrders10: '10 work orders per month',
-    freeBasicDashboard: 'Basic dashboard',
-    freeNoPremiumSupport: 'No premium support',
-    // Features
-    properties3: '3 properties',
-    properties6: '10 properties',
-    unitsEach: '(unlimited units)',
-    propertyManagement: 'Property management',
-    workOrdersManagement: 'Work orders management',
-    everythingInBasic: 'Everything in Basic',
-    everythingInProfessional: 'Everything in Professional',
-    upTo3Channels: 'Up to 3 channels',
-    prioritySupport: 'Priority support',
-  },
-
   // FAQ
   faq: {
     title: 'Frequently asked questions',
     subtitle: 'Find answers to common questions about Accez',
-    metaDescription: 'Answers to common questions about Accez property management and 3eesh.life bookings for service businesses in Saudi Arabia: plans, payments, channels and setup.',
+    metaDescription: 'Answers to common questions about Accez property management and 3eesh.life bookings for service businesses in Saudi Arabia: pricing, payments, channels and setup.',
     eyebrow: 'FAQ',
     titleLead: 'Questions we get',
     titleAccent: 'all the time',

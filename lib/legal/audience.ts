@@ -32,7 +32,7 @@ export interface LegalSection {
 const all = (...ids: string[]): LegalSection[] => ids.map((id) => ({ id }))
 
 export const TERMS_SECTIONS: LegalSection[] = [
-  ...all('about', 'venue', 'eligibility', 'subscriptions', 'payments', 'fees', 'payouts', 'tax', 'refunds'),
+  ...all('about', 'venue', 'eligibility', 'pricing', 'payments', 'fees', 'payouts', 'tax', 'refunds'),
   { id: 'providers', for: 'sp' },
   ...all(
     'customer-content', 'acceptable-use', 'integrations', 'data', 'ip', 'availability',
@@ -47,7 +47,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
 export const REFUND_SECTIONS: LegalSection[] = [
   { id: 'overview' },
   { id: 'reservations', for: 'pm' },
-  ...all('deposits', 'subscriptions', 'fees-on-refund', 'how-to-request', 'timing', 'chargebacks'),
+  ...all('deposits', 'billing', 'fees-on-refund', 'how-to-request', 'timing', 'chargebacks'),
   { id: 'sales', for: 'pm' },
   ...all('exceptions', 'contact'),
 ]

@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { TERMS_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '8 December 2026'
+const LAST_UPDATED = '19 December 2026'
 const EFFECTIVE = '25 August 2026'
 
 export default function TermsContent({ audience }: { audience: AudienceView }) {
@@ -85,7 +85,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             your business: property, unit and room records, leases and tenancies, reservations and
             stays, work orders and maintenance, staff with schedules and task assignment, resident
             and guest communication including message and email templates, a customer record, owner
-            earnings statements and payout records, and billing for your own subscription. You
+            earnings statements and payout records, and your own billing with us. You
             operate your properties with it. We do not operate them with you.
           </p>
         </Only>
@@ -147,82 +147,48 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </p>
       </S>
 
-      <S id="subscriptions" title="Subscriptions, plans and free usage">
+      <S id="pricing" title={audience === 'pm' ? 'Pricing and the channel manager add-on' : 'Pricing'}>
         <p>
-          Paid plans are billed in advance through our payment processor on a recurring basis and{' '}
-          <strong>renew automatically</strong> until cancelled. Cancelling takes effect at the end
-          of the period you have already paid for; you keep access until then.
+          Joining {brand} is <strong>free</strong>, and there is no monthly subscription. We charge a
+          platform fee on bookings taken through the platform, as set out in section{' '}
+          <SectionNo to="fees" />.
         </p>
         <Only for="sp">
-          <p>
-            <strong>3eesh.life plans.</strong> Listings run on two plans: Free and Growth. Prices are
-            in Saudi riyals (SAR):
-          </p>
-          <LegalTable
-            head={['Plan', 'Subscription', 'Marketplace commission']}
-            rows={[
-              ['Free', 'SAR 0', "5% of the first booking each new client makes with you through the marketplace"],
-              ['Growth', 'SAR 185 a month, renewing automatically until cancelled', "3.5% of the first booking each new client makes with you through the marketplace"],
-            ]}
-            caption="On both plans, direct bookings and later bookings from the same client carry no commission. Card processing fees are charged separately by the payment processor."
-          />
-          <p>
-            What each plan includes is shown in the plan picker when you set up your business and
-            in your billing page afterwards. Some features are limited on the Free plan. Choosing
-            Growth takes you to the payment processor&apos;s checkout.
-          </p>
           <LegalCallout title="Who you pay and who pays you">
             <p>
-              Every amount payable for 3eesh.life under these Terms, including the Growth
-              subscription and the marketplace commission, is charged by and payable to{' '}
+              Every amount payable for 3eesh.life under these Terms, including the 3% platform fee,
+              is charged by and payable to{' '}
               <strong>Cloud Valley LLC</strong>. Payments your customers make through 3eesh.life
               are collected through our payment processor, and we transfer your share to your
-              connected account after any platform fee and the processing fees are deducted, as set out in the sections on payments, platform fees and payouts.
-            </p>
-          </LegalCallout>
-          <LegalCallout tone="warning" title="The free tier costs a commission instead of a fee">
-            <p>
-              The free tier has <strong>no time limit and no recurring fee</strong>. Instead, we
-              charge a commission of <strong>5% of the value of the first booking each new client
-              makes with you through the marketplace</strong> while you are on it. Bookings you take
-              directly, and later bookings from the same client, carry no commission.
+              connected account after the platform fee and the processing fees are deducted, as set out in the sections on payments, platform fees and payouts.
             </p>
           </LegalCallout>
         </Only>
         <Only for="pm">
           <p>
-            Plan changes are prorated. Where a plan includes usage limits (for example the
-            number of properties, units, residents, staff seats, check-ins or work orders),
-            those limits are enforced by the platform, and exceeding them may require an upgrade or
-            an additional seat purchase.
+            <strong>Channel manager add-on.</strong> You can choose to add channel management, which
+            synchronises availability, rates and reservations with external booking channels
+            through a third-party channel management provider (currently RoomCloud). It costs{' '}
+            <strong>SAR 112.50 a month (USD 30)</strong>. It is offered as a paid add-on because the
+            channel management provider sets its own charges for the service.
           </p>
-        </Only>
-        <Only for="sp">
           <p>
-            Plan changes are prorated. Where a tier gates a feature or sets a limit, the platform
-            enforces that, and going beyond it requires changing tier. We may change tier limits on
-            notice.
+            The add-on is billed monthly in advance through our payment processor and{' '}
+            <strong>renews automatically</strong> each month until you cancel it. Cancelling takes
+            effect at the end of the month you have already paid for; the add-on stays active until
+            then.
           </p>
-        </Only>
-        <Only for="pm">
-        <LegalCallout title="Free usage is limited by capacity, not by time">
           <p>
-            Our free tier is not a countdown trial that expires. It is ongoing access with
-            <strong> capped usage</strong>. When you reach a cap, that feature stops until you
-            upgrade. We may change the caps on notice.
+            We may change the price of the add-on. We will give you reasonable advance notice before
+            a change takes effect, and the new price applies from your next renewal. Continuing to
+            use the add-on after that renewal is acceptance of the new price.
           </p>
-        </LegalCallout>
+          <p>
+            Add-on fees already paid are non-refundable except where the{' '}
+            <DocLink to="refund-policy">Refund &amp; Cancellation Policy</DocLink> or applicable Saudi law
+            says otherwise.
+          </p>
         </Only>
-        <p>
-          We may change subscription prices. We will give you reasonable advance notice before a
-          change takes effect, and the new price applies from your next renewal. Continuing to use
-          a paid plan after that renewal is acceptance of the new price.
-        </p>
-        <p>
-          Subscription fees already paid are non-refundable except where the{' '}
-          <DocLink to="refund-policy">Refund &amp; Cancellation Policy</DocLink> or applicable Saudi law
-          says otherwise.
-        </p>
       </S>
 
       <S id="payments" title="Payments, our processor and merchant of record">
@@ -270,8 +236,8 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
       <S id="fees" title="Platform fees">
         <p>
           {audience === 'sp'
-            ? 'We charge a platform fee only on the first booking each new client makes with you through the 3eesh.life marketplace, as set out below. Direct bookings and later bookings from the same client carry no platform fee.'
-            : 'We charge a platform fee on transactions processed through the platform, in addition to any subscription fee.'} Fees are deducted at the time the transaction is processed, before
+            ? 'We charge a platform fee of 3% on every booking taken through 3eesh.life, whether the customer books on the 3eesh.life marketplace or on your own booking page, and whether the customer pays online or at the venue.'
+            : 'We charge a platform fee of 3% on every unit reservation and every service booking taken through the platform.'} Where a booking is paid through the platform, the fee is deducted at the time the payment is processed, before
           funds reach you.
         </p>
         <Only for="pm">
@@ -279,27 +245,33 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           <LegalTable
             head={['Transaction type', 'Fee basis']}
             rows={[
-              ['Unit reservations', 'A percentage of the reservation value, set out in your account.'],
+              ['Unit reservations', '3% of the reservation value.'],
               [
                 "Resident and guest bookings of your property's services",
-                'A percentage of the booking value, set out in your account.',
+                '3% of the booking value.',
               ],
             ]}
-            caption="The rates applicable to your account are shown in the platform and in your order form."
+            caption="The rate applicable to your account is shown in the platform and in your order form."
           />
         </Only>
         <Only for="sp">
-          <p>The fee on marketplace bookings:</p>
+          <p>The fee on bookings:</p>
           <LegalTable
             head={['Transaction type', 'Fee basis']}
             rows={[
               [
-                'Marketplace bookings',
-                'A commission on the first booking each new client makes with you through the marketplace: 5% on the Free plan and 3.5% on the Growth plan. Direct bookings and later bookings from the same client carry no commission.',
+                'Bookings on the 3eesh.life marketplace and on your own booking page',
+                '3% of the booking value, whether the customer pays online or at the venue.',
               ],
             ]}
             caption="The fee applicable to your account is shown in your 3eesh.life dashboard. We may agree different rates with individual businesses."
           />
+          <p>
+            <strong>Bookings not paid through the platform.</strong> Where a customer does not pay for
+            a booking through the platform, for example because they pay you at the venue, the 3%
+            platform fee is still due and we bill it to you afterwards. For this you must keep a
+            credit card or bank account on file with us, or sign an agreement with us to be invoiced.
+          </p>
         </Only>
         <p><strong>How the fee is calculated:</strong></p>
         <ul>
@@ -312,6 +284,12 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             the amount actually collected.
           </li>
         </ul>
+        <p>
+          <strong>Two separate charges on every card payment.</strong> Each card payment taken
+          through the platform carries two separate charges: our 3% platform fee, and the
+          processing fee charged by the bank or payment processor. The processing fee is not part
+          of our platform fee, and our platform fee does not include it.
+        </p>
         <LegalCallout tone="warning" title="Payment processing fees are set by Stripe, not by us">
           <p>
             Stripe charges its own fees on each transaction. They are deducted by Stripe, borne by
@@ -516,7 +494,8 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         <LegalCallout title="How reservation channels actually connect">
           <p>
             Reservation synchronisation with external booking channels operates through{' '}
-            <strong>calendar feed import and export</strong> and through a connected channel
+            <strong>calendar feed import and export</strong> and, if you choose the optional paid
+            channel manager add-on (section <SectionNo to="pricing" />), through a connected channel
             management service. It does not depend on us holding an account or a direct API
             relationship with any particular booking site, and we make no commitment that any
             specific channel is or will remain connected.
@@ -566,7 +545,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         <p>
           The platform, its software, design, documentation and trade marks are owned by us or our
           licensors. We grant you a limited, non-exclusive, non-transferable, revocable right to use
-          the platform during your subscription, for your own business purposes.
+          the platform while your account is open, for your own business purposes.
         </p>
         <p>
           You may not copy, modify, create derivative works from, or attempt to derive the source
@@ -590,10 +569,10 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           commitment, response time or service credit applies.
         </p>
         <p>
-          We develop the platform continuously. Features may be added, changed or removed. We will
-          not make a change that materially reduces the core functionality of a paid plan during a
-          period you have paid for, without giving you notice and, where the change is materially
-          adverse to you, a pro-rata refund for the unused remainder of that period.
+          We develop the platform continuously. Features may be added, changed or removed.
+          {audience === 'pm'
+            ? ' We will not make a change that materially reduces the core functionality of the channel manager add-on during a month you have paid for, without giving you notice and, where the change is materially adverse to you, a pro-rata refund for the unused remainder of that month.'
+            : null}
         </p>
         <p>
           We may amend these Terms. For material changes we will give reasonable notice before they
@@ -696,7 +675,10 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
       </S>
 
       <S id="suspension" title="Suspension and termination">
-        <p>You may stop using the platform at any time, and cancel a subscription as described in section <SectionNo to="subscriptions" />.</p>
+        <p>
+          You may stop using the platform at any time
+          {audience === 'pm' ? <>, and cancel the channel manager add-on as described in section <SectionNo to="pricing" /></> : null}.
+        </p>
         <p>
           We may suspend or restrict access immediately where we reasonably believe it is necessary
           to prevent fraud, protect the platform or its users, comply with law or a request from

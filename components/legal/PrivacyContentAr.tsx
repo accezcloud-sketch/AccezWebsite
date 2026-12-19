@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { PRIVACY_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '٦ ديسمبر ٢٠٢٦'
+const LAST_UPDATED = '١٩ ديسمبر ٢٠٢٦'
 const EFFECTIVE = '٢٥ أغسطس ٢٠٢٦'
 
 export default function PrivacyContentAr({ audience }: { audience: AudienceView }) {
@@ -179,7 +179,7 @@ export default function PrivacyContentAr({ audience }: { audience: AudienceView 
               ['إنشاء حسابك وإدارته', 'تنفيذ عقد معك'],
               ['نشر إدراجك في سوق 3eesh.life ليجدك العملاء ويحجزوا لديك', 'تنفيذ عقد'],
               ['تشغيل بوابة شركاء 3eesh.life: الخدمات والتقويم والتوافر والموظفون والحجوزات', 'تنفيذ عقد'],
-              ['معالجة المدفوعات والتحويلات والعمولة والمبالغ المستردة والنزاعات', 'تنفيذ عقد؛ التزام نظامي'],
+              ['معالجة المدفوعات والتحويلات ورسوم المنصة والمبالغ المستردة والنزاعات', 'تنفيذ عقد؛ التزام نظامي'],
               ['إرسال الرسائل التشغيلية كتأكيدات الحجز والتذكيرات والتنبيهات', 'تنفيذ عقد'],
               ['الدعم الفني ومعالجة الأعطال', 'تنفيذ عقد؛ مصلحة مشروعة'],
               ['الأمن وكشف الاحتيال ومنع إساءة الاستخدام', 'مصلحة مشروعة؛ التزام نظامي'],

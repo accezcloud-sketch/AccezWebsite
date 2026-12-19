@@ -50,7 +50,7 @@ export const INTEGRATION_SERVICES: IntegrationService[] = [
   { name: { en: 'Airbnb', ar: 'Airbnb' }, group: 'channels', summary: { en: 'Calendar sync with Airbnb', ar: 'مزامنة التقويم مع Airbnb' }, solutions: PM },
   { name: { en: 'Booking.com', ar: 'Booking.com' }, group: 'channels', summary: { en: 'Calendar sync with Booking.com', ar: 'مزامنة التقويم مع Booking.com' }, solutions: PM },
   { name: { en: 'Expedia', ar: 'Expedia' }, group: 'channels', summary: { en: 'Calendar sync with Expedia', ar: 'مزامنة التقويم مع Expedia' }, solutions: PM },
-  { name: { en: 'RoomCloud', ar: 'RoomCloud' }, group: 'channels', summary: { en: 'Map your units to RoomCloud rooms and sync availability', ar: 'اربط وحداتك بغرف RoomCloud وزامن التوفر' }, solutions: PM },
+  { name: { en: 'RoomCloud', ar: 'RoomCloud' }, group: 'channels', summary: { en: 'Map your units to RoomCloud rooms and sync availability, with the channel manager add-on', ar: 'اربط وحداتك بغرف RoomCloud وزامن التوفر، مع إضافة مدير القنوات' }, solutions: PM },
   { name: { en: 'iCal calendars', ar: 'تقاويم iCal' }, group: 'channels', summary: { en: 'Import a calendar by iCal link or .ics file', ar: 'استورد تقويمًا برابط iCal أو بملف .ics' }, solutions: PM },
   { name: { en: 'Stripe', ar: 'Stripe' }, group: 'payments', summary: { en: 'Take payments through Stripe', ar: 'استلم المدفوعات عبر Stripe' }, solutions: BOTH },
   { name: { en: 'Tap', ar: 'Tap' }, group: 'payments', summary: { en: 'Take payments through Tap', ar: 'استلم المدفوعات عبر Tap' }, solutions: BOTH },

@@ -1,26 +1,97 @@
 /**
- * Property-manager plan prices in SAR: the one source for the plans section,
- * the pricing FAQ answer, the structured data offers and llms.txt, so a price
- * reads the same everywhere it appears. Each price is the only price shown
- * (no struck-through "original" price, no discount label).
+ * Accez property management pricing copy, in both languages. Plain data for
+ * the property management pricing section. Team decision, 18 Dec 2026: free
+ * to join, no plans and no limits on properties or units, a platform fee on
+ * every unit reservation and service booking, and an optional channel
+ * manager add-on.
  */
-export const PM_PLAN_PRICES = {
-  free: { monthly: 0, yearly: 0 },
-  basic: { monthly: 40, yearly: 480 },
-  professional: { monthly: 150, yearly: 1800 },
-} as const
+import type { Locale } from '@/lib/i18n'
+import { PORTAL_SIGN_UP } from '@/lib/links'
+import { CHANNEL_MANAGER_ADD_ON, PLATFORM_FEE, formatSar, type PricingCopy } from './pricing'
 
-export type PricedPmPlan = keyof typeof PM_PLAN_PRICES
+const ADD_ON = CHANNEL_MANAGER_ADD_ON
 
-/** Plans on the property-manager pricing page, Enterprise (custom price) included. */
-export const PM_PLAN_COUNT = Object.keys(PM_PLAN_PRICES).length + 1
-
-/** Monthly prices of the plans that have a listed price, lowest first. */
-export function pmMonthlyPrices(): number[] {
-  return Object.values(PM_PLAN_PRICES).map((p) => p.monthly).sort((a, b) => a - b)
-}
-
-/** "SAR 40" in English, "40 ريال" in Arabic, as the plans section shows it. */
-export function formatSar(amount: number, locale: 'en' | 'ar'): string {
-  return locale === 'ar' ? `${amount} ريال` : `SAR ${amount}`
+export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
+  en: {
+    eyebrow: 'Pricing',
+    titleLead: 'Free to join,',
+    titleAccent: `${PLATFORM_FEE} per booking`,
+    subtitle: `No subscription, no plans and no limits on properties or units. Accez takes a ${PLATFORM_FEE} platform fee on each unit reservation and service booking. Card processing is charged separately.`,
+    cards: [
+      {
+        name: 'Property management',
+        tagline: 'Everything included, for a portfolio of any size.',
+        price: 'Free',
+        priceNote: 'to join',
+        fee: { value: PLATFORM_FEE, suffix: 'of every reservation and service booking' },
+        cta: { label: 'Start free', href: PORTAL_SIGN_UP, external: true },
+        highlight: true,
+        features: [
+          'Unlimited properties and units',
+          'Reservations and stays',
+          'Leases and rent',
+          'Maintenance and work orders',
+          'Billing, payments and owner payouts',
+          'Sales and projects',
+          'Team and messaging',
+          'Card processing through Stripe or Tap, charged separately',
+        ],
+      },
+      {
+        name: 'Channel manager add-on',
+        tagline: 'Optional. Sync your calendar with Airbnb, Booking.com and Expedia.',
+        price: formatSar(ADD_ON.monthlySar, 'en'),
+        priceNote: `/mo (USD ${ADD_ON.monthlyUsd})`,
+        cta: { label: 'Get started', href: PORTAL_SIGN_UP, external: true },
+        highlight: false,
+        features: [
+          'Connect the RoomCloud channel manager',
+          'Availability, rates and reservations synced with Airbnb, Booking.com and Expedia',
+          'Billed monthly, renews until you cancel',
+        ],
+      },
+    ],
+    footnote: { text: 'Running a large portfolio?', linkLabel: 'Book a demo', href: '/#contact' },
+  },
+  ar: {
+    eyebrow: 'الأسعار',
+    titleLead: 'الانضمام مجاني،',
+    titleAccent: `و${PLATFORM_FEE} لكل حجز`,
+    subtitle: `بلا اشتراك، وبلا باقات، وبلا حدود على عدد العقارات أو الوحدات. تأخذ أكسيز رسوم منصة ${PLATFORM_FEE} على كل حجز وحدة وكل حجز خدمة. ومعالجة البطاقات تُحتسب بشكل منفصل.`,
+    cards: [
+      {
+        name: 'إدارة العقارات',
+        tagline: 'كل المزايا متاحة، لمحفظة بأي حجم.',
+        price: 'مجانًا',
+        priceNote: 'للانضمام',
+        fee: { value: PLATFORM_FEE, suffix: 'من كل حجز وحدة وحجز خدمة' },
+        cta: { label: 'ابدأ مجانًا', href: PORTAL_SIGN_UP, external: true },
+        highlight: true,
+        features: [
+          'عقارات ووحدات غير محدودة',
+          'الحجوزات والإقامات',
+          'العقود والإيجارات',
+          'الصيانة وأوامر العمل',
+          'الفوترة والمدفوعات ومستحقات الملاك',
+          'المبيعات والمشاريع',
+          'الفريق والرسائل',
+          'معالجة البطاقات عبر Stripe أو Tap، وتُحتسب بشكل منفصل',
+        ],
+      },
+      {
+        name: 'إضافة مدير القنوات',
+        tagline: 'اختيارية. زامن تقويمك مع Airbnb وBooking.com وExpedia.',
+        price: formatSar(ADD_ON.monthlySar, 'ar'),
+        priceNote: `/شهريًا (${ADD_ON.monthlyUsd} دولارًا أمريكيًا)`,
+        cta: { label: 'ابدأ الآن', href: PORTAL_SIGN_UP, external: true },
+        highlight: false,
+        features: [
+          'ربط مدير القنوات RoomCloud',
+          'مزامنة التوفر والأسعار والحجوزات مع Airbnb وBooking.com وExpedia',
+          'تُفوتر شهريًا وتتجدد حتى تلغيها',
+        ],
+      },
+    ],
+    footnote: { text: 'تدير محفظة كبيرة؟', linkLabel: 'اطلب عرضًا توضيحيًا', href: '/#contact' },
+  },
 }

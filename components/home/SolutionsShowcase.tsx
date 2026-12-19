@@ -9,14 +9,14 @@ const COPY = {
   en: {
     eyebrow: 'Two solutions',
     title: 'One platform, two ways to work',
-    subtitle: 'Each has its own dashboard, plans and sign-in.',
+    subtitle: 'Each has its own dashboard, pricing and sign-in.',
     explore: 'Explore the solution',
     pricing: 'See pricing',
   },
   ar: {
     eyebrow: 'حلّان',
     title: 'منصة واحدة، وطريقتان للعمل',
-    subtitle: 'لكل حل لوحة تحكم وخطط وتسجيل دخول خاص به.',
+    subtitle: 'لكل حل لوحة تحكم وأسعار وتسجيل دخول خاص به.',
     explore: 'استكشف الحل',
     pricing: 'عرض الأسعار',
   },

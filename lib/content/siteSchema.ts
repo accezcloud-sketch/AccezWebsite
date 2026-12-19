@@ -8,8 +8,7 @@
 import { localeUrl, SITE_URL, type Locale } from '@/lib/i18n'
 import { solutionByKey } from '@/lib/platform/solutions'
 import { SITE_DESCRIPTION } from '@/lib/site'
-import { providerPlanPrices } from './providerPricing'
-import { PM_PLAN_COUNT, pmMonthlyPrices } from './pmPlans'
+import { CHANNEL_MANAGER_ADD_ON, PLATFORM_FEE } from './pricing'
 
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`
 export const WEBSITE_ID = `${SITE_URL}/#website`
@@ -84,9 +83,10 @@ export function websiteSchema() {
 }
 
 /**
- * The product, for the homepage in either language. The offers are the
- * property-management plans (prices from lib/content/pmPlans.ts, as the
- * plans section shows them), so they point at that pricing page.
+ * The product, for the homepage in either language. The offers are property
+ * management's (free to join with a platform fee per booking, and the
+ * channel manager add-on; numbers from lib/content/pricing.ts), so they
+ * point at that pricing page.
  */
 export function softwareApplicationSchema(locale: Locale, description: string) {
   return {
@@ -102,18 +102,30 @@ export function softwareApplicationSchema(locale: Locale, description: string) {
     provider: { '@id': ORGANIZATION_ID },
     // Full rich-result eligibility also needs aggregateRating or review; those
     // are deliberately absent because Accez has no published review data.
-    offers: {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'SAR',
-      lowPrice: Math.min(...pmMonthlyPrices()),
-      highPrice: Math.max(...pmMonthlyPrices()),
-      offerCount: PM_PLAN_COUNT,
-      availability: 'https://schema.org/InStock',
-      url: pricingUrl('property-managers', locale),
-    },
+    offers: [
+      {
+        '@type': 'Offer',
+        name: 'Accez property management',
+        description: `Free to join, with a ${PLATFORM_FEE} platform fee on each unit reservation and service booking.`,
+        price: 0,
+        priceCurrency: 'SAR',
+        availability: 'https://schema.org/InStock',
+        url: pricingUrl('property-managers', locale),
+      },
+      {
+        '@type': 'Offer',
+        name: 'Channel manager add-on',
+        price: CHANNEL_MANAGER_ADD_ON.monthlySar,
+        priceCurrency: 'SAR',
+        priceSpecification: { '@type': 'UnitPriceSpecification', price: CHANNEL_MANAGER_ADD_ON.monthlySar, priceCurrency: 'SAR', billingDuration: 'P1M' },
+        availability: 'https://schema.org/InStock',
+        url: pricingUrl('property-managers', locale),
+      },
+    ],
     // Only features in notes/PRODUCT_FACTS.md (no e-signing, no campaigns).
     featureList: [
-      'Reservations and channel sync (Airbnb, Booking.com, Expedia)',
+      'Reservations',
+      'Channel sync with Airbnb, Booking.com and Expedia (add-on)',
       'Availability calendar',
       'Leases and rent payments',
       'Owners and payouts',
@@ -126,11 +138,8 @@ export function softwareApplicationSchema(locale: Locale, description: string) {
   }
 }
 
-export { providerPlanPrices }
-
 /** 3eesh.life, for its page in either language. */
 export function providerMarketplaceSchema(locale: Locale, description: string) {
-  const prices = providerPlanPrices()
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -141,11 +150,10 @@ export function providerMarketplaceSchema(locale: Locale, description: string) {
     description,
     inLanguage: locale,
     offers: {
-      '@type': 'AggregateOffer',
+      '@type': 'Offer',
+      description: `Free to join, with a ${PLATFORM_FEE} platform fee on each booking.`,
+      price: 0,
       priceCurrency: 'SAR',
-      lowPrice: Math.min(...prices),
-      highPrice: Math.max(...prices),
-      offerCount: prices.length,
       availability: 'https://schema.org/InStock',
       url: pricingUrl('3eesh-life', locale),
     },

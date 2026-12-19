@@ -30,58 +30,11 @@ export const ar = {
     trustedBy: 'موثوق به من قبل مديري العقارات حول العالم',
   },
 
-  // Pricing
-  pricing: {
-    eyebrow: 'الأسعار',
-    titleLead: 'أسعار بسيطة،',
-    titleAccent: 'لكل محفظة',
-    newSubtitle: 'ابدأ مجانًا وانتقل إلى خطة أكبر عند الحاجة.',
-    freeDescription: 'جرّب المنصة بعقار واحد.',
-    basicDescription: 'للملاك الأفراد في بدايتهم.',
-    professionalDescription: 'لمديري العقارات الذين تنمو أعمالهم.',
-    enterpriseDescription: 'للمحافظ الكبيرة وشركات إدارة العقارات.',
-    perMonth: '/شهر',
-    perYear: '/سنة',
-    title: 'أسعار مرنة لكل حجم محفظة',
-    monthly: 'شهري',
-    yearly: 'سنوي',
-    popular: 'موصى بها',
-    current: 'الحالي',
-    billedMonthly: 'يُفوتر شهريًا',
-    getStarted: 'ابدأ الآن',
-    contactSales: 'تواصل مع المبيعات',
-    tailored: 'مصمم حسب احتياجاتك',
-    // Plan names
-    free: 'مجاني',
-    basic: 'الأساسية',
-    professional: 'الاحترافية',
-    enterprise: 'المؤسسات',
-    // CTA buttons
-    startFree: 'ابدأ مجاناً',
-    // Billing notes
-    // Free plan features
-    freeProperty1: 'عقار واحد فقط',
-    freeCheckIns10: '10 تسجيلات دخول شهرياً',
-    freeWorkOrders10: '10 أوامر عمل شهرياً',
-    freeBasicDashboard: 'لوحة تحكم أساسية',
-    freeNoPremiumSupport: 'بدون دعم متميز',
-    // Features
-    properties3: '3 عقارات',
-    properties6: '10 عقارات',
-    unitsEach: '(وحدات غير محدودة)',
-    propertyManagement: 'إدارة العقارات',
-    workOrdersManagement: 'إدارة أوامر العمل',
-    everythingInBasic: 'كل شيء في الأساسية',
-    everythingInProfessional: 'كل شيء في الاحترافية',
-    upTo3Channels: 'ربط حتى 3 قنوات',
-    prioritySupport: 'دعم بأولوية',
-  },
-
   // FAQ
   faq: {
     title: 'الأسئلة الشائعة',
     subtitle: 'اعثر على إجابات للأسئلة الشائعة حول Accez',
-    metaDescription: 'إجابات عن الأسئلة الشائعة حول أكسيز لإدارة العقارات و3eesh.life لحجوزات الأنشطة الخدمية في السعودية: الباقات والمدفوعات والقنوات وطريقة البدء.',
+    metaDescription: 'إجابات عن الأسئلة الشائعة حول أكسيز لإدارة العقارات و3eesh.life لحجوزات الأنشطة الخدمية في السعودية: الأسعار والمدفوعات والقنوات وطريقة البدء.',
     eyebrow: 'الأسئلة الشائعة',
     titleLead: 'أسئلة',
     titleAccent: 'نسمعها دائمًا',

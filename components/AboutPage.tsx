@@ -19,7 +19,7 @@ const CONTENT = {
       'Property managers in the region were running their business across booking channels, spreadsheets, chat apps and disconnected tools. Service businesses were taking bookings by phone and chat, with no page of their own and no clear view of their week. Accez gives each of them one place to work: property management for operators, and 3eesh.life for service businesses, built in Saudi Arabia.',
     valuesHeading: 'What we believe',
     values: [
-      { title: 'One platform, two solutions', desc: 'Accez property management and 3eesh.life each have their own dashboard, plans and sign-in' },
+      { title: 'One platform, two solutions', desc: 'Accez property management and 3eesh.life each have their own dashboard, pricing page and sign-in' },
       { title: 'Arabic and English, side by side', desc: 'Every screen works in both languages, right to left in Arabic, so teams and customers use the one they prefer' },
       { title: 'Built in Saudi Arabia', desc: 'From Riyadh, close to the market, the regulations and the people we build for' },
     ],
@@ -30,7 +30,7 @@ const CONTENT = {
     languages: 'Languages',
     languagesVal: 'Arabic and English',
     ctaTitle: 'Find the solution that fits you',
-    ctaSub: 'Each solution has its own page, plans and sign-in.',
+    ctaSub: 'Each solution has its own page, pricing and sign-in.',
   },
   ar: {
     titleLead: 'مبنية في الرياض، للعقارات',
@@ -42,7 +42,7 @@ const CONTENT = {
       'كان مديرو العقارات في المنطقة يديرون أعمالهم عبر قنوات الحجز وجداول البيانات وتطبيقات المحادثة وأدوات غير مترابطة. وكانت أنشطة الخدمات تستقبل الحجوزات عبر الهاتف والمحادثات، دون صفحة خاصة بها ودون رؤية واضحة لأسبوعها. تمنح أكسيز كلًّا منهم مكانًا واحدًا للعمل: إدارة العقارات للمشغّلين، و3eesh.life لأنشطة الخدمات، وكلاهما مبني في السعودية.',
     valuesHeading: 'بماذا نؤمن',
     values: [
-      { title: 'منصة واحدة، وحلّان', desc: 'لكل من أكسيز لإدارة العقارات و3eesh.life لوحة تحكم وخطط وتسجيل دخول خاص به' },
+      { title: 'منصة واحدة، وحلّان', desc: 'لكل من أكسيز لإدارة العقارات و3eesh.life لوحة تحكم وصفحة أسعار وتسجيل دخول خاص به' },
       { title: 'العربية والإنجليزية جنبًا إلى جنب', desc: 'كل شاشة تعمل باللغتين، ومن اليمين إلى اليسار بالعربية، ليستخدم الفريق والعملاء اللغة التي يفضلونها' },
       { title: 'مبنية في السعودية', desc: 'من الرياض، قريبون من السوق والأنظمة والأشخاص الذين نبني لهم' },
     ],
@@ -53,7 +53,7 @@ const CONTENT = {
     languages: 'اللغات',
     languagesVal: 'العربية والإنجليزية',
     ctaTitle: 'اعثر على الحل المناسب لك',
-    ctaSub: 'لكل حل صفحته وخططه وتسجيل دخوله.',
+    ctaSub: 'لكل حل صفحته وأسعاره وتسجيل دخوله.',
   },
 } as const
 

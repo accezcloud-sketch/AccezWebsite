@@ -18,6 +18,10 @@ import {
   Wrench, ClipboardList, Inbox, MessageSquareText, Languages,
 } from 'lucide-react'
 import type { SolutionSubpage } from './subpageTypes'
+import { CHANNEL_MANAGER_ADD_ON, formatSar } from '@/lib/content/pricing'
+
+const ADD_ON_EN = `${formatSar(CHANNEL_MANAGER_ADD_ON.monthlySar, 'en')} a month (USD ${CHANNEL_MANAGER_ADD_ON.monthlyUsd})`
+const ADD_ON_AR = `${formatSar(CHANNEL_MANAGER_ADD_ON.monthlySar, 'ar')} شهريًا (${CHANNEL_MANAGER_ADD_ON.monthlyUsd} دولارًا أمريكيًا)`
 
 const ARABIC_AND_ENGLISH = {
   q: { en: 'Does it work in Arabic?', ar: 'هل يعمل باللغة العربية؟' },
@@ -43,7 +47,7 @@ export const MODULE_PAGES: SolutionSubpage[] = [
     hero: {
       title: { en: 'Channel manager', ar: 'مدير القنوات' },
       accent: { en: 'for Saudi property managers', ar: 'لمديري العقارات في السعودية' },
-      subtitle: { en: 'One availability calendar, synced with Airbnb, Booking.com and Expedia.', ar: 'تقويم توفر واحد، متزامن مع Airbnb وBooking.com وExpedia.' },
+      subtitle: { en: `One availability calendar, synced with Airbnb, Booking.com and Expedia. An optional add-on at ${ADD_ON_EN}.`, ar: `تقويم توفر واحد، متزامن مع Airbnb وBooking.com وExpedia. إضافة اختيارية بـ ${ADD_ON_AR}.` },
     },
     shots: [
       { shot: 'pmCalendar', title: { en: 'Availability calendar', ar: 'تقويم التوفر' }, text: { en: 'Sync channels, update prices in bulk, import and export', ar: 'زامن القنوات وحدّث الأسعار دفعة واحدة واستورد وصدّر' } },
@@ -56,7 +60,8 @@ export const MODULE_PAGES: SolutionSubpage[] = [
       { icon: CalendarDays, title: { en: 'One unit or all units', ar: 'وحدة واحدة أو كل الوحدات' }, text: { en: 'Switch the calendar between a single unit and all units', ar: 'بدّل التقويم بين وحدة واحدة وكل الوحدات' } },
     ],
     faqs: [
-      { q: { en: 'Which booking channels does Accez sync with?', ar: 'ما قنوات الحجز التي يتزامن معها أكسيز؟' }, a: { en: 'Airbnb, Booking.com and Expedia.', ar: 'Airbnb وBooking.com وExpedia.' } },
+      { q: { en: 'Which booking channels does Accez sync with?', ar: 'ما قنوات الحجز التي يتزامن معها أكسيز؟' }, a: { en: 'Airbnb, Booking.com and Expedia, through the RoomCloud channel manager.', ar: 'Airbnb وBooking.com وExpedia، عبر مدير القنوات RoomCloud.' } },
+      { q: { en: 'How much does the channel manager cost?', ar: 'كم تكلفة مدير القنوات؟' }, a: { en: `It is an optional add-on at ${ADD_ON_EN}, billed monthly. It is priced as an add-on because the channel management provider sets its own charges.`, ar: `هو إضافة اختيارية بـ ${ADD_ON_AR}، تُفوتر شهريًا. وتُسعَّر كإضافة لأن مزوّد إدارة القنوات يحدد رسومه الخاصة.` } },
       { q: { en: 'Can I change prices for many dates at once?', ar: 'هل يمكنني تغيير أسعار تواريخ كثيرة مرة واحدة؟' }, a: { en: 'Yes. The availability calendar has a bulk update for prices.', ar: 'نعم. في تقويم التوفر تحديث جماعي للأسعار.' } },
       ARABIC_AND_ENGLISH,
     ],
@@ -96,7 +101,7 @@ export const MODULE_PAGES: SolutionSubpage[] = [
     faqs: [
       { q: { en: 'What does each reservation show?', ar: 'ماذا يعرض كل حجز؟' }, a: { en: 'Its timeline, a payment summary and the policies the guest accepted.', ar: 'جدوله الزمني وملخص الدفع والسياسات التي قبلها الضيف.' } },
       { q: { en: 'Can I sell extras with a stay?', ar: 'هل يمكنني بيع خدمات إضافية مع الإقامة؟' }, a: { en: 'Yes. Add-ons such as meals, cleaning and transport are sold with stays.', ar: 'نعم. تُباع الإضافات مثل الوجبات والتنظيف والنقل مع الإقامات.' } },
-      { q: { en: 'Which channels does the calendar sync with?', ar: 'مع أي القنوات يتزامن التقويم؟' }, a: { en: 'Airbnb, Booking.com and Expedia, through the channel manager.', ar: 'Airbnb وBooking.com وExpedia، من خلال مدير القنوات.' } },
+      { q: { en: 'Which channels does the calendar sync with?', ar: 'مع أي القنوات يتزامن التقويم؟' }, a: { en: 'Airbnb, Booking.com and Expedia, through the channel manager add-on.', ar: 'Airbnb وBooking.com وExpedia، من خلال إضافة مدير القنوات.' } },
     ],
     modules: ['channel-manager', 'billing-and-payments', 'team-and-messaging'],
     integrations: ['channels'],

@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { REFUND_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '6 December 2026'
+const LAST_UPDATED = '19 December 2026'
 const EFFECTIVE = '25 August 2026'
 
 export default function RefundContent({ audience }: { audience: AudienceView }) {
@@ -12,7 +12,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
     <LegalLayout
       locale="en"
       title="Refund & Cancellation Policy"
-      subtitle={audience === 'pm' ? 'How cancellations and refunds work for reservations and Accez subscriptions, and who bears which fees.' : 'How cancellations and refunds work for 3eesh.life bookings and subscriptions, and who bears which fees.'}
+      subtitle={audience === 'pm' ? 'How cancellations and refunds work for reservations and for charges Accez bills you, and who bears which fees.' : 'How cancellations and refunds work for 3eesh.life bookings and platform fees, and who bears which fees.'}
       lastUpdated={LAST_UPDATED}
       effectiveDate={EFFECTIVE}
       doc="refund-policy"
@@ -37,9 +37,9 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
                 <>The cancellation policy set for the unit (section <SectionNo to="reservations" />)</>,
               ],
               [
-                <strong key="c">An Accez subscription</strong>,
+                <strong key="c">The Accez channel manager add-on</strong>,
                 'Accez',
-                <>Non-refundable; access continues to period end (section <SectionNo to="subscriptions" />)</>,
+                <>Non-refundable for the month already paid; the add-on stays active to the end of that month (section <SectionNo to="billing" />)</>,
               ],
               [
                 <strong key="d">A property purchase payment</strong>,
@@ -54,9 +54,9 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
             head={['What was paid for', 'Who sets the terms', 'Details']}
             rows={[
               [
-                <strong key="c">A 3eesh.life subscription</strong>,
+                <strong key="c">A 3eesh.life platform fee</strong>,
                 '3eesh.life',
-                <>Non-refundable; access continues to period end (section <SectionNo to="subscriptions" />)</>,
+                <>Refunded where we charged it in error or Saudi law requires it (section <SectionNo to="billing" />)</>,
               ],
             ]}
           />
@@ -115,25 +115,38 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         </Only>
       </S>
 
-      <S id="subscriptions" title={`${brand} subscription fees`}>
+      <S id="billing" title={audience === 'pm' ? 'Channel manager add-on fees' : '3eesh.life platform fees'}>
+        <Only for="pm">
+          <p>
+            The channel manager add-on is billed monthly in advance, and add-on fees are{' '}
+            <strong>non-refundable</strong>, including for part of a month and for time left unused
+            after a cancellation.
+          </p>
+          <p>
+            When you cancel, the add-on remains active until the end of the month you have already
+            paid for; it simply does not renew.
+          </p>
+          <p>We will refund an add-on fee where:</p>
+          <ul>
+            <li>we charged you in error, or charged an amount you did not agree to;</li>
+            <li>we withdraw the add-on, or a material part of it, during a month you have paid for, in which case a pro-rata refund applies for the unused remainder; or</li>
+            <li>a refund is required by applicable Saudi law.</li>
+          </ul>
+        </Only>
+        <Only for="sp">
+          <p>
+            Joining 3eesh.life is free and there is no subscription. We charge a platform fee on
+            bookings, as set out in our <DocLink to="terms">Terms of Service</DocLink>.
+          </p>
+          <p>We will refund a platform fee where:</p>
+          <ul>
+            <li>we charged it in error, or charged an amount you did not agree to; or</li>
+            <li>a refund is required by applicable Saudi law.</li>
+          </ul>
+        </Only>
         <p>
-          Subscription fees are billed in advance and are <strong>non-refundable</strong>, including
-          for partial periods and for periods left unused after a cancellation.
-        </p>
-        <p>
-          When you cancel, your subscription remains active until the end of the period you have
-          already paid for; it simply does not renew. Plan upgrades and downgrades are prorated by
-          our payment processor.
-        </p>
-        <p>We will refund a subscription fee where:</p>
-        <ul>
-          <li>we charged you in error, or charged an amount you did not agree to;</li>
-          <li>we withdraw a material part of a paid plan during a period you have paid for, in which case a pro-rata refund applies for the unused remainder; or</li>
-          <li>a refund is required by applicable Saudi law.</li>
-        </ul>
-        <p>
-          Requests for a subscription refund should go to{' '}
-          <a href="/support/">our support form</a> with the invoice reference.
+          Requests for a refund of a fee we charged you should go to{' '}
+          <a href="/support/">our support form</a> with the invoice or booking reference.
         </p>
       </S>
 
@@ -160,10 +173,10 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         </Only>
 
         <Only for="pm">
-          <h3>Accez platform fees</h3>
+          <h3>Accez platform fee (3%)</h3>
           <p>We would rather state this plainly than let it be discovered later:</p>
           <p>
-            On a <strong>unit reservation</strong>, the platform fee is{' '}
+            On a <strong>unit reservation</strong>, the 3% platform fee is{' '}
             <strong>not automatically returned</strong>. The refund is funded from the amount
             transferred to you, so you bear the refund while the platform fee already charged
             remains charged.
@@ -191,7 +204,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
                 'Approve or reject refund requests from your dashboard, or issue a refund directly.',
               ],
               [
-                'You, as an Accez subscriber',
+                'You, about a fee Accez charged you',
                 <>Contact us through <a key="e" href="/support/">our support form</a> with your invoice reference.</>,
               ],
             ]}
@@ -202,7 +215,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
             head={['Who', 'How a refund is handled']}
             rows={[
               [
-                'You, as a 3eesh.life subscriber',
+                'You, about a fee 3eesh.life charged you',
                 <>Contact us through <a key="f" href="/support/">our support form</a> with your invoice reference.</>,
               ],
             ]}
@@ -319,7 +332,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           Riyadh, Kingdom of Saudi Arabia
         </p>
         <p>
-          Billing and subscription refunds:{' '}
+          Billing and fee refunds:{' '}
           <a href="/support/">our support form</a>
           <br />
           General support: <a href="/support/">our support form</a>

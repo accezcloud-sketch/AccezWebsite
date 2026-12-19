@@ -30,7 +30,7 @@ const CONTENT = {
     accent: 'in one place',
     subtitle: '3eesh.life is the booking platform for businesses that take appointments.',
     ctaPrimary: 'Get started on 3eesh.life',
-    ctaPricing: 'See plans and pricing',
+    ctaPricing: 'See pricing',
     areas: [
       {
         id: 'bookings', title: 'Bookings and customers', subtitle: 'Every appointment and every client, in one dashboard.',
@@ -76,7 +76,7 @@ const CONTENT = {
     accent: 'في مكان واحد',
     subtitle: '3eesh.life منصة الحجز للأنشطة التي تعمل بالمواعيد.',
     ctaPrimary: 'ابدأ على 3eesh.life',
-    ctaPricing: 'اطّلع على الخطط والأسعار',
+    ctaPricing: 'اطّلع على الأسعار',
     areas: [
       {
         id: 'bookings', title: 'الحجوزات والعملاء', subtitle: 'كل موعد وكل عميل في لوحة تحكم واحدة.',
