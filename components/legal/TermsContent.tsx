@@ -149,7 +149,11 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
 
       <S id="pricing" title={audience === 'pm' ? 'Pricing and the channel manager add-on' : 'Pricing'}>
         <p>
-          Joining {brand} is <strong>free</strong>, and there is no monthly subscription. We charge a
+          Joining {brand} is <strong>free</strong>,{' '}
+          {audience === 'pm'
+            ? 'with no plans to buy; the only monthly charge is the optional channel manager add-on.'
+            : 'and there is no monthly subscription.'}{' '}
+          We charge a
           platform fee on bookings taken through the platform, as set out in section{' '}
           <SectionNo to="fees" />.
         </p>
@@ -271,6 +275,8 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             a booking through the platform, for example because they pay you at the venue, the 3%
             platform fee is still due and we bill it to you afterwards. For this you must keep a
             credit card or bank account on file with us, or sign an agreement with us to be invoiced.
+            You authorise us to charge that card or debit that account for these fees. Unpaid fees
+            remain payable, including after your account is closed.
           </p>
         </Only>
         <p><strong>How the fee is calculated:</strong></p>
@@ -279,10 +285,15 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             it is charged on the service subtotal. <strong>Tips are not subject to platform fees</strong>{' '}
             and pass to you in full; and
           </Only>
-          <li>
+          <Only for="pm" as="li">
             where a booking is taken with a partial deposit, the fee is charged proportionately on
             the amount actually collected.
-          </li>
+          </Only>
+          <Only for="sp" as="li">
+            where a booking is taken with a partial deposit, the fee is still 3% of the booking
+            value: the part on the deposit is charged when the deposit is paid, and the rest is billed
+            to you as set out above.
+          </Only>
         </ul>
         <p>
           <strong>Two separate charges on every card payment.</strong> Each card payment taken

@@ -16,11 +16,11 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
     eyebrow: 'Pricing',
     titleLead: 'Free to join,',
     titleAccent: `${PLATFORM_FEE} per booking`,
-    subtitle: `No subscription, no plans and no limits on properties or units. Accez takes a ${PLATFORM_FEE} platform fee on each unit reservation and service booking. Card processing is charged separately.`,
+    subtitle: `No plans to buy and no limits on properties or units. Accez takes a ${PLATFORM_FEE} platform fee on each unit reservation and service booking. Card processing is charged separately.`,
     cards: [
       {
         name: 'Property management',
-        tagline: 'Everything included, for a portfolio of any size.',
+        tagline: 'Every module included, for a portfolio of any size.',
         price: 'Free',
         priceNote: 'to join',
         fee: { value: PLATFORM_FEE, suffix: 'of every reservation and service booking' },
@@ -57,11 +57,11 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
     eyebrow: 'الأسعار',
     titleLead: 'الانضمام مجاني،',
     titleAccent: `و${PLATFORM_FEE} لكل حجز`,
-    subtitle: `بلا اشتراك، وبلا باقات، وبلا حدود على عدد العقارات أو الوحدات. تأخذ أكسيز رسوم منصة ${PLATFORM_FEE} على كل حجز وحدة وكل حجز خدمة. ومعالجة البطاقات تُحتسب بشكل منفصل.`,
+    subtitle: `بلا باقات تشتريها، وبلا حدود على عدد العقارات أو الوحدات. تأخذ أكسيز رسوم منصة ${PLATFORM_FEE} على كل حجز وحدة وكل حجز خدمة. ومعالجة البطاقات تُحتسب بشكل منفصل.`,
     cards: [
       {
         name: 'إدارة العقارات',
-        tagline: 'كل المزايا متاحة، لمحفظة بأي حجم.',
+        tagline: 'كل الأقسام متاحة، لمحفظة بأي حجم.',
         price: 'مجانًا',
         priceNote: 'للانضمام',
         fee: { value: PLATFORM_FEE, suffix: 'من كل حجز وحدة وحجز خدمة' },
@@ -82,7 +82,7 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
         name: 'إضافة مدير القنوات',
         tagline: 'اختيارية. زامن تقويمك مع Airbnb وBooking.com وExpedia.',
         price: formatSar(ADD_ON.monthlySar, 'ar'),
-        priceNote: `/شهريًا (${ADD_ON.monthlyUsd} دولارًا أمريكيًا)`,
+        priceNote: `شهريًا (${ADD_ON.monthlyUsd} دولارًا أمريكيًا)`,
         cta: { label: 'ابدأ الآن', href: PORTAL_SIGN_UP, external: true },
         highlight: false,
         features: [

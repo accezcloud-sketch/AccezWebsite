@@ -83,15 +83,15 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     href: '/solutions/property-managers',
     pageTitle: { en: 'Property management software for Saudi Arabia', ar: 'برنامج إدارة العقارات في السعودية' },
     pageDescription: {
-      en: 'Property management software for Saudi Arabia: reservations synced with Airbnb, Booking.com and Expedia, leases, rent, work orders, sales and payouts.',
-      ar: 'برنامج إدارة العقارات في السعودية: حجوزات متزامنة مع Airbnb وBooking.com وExpedia، وعقود الإيجار، والإيجارات، وأوامر العمل، والمبيعات، ومدفوعات الملاك.',
+      en: 'Property management software for Saudi Arabia: reservations with optional sync to Airbnb, Booking.com and Expedia, leases, rent, work orders, sales and payouts.',
+      ar: 'برنامج إدارة العقارات في السعودية: حجوزات مع مزامنة اختيارية مع Airbnb وBooking.com وExpedia، وعقود الإيجار، والإيجارات، وأوامر العمل، والمبيعات، ومدفوعات الملاك.',
     },
     pricingHref: '/pricing/property-managers',
     pricingDescription: {
       en: 'Accez property management pricing: free to join, no plans and no limits on properties or units, 3% per booking, and an optional channel manager add-on.',
       ar: 'أسعار أكسيز لإدارة العقارات: الانضمام مجاني، بلا باقات وبلا حدود على عدد العقارات أو الوحدات، ورسوم 3% لكل حجز، وإضافة اختيارية لمدير القنوات.',
     },
-    pricingNote: { en: '3% per booking, no subscription', ar: '3% لكل حجز، بلا اشتراك' },
+    pricingNote: { en: 'Free to join, 3% per booking', ar: 'انضمام مجاني، و3% لكل حجز' },
     signUpUrl: PORTAL_SIGN_UP,
     loginUrl: PORTAL_LOGIN,
     legalAudience: 'pm',

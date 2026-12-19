@@ -94,8 +94,8 @@ export const SOLUTIONS: Record<SolutionSlug, Solution> = {
     eyebrow: 'Serviced apartments', eyebrowAr: 'الشقق المخدومة',
     title: 'Run rooms and stays', titleAr: 'أدر الغرف والإقامات',
     accent: 'across every channel', accentAr: 'عبر كل قناة',
-    subtitle: 'Units, prices and reservations synced with Airbnb, Booking.com and Expedia, with guest policies, add-ons and check-in.',
-    subtitleAr: 'الوحدات والأسعار والحجوزات متزامنة مع Airbnb وBooking.com وExpedia، مع سياسات النزلاء والإضافات وتسجيل الوصول.',
+    subtitle: 'Units, prices and reservations, with optional sync to Airbnb, Booking.com and Expedia, with guest policies, add-ons and check-in.',
+    subtitleAr: 'الوحدات والأسعار والحجوزات، مع مزامنة اختيارية مع Airbnb وBooking.com وExpedia، مع سياسات النزلاء والإضافات وتسجيل الوصول.',
     heroPoints: [
       { en: 'Room types mapped to your units', ar: 'أنواع غرف مرتبطة بوحداتك' },
       { en: 'RoomCloud channel manager, synced', ar: 'مدير قنوات RoomCloud، متزامن' },

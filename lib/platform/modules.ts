@@ -38,11 +38,11 @@ export const MODULE_PAGES: SolutionSubpage[] = [
     area: 'rentals',
     slug: 'channel-manager',
     name: { en: 'Channel manager', ar: 'مدير القنوات' },
-    summary: { en: 'One calendar synced with Airbnb, Booking.com and Expedia', ar: 'تقويم واحد متزامن مع Airbnb وBooking.com وExpedia' },
+    summary: { en: 'Optional add-on: one calendar synced with Airbnb, Booking.com and Expedia', ar: 'إضافة اختيارية: تقويم واحد متزامن مع Airbnb وBooking.com وExpedia' },
     metaTitle: { en: 'Channel manager for Saudi property managers', ar: 'مدير القنوات لمديري العقارات في السعودية' },
     metaDescription: {
-      en: 'Sync one availability calendar with Airbnb, Booking.com and Expedia, update prices in bulk, and import or export dates. For Saudi property managers.',
-      ar: 'زامن تقويم توفر واحدًا مع Airbnb وBooking.com وExpedia، وحدّث الأسعار دفعة واحدة، واستورد التواريخ أو صدّرها. حل مصمم لمديري العقارات في السعودية.',
+      en: 'An optional add-on that syncs one availability calendar with Airbnb, Booking.com and Expedia, with bulk price updates. For Saudi property managers.',
+      ar: 'إضافة اختيارية تزامن تقويم توفر واحدًا مع Airbnb وBooking.com وExpedia، مع تحديث الأسعار دفعة واحدة. حل مصمم لمديري العقارات في المملكة العربية السعودية.',
     },
     hero: {
       title: { en: 'Channel manager', ar: 'مدير القنوات' },

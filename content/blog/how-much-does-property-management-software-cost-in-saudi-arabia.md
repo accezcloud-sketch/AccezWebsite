@@ -72,7 +72,7 @@ This is the pricing shown on the [Accez property manager pricing page](/pricing/
 | Channel manager add-on (optional), syncing availability, rates and reservations with Airbnb, Booking.com and Expedia | SAR 112.50 a month (USD 30), billed monthly |
 | Card processing | Charged separately by Stripe or Tap |
 
-The channel manager is priced as an add-on because it runs on RoomCloud, which sets its own charges. It renews automatically each month until you cancel it. There is no Enterprise plan: for a large portfolio, book a demo to talk to the team.
+The channel manager is priced as an add-on because it runs on RoomCloud, which sets its own charges. It renews automatically each month until you cancel it. For a large portfolio, book a demo to talk to the team.
 
 ### 3eesh.life
 
@@ -135,7 +135,7 @@ Price is only one part of the decision. Our [buyer's checklist for choosing prop
 ## Frequently Asked Questions
 
 ### Is there free property management software in Saudi Arabia?
-Some vendors offer free plans with limits. Accez, for example, is free to join with no plan limits; instead of a subscription, it takes a 3% platform fee on every unit reservation and service booking taken through the platform. With a free plan, check the limits against your real portfolio; with a fee per booking, estimate what it comes to on the bookings you expect.
+Some vendors offer free plans with limits. Accez, by contrast, is free to join with no plan limits; instead of a subscription, it takes a 3% platform fee on every unit reservation and service booking taken through the platform. With a free plan, check the limits against your real portfolio; with a fee per booking, estimate what it comes to on the bookings you expect.
 
 ### Is per-unit or per-property pricing cheaper?
 It depends on how your units are spread. If you manage a few large buildings with many apartments, pricing by property is usually cheaper, because adding units does not raise the price. If you manage scattered single units, the two models come out closer.
@@ -212,7 +212,7 @@ See what the Accez property management solution includes on the [property manage
 | إضافة مدير القنوات (اختيارية) لمزامنة التوفر والأسعار والحجوزات مع Airbnb وBooking.com وExpedia | 112.50 ريال شهريًا (30 دولارًا)، تُدفع شهريًا |
 | معالجة البطاقات | تُحتسب بشكل منفصل لدى Stripe أو Tap |
 
-ومدير القنوات مُسعّر كإضافة لأنه يعمل عبر RoomCloud التي تحدد رسومها بنفسها. ويتجدد تلقائيًا كل شهر حتى تلغيه. ولا توجد خطة للمؤسسات: فإذا كانت محفظتك كبيرة، احجز عرضًا توضيحيًا للتحدث مع الفريق.
+ومدير القنوات مُسعّر كإضافة لأنه يعمل عبر RoomCloud التي تحدد رسومها بنفسها. ويتجدد تلقائيًا كل شهر حتى تلغيه. وإذا كانت محفظتك كبيرة، احجز عرضًا توضيحيًا للتحدث مع الفريق.
 
 ### 3eesh.life
 
@@ -275,7 +275,7 @@ See what the Accez property management solution includes on the [property manage
 ## الأسئلة الشائعة
 
 ### هل يوجد برنامج مجاني لإدارة العقارات في السعودية؟
-يقدم بعض المزودين باقات مجانية بحدود معينة. أما أكسيز مثلًا فالانضمام إليها مجاني بلا حدود، وبدلًا من الاشتراك تأخذ رسوم منصة 3% من كل حجز وحدة وكل حجز خدمة يتم عبر المنصة. ففي الباقة المجانية قارن حدودها بمحفظتك الفعلية، وفي الرسوم على كل حجز قدّر ما تبلغه على الحجوزات التي تتوقعها.
+يقدم بعض المزودين باقات مجانية بحدود معينة. أما أكسيز في المقابل فالانضمام إليها مجاني بلا حدود، وبدلًا من الاشتراك تأخذ رسوم منصة 3% من كل حجز وحدة وكل حجز خدمة يتم عبر المنصة. ففي الباقة المجانية قارن حدودها بمحفظتك الفعلية، وفي الرسوم على كل حجز قدّر ما تبلغه على الحجوزات التي تتوقعها.
 
 ### أيهما أرخص: التسعير لكل وحدة أم لكل عقار؟
 يعتمد ذلك على توزيع وحداتك. فإذا كنت تدير مباني كبيرة قليلة فيها شقق كثيرة، فالتسعير لكل عقار أرخص عادة لأن إضافة الوحدات لا ترفع السعر. أما إذا كانت وحداتك متفرقة، فيقترب النموذجان من بعضهما.
@@ -293,7 +293,7 @@ See what the Accez property management solution includes on the [property manage
 
 - تتراوح تكلفة برامج إدارة العقارات في السعودية بين الباقات المجانية وعروض الأسعار المخصصة، ونموذج التسعير لا يقل أهمية عن السعر المعلن.
 - النماذج الخمسة الشائعة: لكل إعلان أو وحدة، والباقة الثابتة، والباقات حسب عدد العقارات، والعمولة على كل حجز، وعرض السعر المخصص.
-- الانضمام إلى أكسيز لإدارة العقارات مجاني، بلا خطط ولا حدود، وتأخذ رسوم منصة 3% من كل حجز وحدة وكل حجز خدمة يتم عبر المنصة، وتكلف إضافة مدير القنوات الاختيارية 112.50 ريال شهريًا (30 دولارًا).
+- الانضمام إلى أكسيز لإدارة العقارات مجاني، بلا باقات ولا حدود، وتأخذ رسوم منصة 3% من كل حجز وحدة وكل حجز خدمة يتم عبر المنصة، وتكلف إضافة مدير القنوات الاختيارية 112.50 ريال شهريًا (30 دولارًا).
 - الانضمام إلى 3eesh.life مجاني، وتأخذ رسوم منصة 3% من كل حجز يتم عبرها، من السوق أو من صفحة الحجز الخاصة بالنشاط. ورسوم معالجة البطاقات منفصلة في الحلّين.
 - قد تفوق رسوم المعالجة وعمولات القنوات والإعداد والإضافات وضريبة 15% قيمة الاشتراك، فضعها كلها في مقارنة واحدة.
 - احصر عقاراتك ووحداتك، مع نمو العام المقبل، قبل طلب أي عرض سعر.

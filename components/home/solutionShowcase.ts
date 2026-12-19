@@ -21,7 +21,7 @@ export const SOLUTION_SHOWCASE: Record<string, SolutionShowcase> = {
     shot: 'pmCalendar',
     title: { en: 'Run every property from one place', ar: 'أدر كل عقار من مكان واحد' },
     points: [
-      { en: 'Reservations synced with Airbnb, Booking.com and Expedia', ar: 'حجوزات متزامنة مع Airbnb وBooking.com وExpedia' },
+      { en: 'Reservations, with optional sync to Airbnb, Booking.com and Expedia', ar: 'حجوزات مع مزامنة اختيارية مع Airbnb وBooking.com وExpedia' },
       { en: 'Sale units, sales path and contracts', ar: 'وحدات البيع ومسار المبيعات والعقود' },
       { en: 'Leases, rent payments and billing', ar: 'عقود الإيجار ودفعات الإيجار والفوترة' },
     ],

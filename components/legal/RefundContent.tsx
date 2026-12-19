@@ -101,7 +101,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           <Only for="pm" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value;</Only>
           <Only for="sp" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value; and</Only>
           <Only for="pm" as="li">the platform fee charged on the deposit is not automatically returned (section <SectionNo to="fees-on-refund" />).</Only>
-          <Only for="sp" as="li">any balance a customer paid you directly, outside the platform, is a matter between you and that customer. We have no record of it and cannot refund it.</Only>
+          <Only for="sp" as="li">any balance a customer paid you directly, outside the platform, is a matter between you and that customer. We do not hold that money and cannot refund it.</Only>
         </ul>
         <Only for="pm">
           <h3>Security deposits on tenancies</h3>
