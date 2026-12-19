@@ -9,6 +9,7 @@ primaryKeyword: "saudi pdpl tenant data property managers"
 excerpt: "Saudi Arabia's PDPL introduces strict rules for handling tenant data. Property managers must adapt to new consent, storage, and breach notification requirements to ensure compliance and maintain trust."
 excerptAr: "يقدم نظام حماية البيانات الشخصية السعودي قواعد صارمة للتعامل مع بيانات المستأجرين. ويجب على مديري العقارات التكيف مع المتطلبات الجديدة للموافقة والتخزين والإبلاغ عن الاختراقات لضمان الامتثال والحفاظ على الثقة."
 date: "2026-09-08"
+updated: "2026-12-19"
 reviewed: "2026-10-26"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
@@ -62,7 +63,7 @@ Saudi residents are comfortable with digital services, and messaging apps such a
 Accez.Cloud does not make you PDPL compliant on its own; compliance depends on your policies, consents and contracts. What the [Accez.Cloud property management solution](/solutions/property-managers/) does is keep tenant and guest data in one managed system instead of scattered spreadsheets, inboxes and chat apps.
 
 - **Staff and Roles:** Control which team members can access which parts of the platform, putting the principle of least privilege into practice.
-- **Reservations and Channel Sync:** Keep booking details from Airbnb, Booking.com and Expedia in one place instead of copying them between tools.
+- **Reservations and Channel Sync:** Keep booking details from Airbnb, Booking.com and Expedia in one place through the optional channel manager add-on instead of copying them between tools.
 - **Leases and Rent Payments:** Hold long-term contracts and rent records in one system rather than in loose files.
 - **One Inbox, Email and SMS:** Keep tenant conversations in one inbox instead of personal phones and messaging apps.
 - **Work Orders:** Share only the details a maintenance job needs, from request to done.
@@ -145,7 +146,7 @@ See how staff roles and one managed system work in Accez on the [property manage
 لا يجعلك Accez.Cloud ممتثلًا لنظام حماية البيانات الشخصية بمفرده، فالامتثال يعتمد على سياساتك وموافقاتك وعقودك. لكن [حل إدارة العقارات من Accez.Cloud](/ar/solutions/property-managers/) يحفظ بيانات المستأجرين والضيوف في نظام واحد مُدار بدلًا من توزيعها على جداول البيانات وصناديق البريد وتطبيقات المحادثة.
 
 - **الموظفون والأدوار:** تحكّم في الأجزاء التي يمكن لكل عضو في الفريق الوصول إليها من المنصة، تطبيقًا لمبدأ أقل الصلاحيات.
-- **الحجوزات ومزامنة القنوات:** احتفظ بتفاصيل الحجوزات من Airbnb وBooking.com وExpedia في مكان واحد بدلًا من نسخها بين الأدوات.
+- **الحجوزات ومزامنة القنوات:** احتفظ بتفاصيل الحجوزات من Airbnb وBooking.com وExpedia في مكان واحد عبر إضافة مدير القنوات الاختيارية بدلًا من نسخها بين الأدوات.
 - **عقود الإيجار ودفعات الإيجار:** احفظ العقود طويلة الأجل وسجلات الإيجار في نظام واحد بدلًا من ملفات متفرقة.
 - **صندوق وارد واحد والبريد الإلكتروني والرسائل النصية:** احتفظ بمحادثات المستأجرين في صندوق وارد واحد بدلًا من الهواتف الشخصية وتطبيقات المراسلة.
 - **أوامر العمل:** شارك فقط التفاصيل التي يحتاجها عمل الصيانة، من الطلب حتى الإنجاز.

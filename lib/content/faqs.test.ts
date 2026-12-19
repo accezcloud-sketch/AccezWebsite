@@ -2,6 +2,13 @@ import { describe, expect, it } from 'vitest'
 import { CATEGORY_KEYS, FAQS, faqsInCategory, localizedFaq, pricingFaqsFor } from './faqs'
 
 describe('FAQ data', () => {
+  it('never repeats a question title (the FAQ page and homepage list every question)', () => {
+    const en = FAQS.map((f) => f.question)
+    const ar = FAQS.map((f) => f.questionAr)
+    expect(en.filter((q, i) => en.indexOf(q) !== i)).toEqual([])
+    expect(ar.filter((q, i) => ar.indexOf(q) !== i)).toEqual([])
+  })
+
   it('gives every question and answer in both languages', () => {
     for (const f of FAQS) {
       expect(f.question.trim(), f.question).not.toBe('')

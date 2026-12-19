@@ -9,6 +9,7 @@ primaryKeyword: "furnish rental property"
 excerpt: "Maximizing rental bookings starts with exceptional furnishing and staging. This guide provides actionable strategies for property owners and managers to create inviting spaces that attract guests and drive revenue."
 excerptAr: "زيادة حجوزات الإيجار تبدأ بتأثيث وتجهيز استثنائي. يقدم هذا الدليل استراتيجيات قابلة للتنفيذ لأصحاب العقارات ومديريها لإنشاء مساحات جذابة تجذب الضيوف وتزيد الإيرادات."
 date: "2026-10-10"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/furnishing-and-staging-a-rental-for-maximum-bookings.webp"
@@ -63,7 +64,7 @@ Saudi Arabia is almost entirely online, with internet penetration of 99.0% at th
 
 Accez.Cloud helps property managers, owners, and operators in Saudi Arabia run furnished rentals once the staging work is done. The [Accez rentals tools for property managers](/solutions/property-managers/#rentals) include:
 
-- **Reservations and Channel Sync:** List your furnished property on Airbnb, Booking.com and Expedia and keep availability in sync on one calendar, with bulk price updates.
+- **Reservations and Channel Sync:** List your furnished property on Airbnb, Booking.com and Expedia and keep availability in sync on one calendar through the optional channel manager add-on, with bulk price updates.
 - **Add-ons Sold with Stays:** Offer meals, cleaning and transport as add-ons to a reservation.
 - **Owner Statements and Payouts:** Give property owners clear statements and payouts per owner, which makes it easier to agree on furnishing upgrades.
 - **Leases:** Keep long-term contracts for furnished units and their rent payments, paid or due, in the same system.
@@ -144,7 +145,7 @@ See how Accez runs furnished rentals once they are ready on the [property manage
 
 يساعد Accez.Cloud مديري العقارات والملاك والمشغلين في المملكة العربية السعودية على إدارة العقارات المؤثثة بعد الانتهاء من تجهيزها. وتشمل [أدوات التأجير من أكسيز لمديري العقارات](/ar/solutions/property-managers/#rentals):
 
-- **الحجوزات ومزامنة القنوات:** اعرض عقارك المؤثث على Airbnb وBooking.com وExpedia، وأبقِ التوافر متزامنًا في تقويم واحد مع تحديث الأسعار دفعة واحدة.
+- **الحجوزات ومزامنة القنوات:** اعرض عقارك المؤثث على Airbnb وBooking.com وExpedia، وأبقِ التوافر متزامنًا في تقويم واحد عبر إضافة مدير القنوات الاختيارية، مع تحديث الأسعار دفعة واحدة.
 - **إضافات تُباع مع الإقامات:** قدّم الوجبات والتنظيف والنقل كإضافات على الحجز.
 - **كشوف حساب الملاك ومدفوعاتهم:** امنح الملاك كشوف حساب واضحة ومدفوعات لكل مالك، مما يسهّل الاتفاق على تحديثات الأثاث.
 - **العقود:** احفظ العقود طويلة الأجل للوحدات المؤثثة ودفعات إيجارها، المسددة والمستحقة، في النظام نفسه.

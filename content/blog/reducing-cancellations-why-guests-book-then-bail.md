@@ -8,6 +8,7 @@ metaTitleAr: "تقليل الإلغاءات: لماذا يحجز النزلاء 
 metaDescription: "Why guests book and then cancel, and how clear listings, upfront policies and timely messages help Saudi short-term rental managers keep bookings."
 metaDescriptionAr: "لماذا يحجز النزلاء ثم يلغون، وكيف تساعد الإعلانات الواضحة والسياسات المعلنة مسبقاً والرسائل في وقتها مديري الإيجارات قصيرة الأجل في السعودية على الاحتفاظ بالحجوزات."
 date: "2026-07-12"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/reducing-cancellations-why-guests-book-then-bail-and-how-to-.webp"
@@ -64,7 +65,7 @@ Accez.Cloud gives property managers [tools for short-term rentals](/solutions/pr
 -   **Email templates and SMS:** Use templates for confirmations, check-ins and cancellations, and send SMS messages, so guests get key information on time. For wording ideas, see [the guest messaging templates every vacation rental manager needs](/blog/the-guest-messaging-templates-every-vacation-rental-manager/).
 -   **Add-ons sold with stays:** Offer meals, cleaning and transport alongside the booking, so extras are agreed up front rather than discovered later.
 -   **Payment integrations:** Connect Stripe or Tap to take payments online, and track revenue, invoices and refunds in billing.
--   **Channel sync:** Keep availability in sync with Airbnb, Booking.com and Expedia to avoid double bookings, one cancellation cause you can remove entirely.
+-   **Channel sync:** Keep availability in sync with Airbnb, Booking.com and Expedia through the optional channel manager add-on to avoid double bookings, one cancellation cause you can remove entirely.
 -   **One inbox:** Keep guest conversations in one place, so anyone on your team can see the history before replying.
 
 Together, these features help you build a more resilient and profitable property management business.
@@ -78,7 +79,7 @@ Together, these features help you build a more resilient and profitable property
 -   Handling unavoidable cancellations with empathy and flexibility can salvage guest relationships.
 -   Leveraging digital tools, like WhatsApp, can significantly improve communication in markets like Saudi Arabia.
 -   Understanding local market dynamics, such as seasonal demand and payment preferences, is crucial.
--   Accez.Cloud supports this with reservations that record accepted policies, email and SMS templates, channel sync and online payments.
+-   Accez.Cloud supports this with reservations that record accepted policies, email and SMS templates, channel sync through the optional channel manager add-on, and online payments.
 
 See how each reservation keeps the policies a guest accepted on the [property managers solution page](/solutions/property-managers/).
 
@@ -128,7 +129,7 @@ See how each reservation keeps the policies a guest accepted on the [property ma
 -   **قوالب البريد الإلكتروني والرسائل النصية:** استخدم قوالب للتأكيدات وتسجيل الوصول والإلغاءات، وأرسل رسائل نصية، ليحصل الضيوف على المعلومات المهمة في وقتها. ولأفكار الصياغة، راجع [قوالب رسائل الضيوف التي يحتاجها كل مدير إيجارات سياحية](/ar/blog/the-guest-messaging-templates-every-vacation-rental-manager/).
 -   **إضافات تُباع مع الإقامة:** قدّم الوجبات والتنظيف والنقل مع الحجز، ليتم الاتفاق على الإضافات مسبقاً بدلاً من اكتشافها لاحقاً.
 -   **تكاملات الدفع:** اربط Stripe أو Tap لتحصيل المدفوعات عبر الإنترنت، وتابع الإيرادات والفواتير والمبالغ المستردة في قسم الفوترة.
--   **مزامنة القنوات:** حافظ على تزامن الإتاحة مع Airbnb وBooking.com وExpedia لتجنب الحجز المزدوج، وهو سبب للإلغاء يمكنك التخلص منه تماماً.
+-   **مزامنة القنوات:** حافظ على تزامن الإتاحة مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية لتجنب الحجز المزدوج، وهو سبب للإلغاء يمكنك التخلص منه تماماً.
 -   **صندوق وارد واحد:** احتفظ بمحادثات الضيوف في مكان واحد، ليتمكن أي فرد في فريقك من الاطلاع على السجل قبل الرد.
 
 تساعدك هذه الميزات معاً على بناء عمل إدارة عقارات أكثر مرونة وربحية.
@@ -142,6 +143,6 @@ See how each reservation keeps the policies a guest accepted on the [property ma
 -   التعامل مع الإلغاءات التي لا مفر منها بتعاطف ومرونة يمكن أن يحافظ على علاقات الضيوف.
 -   يمكن أن يؤدي الاستفادة من الأدوات الرقمية، مثل WhatsApp، إلى تحسين التواصل بشكل كبير في أسواق مثل المملكة العربية السعودية.
 -   يعد فهم ديناميكيات السوق المحلية، مثل الطلب الموسمي وتفضيلات الدفع، أمراً بالغ الأهمية.
--   يدعم Accez.Cloud ذلك بحجوزات تسجل السياسات المقبولة، وقوالب البريد الإلكتروني والرسائل النصية، ومزامنة القنوات، والدفع عبر الإنترنت.
+-   يدعم Accez.Cloud ذلك بحجوزات تسجل السياسات المقبولة، وقوالب البريد الإلكتروني والرسائل النصية، ومزامنة القنوات عبر إضافة مدير القنوات الاختيارية، والدفع عبر الإنترنت.
 
 اكتشف كيف يحفظ كل حجز السياسات التي وافق عليها الضيف في [صفحة حل مديري العقارات](/ar/solutions/property-managers/).

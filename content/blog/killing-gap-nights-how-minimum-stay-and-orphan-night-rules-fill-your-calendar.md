@@ -9,6 +9,7 @@ primaryKeyword: "gap nights"
 excerpt: "Unoccupied nights in rental properties are a direct drain on revenue. Implementing strategic minimum-stay and orphan-night rules can effectively block these costly voids, ensuring a consistently full calendar and boosting your bottom line."
 excerptAr: "الليالي غير المشغولة في العقارات المؤجرة هي استنزاف مباشر للإيرادات. يمكن أن يؤدي تطبيق قواعد استراتيجية للحد الأدنى للإقامة والليالي اليتيمة إلى سد هذه الفجوات المكلفة بشكل فعال، مما يضمن تقويماً ممتلئاً باستمرار ويعزز أرباحك."
 date: "2026-09-16"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/killing-gap-nights-how-minimum-stay-and-orphan-night-rules-f.webp"
@@ -63,7 +64,7 @@ Activity across the Kingdom's property and hospitality sectors is strong, which 
 
 Gap nights are easiest to spot and fix when every booking sits on one calendar. The [Accez.Cloud rentals tools](/solutions/property-managers/#rentals) give property operators in Saudi Arabia that single view:
 
-- **Availability Calendar With Channel Sync:** Sync bookings with Airbnb, Booking.com and Expedia, so your calendar reflects real availability and gaps caused by manual oversights are avoided.
+- **Availability Calendar With Channel Sync:** Sync bookings with Airbnb, Booking.com and Expedia through the optional channel manager add-on, so your calendar reflects real availability and gaps caused by manual oversights are avoided.
 - **Bulk Price Updates:** Adjust prices across many dates at once, for example to discount a stubborn gap night or raise rates for a peak period.
 - **Reservations:** See each stay with its timeline, payment and accepted policies, so you can see where short gaps are forming.
 - **Add-ons Sold With Stays:** Offer meals, cleaning or transport with a booking to earn more from every night you fill.
@@ -148,7 +149,7 @@ See how one synced calendar helps you spot and fill gaps on the [property manage
 
 يسهل اكتشاف الليالي الفارغة ومعالجتها عندما تكون جميع الحجوزات على تقويم واحد. وتمنح [أدوات التأجير في أكسيز](/ar/solutions/property-managers/#rentals) مشغلي العقارات في المملكة هذه الرؤية الموحدة:
 
-- **تقويم التوفر مع مزامنة القنوات:** زامن الحجوزات مع Airbnb وBooking.com وExpedia، ليعكس تقويمك التوفر الفعلي وتتجنب الفجوات الناتجة عن الأخطاء اليدوية.
+- **تقويم التوفر مع مزامنة القنوات:** زامن الحجوزات مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، ليعكس تقويمك التوفر الفعلي وتتجنب الفجوات الناتجة عن الأخطاء اليدوية.
 - **تحديث الأسعار دفعة واحدة:** عدّل الأسعار لتواريخ كثيرة مرة واحدة، مثلاً لخفض سعر ليلة فارغة يصعب بيعها أو رفع الأسعار في فترات الذروة.
 - **الحجوزات:** اطلع على كل إقامة بجدولها الزمني ودفعتها والسياسات المقبولة، لترى أين تتشكل الفجوات القصيرة.
 - **خدمات إضافية تُباع مع الإقامة:** قدّم الوجبات أو التنظيف أو التنقل مع الحجز لتحقيق دخل أكبر من كل ليلة تملؤها.

@@ -9,6 +9,7 @@ primaryKeyword: "api integrations property managers"
 excerpt: "API integrations are essential for property managers to connect disparate systems, automate workflows, and gain a competitive edge. Seamless data flow between tools can reduce manual input, prevent errors, and offer real-time insights, leading to more efficient operations and improved tenant satisfaction."
 excerptAr: "تكاملات واجهة برمجة التطبيقات ضرورية لمديري العقارات لربط الأنظمة المتباينة، وأتمتة سير العمل، واكتساب ميزة تنافسية. يمكن لتدفق البيانات السلس بين الأدوات تقليل الإدخال اليدوي، ومنع الأخطاء، وتقديم رؤى في الوقت الفعلي، مما يؤدي إلى عمليات أكثر كفاءة ورضا أكبر للمستأجرين."
 date: "2026-10-20"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/connecting-your-tools-why-api-integrations-matter-for-property-managers.webp"
@@ -60,7 +61,7 @@ The push for digitalization and transparency, strongly aligned with Vision 2030�
 Accez.Cloud offers one property operations platform designed for the Saudi Arabian market, built to address the challenges of disconnected systems by bringing [rentals, sales and billing](/solutions/property-managers/) together and connecting the outside tools you already use.
 
 - **Integrations:** Connect Stripe and Tap for payments, Google Analytics and Meta Pixel for tracking, and SMS for messaging.
-- **Availability calendar and booking channels:** Sync availability and push bulk price updates to Airbnb, Booking.com and Expedia, so the same night is not sold twice. See how this prevents [the double booking nightmare](/blog/the-double-booking-nightmare-how-to-sync-every-channel/).
+- **Availability calendar and booking channels:** Sync availability and push bulk price updates to Airbnb, Booking.com and Expedia through the optional channel manager add-on, so the same night is not sold twice. See how this prevents [the double booking nightmare](/blog/the-double-booking-nightmare-how-to-sync-every-channel/).
 - **Rentals and sales in one place:** Reservations, leases and rent payments sit next to sale units, buyers and projects, giving a unified view of your portfolio.
 - **Owners and payouts:** Statements and payouts per owner, so owners get clear, timely figures.
 - **Work orders:** Track maintenance from request to done, with your staff and roles controlling who sees what.
@@ -141,7 +142,7 @@ See the integrations Accez offers on the [property managers solution page](/solu
 يقدم Accez.Cloud منصة عمليات عقارية واحدة مصممة خصيصًا لسوق المملكة العربية السعودية، تم بناؤها لمعالجة تحديات الأنظمة غير المتصلة من خلال جمع [الإيجارات والمبيعات والفوترة](/ar/solutions/property-managers/) معًا وربط الأدوات الخارجية التي تستخدمها بالفعل.
 
 - **التكاملات:** اربط Stripe وTap للمدفوعات، وGoogle Analytics وMeta Pixel للتتبع، والرسائل النصية للتواصل.
-- **تقويم التوفر وقنوات الحجز:** زامن التوفر وحدّث الأسعار دفعة واحدة على Airbnb وBooking.com وExpedia، حتى لا تُباع الليلة نفسها مرتين. اطّلع على كيف يمنع ذلك [كابوس الحجز المزدوج](/ar/blog/the-double-booking-nightmare-how-to-sync-every-channel/).
+- **تقويم التوفر وقنوات الحجز:** زامن التوفر وحدّث الأسعار دفعة واحدة على Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، حتى لا تُباع الليلة نفسها مرتين. اطّلع على كيف يمنع ذلك [كابوس الحجز المزدوج](/ar/blog/the-double-booking-nightmare-how-to-sync-every-channel/).
 - **الإيجارات والمبيعات في مكان واحد:** الحجوزات وعقود الإيجار ودفعات الإيجار بجانب وحدات البيع والمشترين والمشاريع، لرؤية موحدة لمحفظتك.
 - **الملاك والمستحقات:** كشوفات ومدفوعات لكل مالك، ليحصل الملاك على أرقام واضحة في وقتها.
 - **أوامر العمل:** تتبّع الصيانة من الطلب حتى الإنجاز، مع تحكم الموظفين والأدوار في صلاحيات الوصول.

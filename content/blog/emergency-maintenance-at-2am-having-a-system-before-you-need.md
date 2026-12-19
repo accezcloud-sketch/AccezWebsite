@@ -9,6 +9,7 @@ primaryKeyword: "emergency maintenance system"
 excerpt: "Late-night emergencies are a property manager's nightmare. Having a robust system in place before a crisis hits is crucial for minimizing disruption and ensuring tenant safety and satisfaction. This post explores proactive strategies and tools to manage unexpected maintenance, preventing costly downtime."
 excerptAr: "حالات الطوارئ الليلية كابوس كل مدير عقارات. وجود نظام قوي قبل حدوث الأزمة أمر بالغ الأهمية لتقليل الاضطراب وضمان سلامة المستأجرين ورضاهم. يستعرض هذا المقال الاستراتيجيات والأدوات الاستباقية لإدارة الصيانة غير المتوقعة، مما يمنع فترات التوقف المكلفة."
 date: "2026-08-10"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/emergency-maintenance-at-2am-having-a-system-before-you-need.webp"
@@ -63,7 +64,7 @@ Accez.Cloud gives you one place to run the response, so a 2 AM call becomes a tr
 - **Staff and Roles**: Decide who on your team can create, update and close work orders, so on-call staff have the access they need and nothing more.
 - **SMS and One Inbox**: Send SMS updates to affected residents and keep every conversation about the incident in one inbox.
 - **Properties Overview**: See open work orders alongside revenue, residents and units for each property, so recurring problems stand out.
-- **Availability Calendar and Channel Sync**: If a unit has to come off the market for repairs, update its availability once and keep Airbnb, Booking.com and Expedia in line.
+- **Availability Calendar and Channel Sync**: If a unit has to come off the market for repairs, update its availability once and keep Airbnb, Booking.com and Expedia in line through the optional channel manager add-on.
 - **Owners and Payouts**: Repair costs are reflected in each owner's statements and payouts, which keeps emergency spending transparent.
 
 With these in place, you can handle the unexpected calmly and keep a full record of what happened and why.
@@ -141,7 +142,7 @@ See how work orders track every emergency from request to done on the [property 
 - **الموظفون والصلاحيات**: حدد من في فريقك يمكنه إنشاء أوامر العمل وتحديثها وإغلاقها، ليحصل الموظفون المناوبون على الصلاحيات التي يحتاجونها فقط.
 - **الرسائل النصية وصندوق وارد واحد**: أرسل تحديثات نصية إلى السكان المتأثرين، واحتفظ بكل المحادثات المتعلقة بالحادثة في صندوق وارد واحد.
 - **نظرة عامة على العقارات**: اطلع على أوامر العمل المفتوحة إلى جانب الإيرادات والمقيمين والوحدات لكل عقار، لتظهر المشكلات المتكررة بوضوح.
-- **تقويم التوفر ومزامنة القنوات**: إذا اضطررت لإخراج وحدة من السوق للإصلاح، حدّث توفرها مرة واحدة وحافظ على توافق Airbnb وBooking.com وExpedia.
+- **تقويم التوفر ومزامنة القنوات**: إذا اضطررت لإخراج وحدة من السوق للإصلاح، حدّث توفرها مرة واحدة وحافظ على توافق Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية.
 - **الملاك والمدفوعات**: تنعكس تكاليف الإصلاح في كشوف حساب كل مالك ومدفوعاته، مما يُبقي إنفاق الطوارئ شفافًا.
 
 وبوجود هذه الأدوات، يمكنك التعامل مع المفاجآت بهدوء والاحتفاظ بسجل كامل لما حدث وأسبابه.

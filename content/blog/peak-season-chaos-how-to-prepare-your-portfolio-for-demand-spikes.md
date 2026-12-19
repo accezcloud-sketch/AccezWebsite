@@ -8,6 +8,7 @@ metaTitleAr: "فوضى موسم الذروة: جهّز محفظتك العقار
 metaDescription: "How property managers prepare for peak season: fix communication, scheduling, compliance and payments before demand spikes, plus Hajj and Umrah tips."
 metaDescriptionAr: "كيف يستعد مديرو العقارات لموسم الذروة: عالج التواصل والجدولة والامتثال والمدفوعات قبل ارتفاع الطلب، مع نصائح خاصة بموسمي الحج والعمرة في المملكة."
 date: "2026-07-16"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/peak-season-chaos-how-to-prepare-your-portfolio-for-demand-spikes.webp"
@@ -72,7 +73,7 @@ Property managers who align their operational strategies with these national tre
 
 The [Accez.Cloud property management solution](/solutions/property-managers/#rentals) gives your team one place to run the busy season instead of a dozen tabs and spreadsheets.
 
--   **Availability calendar and channel sync:** Keep availability in sync across Airbnb, Booking.com and Expedia, and apply bulk price updates for peak dates instead of editing night by night.
+-   **Availability calendar and channel sync:** Keep availability in sync across Airbnb, Booking.com and Expedia through the optional channel manager add-on, and apply bulk price updates for peak dates instead of editing night by night.
 -   **Reservations in one view:** See each stay with its timeline, payment and accepted policies, so check-ins and changes are handled from one record.
 -   **One inbox, email templates and SMS:** Answer guest and tenant conversations from one inbox, and send confirmations, check-in details and cancellations with ready email templates and SMS.
 -   **Work orders:** Log maintenance requests and track each one from request to done, so nothing is forgotten when volume peaks.
@@ -151,7 +152,7 @@ See how Accez helps your team run the busy season from one place on the [propert
 
 يمنح [حل Accez.Cloud لإدارة العقارات](/ar/solutions/property-managers/#rentals) فريقك مكانًا واحدًا لإدارة الموسم المزدحم بدلًا من عشرات النوافذ وجداول البيانات.
 
--   **تقويم التوفر ومزامنة القنوات:** أبقِ التوفر متزامنًا عبر Airbnb وBooking.com وExpedia، وطبّق تحديثات الأسعار دفعة واحدة لتواريخ الذروة بدلًا من تعديل كل ليلة على حدة.
+-   **تقويم التوفر ومزامنة القنوات:** أبقِ التوفر متزامنًا عبر Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، وطبّق تحديثات الأسعار دفعة واحدة لتواريخ الذروة بدلًا من تعديل كل ليلة على حدة.
 -   **الحجوزات في عرض واحد:** اطّلع على كل إقامة بجدولها الزمني ودفعتها والسياسات المقبولة، لتُدار عمليات الوصول والتعديلات من سجل واحد.
 -   **صندوق وارد واحد وقوالب البريد والرسائل النصية:** أجب على محادثات الضيوف والمستأجرين من صندوق وارد واحد، وأرسل التأكيدات وتفاصيل الوصول والإلغاءات بقوالب بريد إلكتروني جاهزة ورسائل نصية.
 -   **أوامر العمل:** سجّل طلبات الصيانة وتابع كل طلب من لحظة تقديمه حتى إنجازه، فلا يُنسى شيء عندما يبلغ الضغط ذروته.

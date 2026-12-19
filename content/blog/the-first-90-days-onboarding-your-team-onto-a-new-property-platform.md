@@ -9,6 +9,7 @@ primaryKeyword: "onboarding property platform team"
 excerpt: "Successfully onboarding your team onto a new property platform within the first 90 days is crucial for operational efficiency. This guide provides actionable steps to ensure rapid adoption and maximize the platform's benefits for your property management business."
 excerptAr: "يعد تدريب فريق العمل بنجاح على منصة عقارية جديدة خلال الأيام التسعين الأولى أمرًا بالغ الأهمية لتحقيق الكفاءة التشغيلية. يقدم هذا الدليل خطوات عملية لضمان التبني السريع وتعظيم فوائد المنصة لعملك في إدارة العقارات."
 date: "2026-08-21"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/the-first-90-days-onboarding-your-team-onto-a-new-property-platform.webp"
@@ -55,7 +56,7 @@ Furthermore, understanding local payment preferences is crucial. Local methods s
 
 Accez.Cloud is one [property management platform for rentals, sales and billing](/solutions/property-managers/), which keeps the first 90 days simpler because your team learns a single system instead of several. The areas most teams train on first:
 
-- **Reservations and Channel Sync:** Manage bookings and keep availability in sync across Airbnb, Booking.com and Expedia, minimizing errors and lost revenue from the outset.
+- **Reservations and Channel Sync:** Manage bookings and keep availability in sync across Airbnb, Booking.com and Expedia through the optional channel manager add-on, minimizing errors and lost revenue from the outset.
 - **Owners and Payouts:** Prepare statements and payouts for each owner, building trust and satisfaction from day one.
 - **Work Orders:** Track maintenance from request to done, so repairs never depend on someone's memory.
 - **Leases and Rent Payments:** Keep long-term contracts with every tenant and see what is paid and what is due.
@@ -133,7 +134,7 @@ See the areas your team will learn first on the [property managers solution page
 
 Accez.Cloud [منصة واحدة لإدارة العقارات تشمل الإيجارات والمبيعات والفوترة](/ar/solutions/property-managers/)، وهذا يجعل الأيام التسعين الأولى أبسط لأن فريقك يتعلم نظامًا واحدًا بدلًا من عدة أنظمة. وهذه هي المجالات التي تبدأ بها معظم الفرق تدريبها:
 
-- **الحجوزات ومزامنة القنوات:** أدِر الحجوزات وأبقِ التوفر متزامنًا عبر Airbnb وBooking.com وExpedia، مما يقلل الأخطاء والإيرادات الضائعة من البداية.
+- **الحجوزات ومزامنة القنوات:** أدِر الحجوزات وأبقِ التوفر متزامنًا عبر Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، مما يقلل الأخطاء والإيرادات الضائعة من البداية.
 - **المالكون ومدفوعاتهم:** جهّز كشوف الحساب والمدفوعات لكل مالك، مما يبني الثقة والرضا من اليوم الأول.
 - **أوامر العمل:** تابع الصيانة من الطلب حتى الإنجاز، حتى لا تعتمد الإصلاحات على ذاكرة أحد.
 - **عقود الإيجار ودفعات الإيجار:** احتفظ بالعقود طويلة الأجل مع كل مستأجر واعرف ما دُفع وما هو مستحق.

@@ -9,6 +9,7 @@ primaryKeyword: "cash flow forecasting for property management"
 excerpt: "Effective cash flow forecasting is vital for property management success. This guide outlines how to predict income and expenses, manage liquidity, and make informed financial decisions to ensure your business thrives."
 excerptAr: "التنبؤ الفعال بالتدفق النقدي ضروري لنجاح إدارة العقارات. يوضح هذا الدليل كيفية التنبؤ بالإيرادات والمصروفات، وإدارة السيولة، واتخاذ قرارات مالية مستنيرة لضمان ازدهار عملك."
 date: "2026-10-22"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/cash-flow-forecasting-for-property-management-businesses.webp"
@@ -55,7 +56,7 @@ Accez.Cloud empowers property management businesses in Saudi Arabia with the too
 
 Here’s how Accez.Cloud directly addresses forecasting needs:
 
-- **Reservations and availability calendar:** See upcoming stays and booked nights across your properties, with availability synced to Airbnb, Booking.com and Expedia.
+- **Reservations and availability calendar:** See upcoming stays and booked nights across your properties, with availability synced to Airbnb, Booking.com and Expedia through the optional channel manager add-on.
 - **Leases and rent payments:** Keep long-term contracts in one place and see which rent is paid and which is still due.
 - **Owners and payouts:** Statements and payouts per owner show what money is going out and when.
 - **Billing and payments:** Revenue, invoices and refunds are recorded together, so your actual figures are ready to compare against the forecast.
@@ -128,7 +129,7 @@ See how billing, rent tracking and owner payouts fit together on the [property m
 
 إليك كيف يعالج Accez.Cloud احتياجات التنبؤ بشكل مباشر:
 
-- **الحجوزات وتقويم التوفر:** اطّلع على الإقامات القادمة والليالي المحجوزة عبر عقاراتك، مع مزامنة التوفر مع Airbnb وBooking.com وExpedia.
+- **الحجوزات وتقويم التوفر:** اطّلع على الإقامات القادمة والليالي المحجوزة عبر عقاراتك، مع مزامنة التوفر مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية.
 - **عقود الإيجار ودفعات الإيجار:** احتفظ بالعقود طويلة الأجل في مكان واحد واعرف الإيجار المدفوع والمستحق.
 - **الملاك والمستحقات:** توضح الكشوفات والمدفوعات لكل مالك الأموال الخارجة وموعدها.
 - **الفوترة والمدفوعات:** تُسجَّل الإيرادات والفواتير والمبالغ المستردة معًا، فتكون أرقامك الفعلية جاهزة للمقارنة مع التوقعات.

@@ -36,7 +36,7 @@ The [Accez property management solution](/solutions/property-managers/) brings t
 
 ### Rentals and Stays
 
-An availability calendar keeps your units in sync with Airbnb, Booking.com and Expedia, with bulk price updates and import and export. Each reservation has its own timeline, payment record and accepted policies, and you can sell add-ons with a stay, such as meals, cleaning and transport.
+An availability calendar offers bulk price updates and import and export, and keeps your units in sync with Airbnb, Booking.com and Expedia through the optional channel manager add-on (SAR 112.50 a month, VAT included where it applies). Each reservation has its own timeline, payment record and accepted policies, and you can sell add-ons with a stay, such as meals, cleaning and transport.
 
 ### Leases, Sales and Billing
 
@@ -88,11 +88,11 @@ For property managers looking to reduce tool sprawl, keep owners informed and ru
 
 ### How is Accez.Cloud different from Yardi or Buildium?
 
-Yardi and Buildium are established global platforms that were built first for the North American market. Accez.Cloud focuses on what Saudi property management companies run day to day: short-term stays synced with Airbnb, Booking.com and Expedia, long-term leases and rent tracking, unit sales and projects, billing, owner statements and payouts, and work orders, in one platform. The best choice depends on your portfolio, so compare features and pricing for your own situation.
+Yardi and Buildium are established global platforms that were built first for the North American market. Accez.Cloud focuses on what Saudi property management companies run day to day: short-term stays synced with Airbnb, Booking.com and Expedia through the optional channel manager add-on, long-term leases and rent tracking, unit sales and projects, billing, owner statements and payouts, and work orders, in one platform. The best choice depends on your portfolio, so compare features and pricing for your own situation.
 
 ### Can Accez.Cloud handle both long-term and short-term rentals?
 
-Yes. Accez.Cloud manages reservations and channel sync for short stays, and leases and rent payments for long-term tenants, in a single system. This removes the need to run separate tools for mixed portfolios and keeps all your data in one place.
+Yes. Accez.Cloud manages reservations for short stays, with channel sync through the optional channel manager add-on, and leases and rent payments for long-term tenants, in a single system. This removes the need to run separate tools for mixed portfolios and keeps all your data in one place.
 
 ### What is the 3eesh.life marketplace?
 
@@ -133,7 +133,7 @@ Compare for yourself on the [Accez property management solution page](/solutions
 
 ### الإيجارات والإقامات
 
-يبقي تقويم التوفر وحداتك متزامنة مع Airbnb وBooking.com وExpedia، مع تحديث الأسعار بشكل جماعي والاستيراد والتصدير. ولكل حجز جدوله الزمني وسجل دفعه والسياسات المقبولة، ويمكنك بيع إضافات مع الإقامة مثل الوجبات والتنظيف والنقل.
+يوفر تقويم التوفر تحديث الأسعار بشكل جماعي والاستيراد والتصدير، ويبقي وحداتك متزامنة مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية (112.50 ريال شهريًا، شاملة ضريبة القيمة المضافة حيثما تنطبق). ولكل حجز جدوله الزمني وسجل دفعه والسياسات المقبولة، ويمكنك بيع إضافات مع الإقامة مثل الوجبات والتنظيف والنقل.
 
 ### العقود والمبيعات والفوترة
 
@@ -185,11 +185,11 @@ Compare for yourself on the [Accez property management solution page](/solutions
 
 ### كيف يختلف Accez.Cloud عن Yardi أو Buildium؟
 
-Yardi وBuildium منصتان عالميتان راسختان بُنيتا في الأصل لسوق أمريكا الشمالية. أما Accez.Cloud فيركز على ما تديره شركات إدارة العقارات السعودية يومياً: الإقامات القصيرة المتزامنة مع Airbnb وBooking.com وExpedia، وعقود الإيجار طويلة الأجل ومتابعة الإيجارات، وبيع الوحدات والمشاريع، والفوترة، وكشوف حسابات الملاك ومدفوعاتهم، وأوامر العمل، في منصة واحدة. والخيار الأنسب يعتمد على محفظتك، لذا قارن الميزات والأسعار وفق وضعك الخاص.
+Yardi وBuildium منصتان عالميتان راسختان بُنيتا في الأصل لسوق أمريكا الشمالية. أما Accez.Cloud فيركز على ما تديره شركات إدارة العقارات السعودية يومياً: الإقامات القصيرة المتزامنة مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، وعقود الإيجار طويلة الأجل ومتابعة الإيجارات، وبيع الوحدات والمشاريع، والفوترة، وكشوف حسابات الملاك ومدفوعاتهم، وأوامر العمل، في منصة واحدة. والخيار الأنسب يعتمد على محفظتك، لذا قارن الميزات والأسعار وفق وضعك الخاص.
 
 ### هل يمكن لـ Accez.Cloud التعامل مع الإيجارات طويلة وقصيرة الأجل؟
 
-نعم. يدير Accez.Cloud الحجوزات ومزامنة القنوات للإقامات القصيرة، وعقود الإيجار ومدفوعاته للمستأجرين على المدى الطويل، في نظام واحد. وهذا يلغي الحاجة إلى تشغيل أدوات منفصلة للمحافظ المختلطة ويحفظ بياناتك كلها في مكان واحد.
+نعم. يدير Accez.Cloud الحجوزات للإقامات القصيرة، مع مزامنة القنوات عبر إضافة مدير القنوات الاختيارية، وعقود الإيجار ومدفوعاته للمستأجرين على المدى الطويل، في نظام واحد. وهذا يلغي الحاجة إلى تشغيل أدوات منفصلة للمحافظ المختلطة ويحفظ بياناتك كلها في مكان واحد.
 
 ### ما هو سوق 3eesh.life؟
 

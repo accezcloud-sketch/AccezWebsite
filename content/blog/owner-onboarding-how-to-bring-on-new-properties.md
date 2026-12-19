@@ -8,6 +8,7 @@ metaTitleAr: "إلحاق الملاك: ضم عقارات جديدة دون فو�
 metaDescription: "A practical guide to onboarding new owners and properties: collect the right documents, register leases on Ejar and replace paperwork with one system."
 metaDescriptionAr: "دليل عملي لإلحاق الملاك والعقارات الجديدة: اجمع المستندات الصحيحة، وسجّل العقود في منصة إيجار، واستبدل الأوراق بنظام رقمي واحد للعقارات والملاك والعقود."
 date: "2026-07-28"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/owner-onboarding-how-to-bring-on-new-properties-without-the-.webp"
@@ -59,7 +60,7 @@ The [Accez.Cloud property management solution](/solutions/property-managers/) gi
 - **Properties and units in one place**: Add each new property with its units, then follow revenue, residents, units and work orders per property in the properties overview.
 - **Owners and payouts**: Record each owner and produce statements and payouts per owner, so a new owner sees clear numbers from the first month.
 - **Leases and rent payments**: Keep long-term contracts on the platform and track rent paid versus due for every unit.
-- **Availability calendar for short stays**: Sync availability with Airbnb, Booking.com and Expedia and update prices in bulk for the units you rent by the night.
+- **Availability calendar for short stays**: Sync availability with Airbnb, Booking.com and Expedia through the optional channel manager add-on, and update prices in bulk for the units you rent by the night.
 - **One inbox, email templates and SMS**: Keep conversations with owners and tenants in one inbox, and use email templates and SMS for routine messages.
 - **Staff, roles and work orders**: Give each team member the right access, and log any issues found at handover as work orders tracked from request to done.
 
@@ -118,7 +119,7 @@ See how a new property gets its place in Accez on the [property managers solutio
 - **العقارات والوحدات في مكان واحد**: أضف كل عقار جديد بوحداته، ثم تابع الإيرادات والمقيمين والوحدات وأوامر العمل لكل عقار في نظرة عامة على العقارات.
 - **الملاك والمدفوعات**: سجّل كل مالك وأصدر الكشوفات والمدفوعات لكل مالك، ليرى المالك الجديد أرقامًا واضحة منذ الشهر الأول.
 - **العقود ودفعات الإيجار**: احتفظ بعقود الإيجار طويلة الأجل على المنصة وتابع الإيجار المدفوع والمستحق لكل وحدة.
-- **تقويم التوفر للإقامات القصيرة**: زامن التوفر مع Airbnb وBooking.com وExpedia وحدّث الأسعار دفعة واحدة للوحدات التي تؤجرها بالليلة.
+- **تقويم التوفر للإقامات القصيرة**: زامن التوفر مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، وحدّث الأسعار دفعة واحدة للوحدات التي تؤجرها بالليلة.
 - **صندوق وارد واحد وقوالب البريد والرسائل النصية**: اجمع محادثاتك مع الملاك والمستأجرين في صندوق وارد واحد، واستخدم قوالب البريد الإلكتروني والرسائل النصية للرسائل المتكررة.
 - **الموظفون والأدوار وأوامر العمل**: امنح كل عضو في الفريق الصلاحيات المناسبة، وسجّل أي ملاحظات تُكتشف عند الاستلام كأوامر عمل تُتابع من الطلب حتى الإنجاز.
 

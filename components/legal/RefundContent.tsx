@@ -106,7 +106,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           <Only for="pm" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value;</Only>
           <Only for="sp" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value;</Only>
           <Only for="pm" as="li">the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 3% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />).</Only>
-          <Only for="sp" as="li">the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 3% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />); and</Only>
+          <Only for="sp" as="li">where the booking is cancelled or the customer does not show up, the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 3% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />); and</Only>
           <Only for="sp" as="li">any balance a customer paid you directly, outside the platform, is a matter between you and that customer. We do not hold that money and cannot refund it.</Only>
         </ul>
         <Only for="pm">
@@ -179,7 +179,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           </li>
         </ul>
         <p>
-          For example, a SAR 200 booking carries a platform fee of SAR 6. If SAR 100 is refunded to
+          A refund of the full amount you approve counts as a full refund, even where the payment processor keeps its own fee. For example, a SAR 200 booking carries a platform fee of SAR 6. If SAR 100 is refunded to
           the customer, the fee drops to SAR 3.
         </p>
 

@@ -9,6 +9,7 @@ primaryKeyword: "mixed rental portfolio management"
 excerpt: "Effectively manage mixed short-term and long-term rental portfolios by understanding operational differences, leveraging technology, and implementing streamlined processes for maximum profitability and tenant satisfaction."
 excerptAr: "أدِر محافظ الإيجارات قصيرة وطويلة الأجل المختلطة بفعالية من خلال فهم الاختلافات التشغيلية، والاستفادة من التكنولوجيا، وتنفيذ عمليات مبسطة لتحقيق أقصى قدر من الربحية ورضا المستأجرين."
 date: "2026-09-02"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/short-term-vs-long-term-rentals-managing-a-mixed-portfolio.webp"
@@ -69,7 +70,7 @@ Compliance with regulatory frameworks, such as the Ejar platform where residenti
 
 Accez.Cloud's [property management solution](/solutions/property-managers/#rentals) covers both sides of a mixed portfolio in one system.
 
-- **Reservations and channel sync:** Manage short stays with an availability calendar that syncs with Airbnb, Booking.com and Expedia, with bulk price updates, import and export. Each reservation keeps its timeline, payment and accepted policies.
+- **Reservations and channel sync:** Manage short stays with an availability calendar that syncs with Airbnb, Booking.com and Expedia through the optional channel manager add-on, with bulk price updates, import and export. Each reservation keeps its timeline, payment and accepted policies.
 - **Leases and rent payments:** Keep long-term contracts alongside your short-term bookings and see rent paid versus due.
 - **Properties overview:** See revenue, residents, units and work orders for each property in one view, whichever way its units are let.
 - **Owners and payouts:** Prepare statements and payouts per owner, whatever mix of property types they own.
@@ -157,7 +158,7 @@ See how Accez runs short stays and long leases in one system on the [property ma
 
 يغطي [حل إدارة العقارات من Accez.Cloud](/ar/solutions/property-managers/#rentals) جانبي المحفظة المختلطة في نظام واحد.
 
-- **الحجوزات ومزامنة القنوات:** أدر الإقامات القصيرة عبر تقويم إتاحة يتزامن مع Airbnb وBooking.com وExpedia، مع تحديثات أسعار مجمّعة واستيراد وتصدير. ويحتفظ كل حجز بمساره الزمني ودفعته والسياسات المقبولة.
+- **الحجوزات ومزامنة القنوات:** أدر الإقامات القصيرة عبر تقويم إتاحة يتزامن مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، مع تحديثات أسعار مجمّعة واستيراد وتصدير. ويحتفظ كل حجز بمساره الزمني ودفعته والسياسات المقبولة.
 - **عقود الإيجار ودفعات الإيجار:** احتفظ بالعقود طويلة الأجل إلى جانب حجوزاتك قصيرة الأجل، واطّلع على الإيجار المدفوع مقابل المستحق.
 - **نظرة عامة على العقارات:** اطّلع على الإيرادات والمقيمين والوحدات وأوامر العمل لكل عقار في عرض واحد، أيًا كانت طريقة تأجير وحداته.
 - **المالكون والمدفوعات:** جهّز الكشوفات والمدفوعات لكل مالك، أيًا كان مزيج أنواع العقارات التي يملكها.

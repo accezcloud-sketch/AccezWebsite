@@ -9,6 +9,7 @@ primaryKeyword: "write sops"
 excerpt: "Standard operating procedures turn the way your best people work into steps anyone on the team can follow. This guide covers what to document first, how to structure each SOP and how to keep them current as your portfolio grows."
 excerptAr: "تحوّل إجراءات التشغيل القياسية طريقة عمل أفضل موظفيك إلى خطوات يستطيع أي فرد في الفريق اتباعها. يشرح هذا الدليل ما الذي توثقه أولًا، وكيف تبني كل إجراء، وكيف تبقي الإجراءات محدثة مع نمو محفظتك."
 date: "2026-11-05"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/writing-sops-the-playbooks-that-keep-operations-consistent-at-scale.webp"
@@ -100,7 +101,7 @@ Many teams in the Kingdom work in both Arabic and English. Writing core SOPs in 
 
 Accez does not write your SOPs for you, but it gives the steps in them one shared place to happen, so every team member works from the same records.
 
-- **Reservations and Channel Sync:** Manage bookings from Airbnb, Booking.com and Expedia in one calendar, so every check-in procedure starts from the same reservation record.
+- **Reservations and Channel Sync:** Manage bookings from Airbnb, Booking.com and Expedia in one calendar through the optional channel manager add-on, so every check-in procedure starts from the same reservation record.
 - **Work Orders:** Follow maintenance from request to done, so each step of your maintenance SOP has a status everyone can see.
 - **Leases and Rent Payments:** See which rent payments are paid and which are still due on each long-term contract.
 - **Owners and Payouts:** Keep statements and payouts per owner, so the payout procedure ends with a record you can show the owner.
@@ -220,7 +221,7 @@ See how teams run these processes in one place on the [property managers solutio
 
 لا تكتب أكسيز إجراءاتك نيابة عنك، لكنها تمنح خطواتها مكانًا واحدًا مشتركًا، فيعمل كل أفراد الفريق من السجلات نفسها.
 
-- **الحجوزات ومزامنة القنوات:** أدر حجوزات Airbnb وBooking.com وExpedia في تقويم واحد، فيبدأ كل إجراء لتسجيل الدخول من سجل الحجز نفسه.
+- **الحجوزات ومزامنة القنوات:** أدر حجوزات Airbnb وBooking.com وExpedia في تقويم واحد عبر إضافة مدير القنوات الاختيارية، فيبدأ كل إجراء لتسجيل الدخول من سجل الحجز نفسه.
 - **أوامر العمل:** تابع الصيانة من الطلب حتى الإنجاز، فيكون لكل خطوة في إجراء الصيانة حالة يراها الجميع.
 - **عقود الإيجار ودفعات الإيجار:** اعرف أي دفعات الإيجار سُددت وأيها ما زال مستحقًا في كل عقد طويل المدى.
 - **الملاك والمدفوعات:** احفظ الكشوفات والمدفوعات لكل مالك، فينتهي إجراء الدفع بسجل يمكنك عرضه على المالك.

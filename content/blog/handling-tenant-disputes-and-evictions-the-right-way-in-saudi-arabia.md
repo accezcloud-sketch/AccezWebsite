@@ -9,6 +9,7 @@ primaryKeyword: "saudi arabia tenant disputes evictions"
 excerpt: "Effectively managing tenant disputes and navigating the eviction process in Saudi Arabia requires a deep understanding of local regulations and best practices. This guide offers actionable strategies for property managers and owners to resolve conflicts and conduct evictions smoothly and legally."
 excerptAr: "تتطلب الإدارة الفعالة لخلافات المستأجرين والتعامل مع إجراءات الإخلاء في المملكة العربية السعودية فهمًا عميقًا للأنظمة المحلية وأفضل الممارسات. يقدم هذا الدليل استراتيجيات عملية لمديري العقارات والملاك لحل النزاعات وإتمام الإخلاء بسلاسة وبشكل نظامي."
 date: "2026-09-14"
+updated: "2026-12-19"
 reviewed: "2026-10-26"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
@@ -81,7 +82,7 @@ Accez.Cloud helps property operators in Saudi Arabia keep the records and routin
 - **Work Orders and Maintenance:** Track every maintenance request from report to done. This keeps tenants informed and builds a record of property upkeep, minimizing potential conflict points.
 - **Owners and Payouts:** Provide statements and payouts per owner, so owners can see rent received and paid out, which reduces misunderstandings about money.
 - **Staff and Roles:** Control which team members can see and change tenant and payment records.
-- **Reservations and Channel Sync:** For short-stay units, manage bookings from Airbnb, Booking.com and Expedia in one calendar, reducing the risk of double bookings and the complaints they cause.
+- **Reservations and Channel Sync:** For short-stay units, manage bookings from Airbnb, Booking.com and Expedia in one calendar through the optional channel manager add-on, reducing the risk of double bookings and the complaints they cause.
 
 Lease registration itself takes place on Ejar. By keeping the operational record organized alongside it, Accez.Cloud helps you manage your properties proactively, resolve issues swiftly, and build a more sustainable property operation.
 
@@ -174,7 +175,7 @@ See how Accez keeps the full record of each tenancy on the [property managers so
 - **أوامر العمل والصيانة:** تابع كل طلب صيانة من البلاغ حتى الإنجاز، فيبقى المستأجرون على اطلاع ويُبنى سجل للعناية بالعقار يقلل نقاط الاحتكاك.
 - **الملاك والمدفوعات:** وفّر كشوف حسابات ومدفوعات لكل مالك، ليرى الملاك الإيجارات المحصلة والمحوّلة، مما يقلل سوء الفهم حول الأموال.
 - **الموظفون والأدوار:** تحكّم في أعضاء الفريق الذين يمكنهم الاطلاع على سجلات المستأجرين والمدفوعات وتعديلها.
-- **الحجوزات ومزامنة القنوات:** للوحدات ذات الإقامات القصيرة، أدِر حجوزات Airbnb وBooking.com وExpedia في تقويم واحد، فتقل مخاطر الحجوزات المزدوجة والشكاوى الناتجة عنها.
+- **الحجوزات ومزامنة القنوات:** للوحدات ذات الإقامات القصيرة، أدِر حجوزات Airbnb وBooking.com وExpedia في تقويم واحد عبر إضافة مدير القنوات الاختيارية، فتقل مخاطر الحجوزات المزدوجة والشكاوى الناتجة عنها.
 
 أما توثيق العقد نفسه فيتم على منصة إيجار. ومن خلال تنظيم السجل التشغيلي إلى جانبها، يساعدك Accez.Cloud على إدارة عقاراتك بشكل استباقي، وحل المشكلات بسرعة، وبناء عمليات عقارية أكثر استدامة.
 

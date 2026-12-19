@@ -9,6 +9,7 @@ primaryKeyword: "saudi seasonal demand"
 excerpt: "Saudi Arabia experiences significant seasonal demand peaks driven by Ramadan, Hajj, and Umrah. Property and hospitality operators can leverage these periods by understanding the unique needs of pilgrims and visitors, optimizing operations, and employing targeted strategies."
 excerptAr: "تشهد المملكة العربية السعودية ذروات طلب موسمية كبيرة مدفوعة برمضان والحج والعمرة. يمكن لمشغلي العقارات والضيافة الاستفادة من هذه الفترات من خلال فهم الاحتياجات الفريدة للحجاج والزوار، وتحسين العمليات، وتطبيق استراتيجيات مستهدفة."
 date: "2026-09-20"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/ramadan-hajj-and-umrah-capturing-saudi-arabia-s-seasonal-dem.webp"
@@ -53,7 +54,7 @@ The Kingdom's ambitious Vision 2030 has placed religious tourism and hospitality
 
 The [Accez.Cloud property management solution](/solutions/property-managers/#rentals) gives property managers and serviced apartment operators the tools to handle a busy season from one place:
 
-- **Channel Sync:** Connect Airbnb, Booking.com and Expedia to one availability calendar, so peak-season bookings never collide.
+- **Channel Sync:** Connect Airbnb, Booking.com and Expedia to one availability calendar through the optional channel manager add-on, so peak-season bookings never collide.
 - **Bulk Price Updates:** Adjust rates across many dates at once on the availability calendar as demand rises and falls.
 - **Reservations:** See each stay with its timeline, payment and accepted policies, even when bookings arrive in large numbers.
 - **Add-ons:** Sell extras such as meals, cleaning and transport with a stay, services many seasonal visitors appreciate.
@@ -125,7 +126,7 @@ See how Accez helps you run a busy season from one calendar on the [property man
 
 يمنح [حل إدارة العقارات من Accez.Cloud](/ar/solutions/property-managers/#rentals) مديري العقارات ومشغلي الشقق المخدومة الأدوات اللازمة لإدارة الموسم المزدحم من مكان واحد:
 
--   **مزامنة القنوات:** اربط Airbnb وBooking.com وExpedia بتقويم إتاحة واحد، حتى لا تتعارض حجوزات موسم الذروة.
+-   **مزامنة القنوات:** اربط Airbnb وBooking.com وExpedia بتقويم إتاحة واحد عبر إضافة مدير القنوات الاختيارية، حتى لا تتعارض حجوزات موسم الذروة.
 -   **تحديث الأسعار دفعة واحدة:** عدّل الأسعار لتواريخ عديدة في وقت واحد على تقويم الإتاحة مع ارتفاع الطلب وانخفاضه.
 -   **الحجوزات:** اطلع على كل إقامة مع جدولها الزمني ودفعتها والسياسات المقبولة، حتى عندما تصل الحجوزات بأعداد كبيرة.
 -   **الإضافات:** بع خدمات إضافية مثل الوجبات والتنظيف والتنقل مع الإقامة، وهي خدمات يقدّرها كثير من زوار المواسم.

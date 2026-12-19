@@ -8,6 +8,7 @@ metaDescriptionAr: "طرق عملية تساعد مديري العقارات ع�
 excerpt: "Discover actionable strategies for property managers to significantly increase revenue by optimizing existing assets, not expanding portfolios."
 excerptAr: "اكتشف استراتيجيات عملية لمديري العقارات لزيادة الإيرادات بشكل كبير من خلال تحسين الأصول الحالية، وليس توسيع المحافظ."
 date: "2026-04-29"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/how-to-grow-revenue-without-adding-new-properties.webp"
@@ -79,7 +80,7 @@ The country also experiences distinct seasonal demands. Periods surrounding **Ha
 Accez.Cloud gives property managers one place to see and act on the revenue their existing portfolio already produces. The [Accez property management solution](/solutions/property-managers/#rentals) brings together the tools covered in this article:
 
 - **Leases and Rent Tracking:** Keep long-term contracts in one place and see which rent payments are paid and which are due.
-- **Availability Calendar and Channels:** Sync your calendar with Airbnb, Booking.com and Expedia, and update prices in bulk across dates when demand changes.
+- **Availability Calendar and Channels:** Sync your calendar with Airbnb, Booking.com and Expedia through the optional channel manager add-on, and update prices in bulk across dates when demand changes.
 - **Add-ons Sold With Stays:** Offer meals, cleaning or transport alongside a reservation to earn more from each booking.
 - **Work Orders:** Track every maintenance job from request to done, so small issues are fixed before they become costly repairs or early move-outs.
 - **Property Overview and Billing:** See revenue, residents, units and work orders for each property, with invoices and refunds handled in [billing and payments](/solutions/property-managers/#billing).
@@ -161,7 +162,7 @@ See how Accez helps you earn more from the properties you already manage on the 
 يمنح Accez.Cloud مديري العقارات مكانًا واحدًا لرؤية الإيرادات التي تحققها محفظتهم الحالية والتصرف بناءً عليها. ويجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/#rentals) الأدوات التي تناولها هذا المقال:
 
 -   **عقود الإيجار وتتبع الإيجارات:** احتفظ بالعقود طويلة الأجل في مكان واحد، واعرف أي دفعات الإيجار سُددت وأيها مستحقة.
--   **تقويم التوفر والقنوات:** زامن تقويمك مع Airbnb وBooking.com وExpedia، وحدّث الأسعار دفعة واحدة عبر التواريخ عندما يتغير الطلب.
+-   **تقويم التوفر والقنوات:** زامن تقويمك مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، وحدّث الأسعار دفعة واحدة عبر التواريخ عندما يتغير الطلب.
 -   **خدمات إضافية تُباع مع الإقامة:** قدّم الوجبات أو التنظيف أو التنقل مع الحجز لتحقيق دخل أكبر من كل حجز.
 -   **أوامر العمل:** تابع كل مهمة صيانة من الطلب حتى الإنجاز، حتى تُعالج المشكلات الصغيرة قبل أن تتحول إلى إصلاحات مكلفة أو مغادرة مبكرة.
 -   **نظرة عامة على العقار والفوترة:** اطلع على الإيرادات والمقيمين والوحدات وأوامر العمل لكل عقار، مع إدارة الفواتير والمبالغ المستردة ضمن [الفوترة والمدفوعات](/ar/solutions/property-managers/#billing).

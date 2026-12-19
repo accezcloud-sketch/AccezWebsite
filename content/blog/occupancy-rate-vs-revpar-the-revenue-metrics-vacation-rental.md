@@ -8,6 +8,7 @@ metaDescriptionAr: "لماذا قد يخفي الإشغال المرتفع إي�
 excerpt: "Unlock the secrets to maximizing vacation rental revenue by understanding the crucial difference between Occupancy Rate and RevPAR."
 excerptAr: "اكتشف أسرار تعظيم إيرادات العقارات المؤجرة للعطلات من خلال فهم الفرق الحاسم بين معدل الإشغال وRevPAR."
 date: "2026-07-14"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/occupancy-rate-vs-revpar-the-revenue-metrics-vacation-rental.webp"
@@ -64,7 +65,7 @@ Following official tourism and spending statistics helps with forecasting demand
 
 Accez.Cloud helps vacation rental managers in Saudi Arabia and beyond move beyond mere occupancy tracking and manage revenue with real numbers. The [rentals tools in the Accez property management platform](/solutions/property-managers/#rentals) give you:
 
-- **Availability Calendar and Channel Sync**: Sync your calendar with Airbnb, Booking.com and Expedia, and update prices in bulk when demand changes.
+- **Availability Calendar and Channel Sync**: Sync your calendar with Airbnb, Booking.com and Expedia through the optional channel manager add-on, and update prices in bulk when demand changes.
 - **Reservations**: See each stay with its timeline, payment and accepted policies, so you know exactly what every booked night earned.
 - **Add-ons**: Sell meals, cleaning and transport with a stay to lift revenue per booking without touching the nightly rate.
 - **Properties Overview**: Review revenue, units and work orders per property in one view.
@@ -131,7 +132,7 @@ See how reservations, pricing and payments come together on the [property manage
 
 يساعد Accez.Cloud مديري عقارات العطلات في المملكة العربية السعودية وخارجها على تجاوز مجرد تتبع الإشغال وإدارة الإيرادات بأرقام حقيقية. وتمنحك [أدوات الإيجارات في منصة أكسيز لإدارة العقارات](/ar/solutions/property-managers/#rentals) ما يلي:
 
-- **تقويم التوفر ومزامنة القنوات**: زامن تقويمك مع Airbnb وBooking.com وExpedia، وحدّث الأسعار دفعة واحدة عندما يتغير الطلب.
+- **تقويم التوفر ومزامنة القنوات**: زامن تقويمك مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، وحدّث الأسعار دفعة واحدة عندما يتغير الطلب.
 - **الحجوزات**: اطّلع على كل إقامة بجدولها الزمني ودفعتها والسياسات المقبولة، لتعرف بالضبط ما حققته كل ليلة محجوزة.
 - **الخدمات الإضافية**: بِع الوجبات والتنظيف والنقل مع الإقامة لرفع إيراد كل حجز دون المساس بالسعر الليلي.
 - **نظرة عامة على العقارات**: راجع الإيرادات والوحدات وأوامر العمل لكل عقار في شاشة واحدة.

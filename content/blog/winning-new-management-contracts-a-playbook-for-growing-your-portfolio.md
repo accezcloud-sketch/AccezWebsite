@@ -9,6 +9,7 @@ primaryKeyword: "win management contracts"
 excerpt: "Expand your property management portfolio by mastering the art of winning new contracts. This playbook offers actionable strategies and insights for sustainable growth in the competitive KSA market."
 excerptAr: "وسّع محفظة إدارة العقارات الخاصة بك بإتقان فن الفوز بعقود جديدة. يقدم هذا الدليل استراتيجيات قابلة للتنفيذ ورؤى للنمو المستدام في السوق التنافسي في المملكة العربية السعودية."
 date: "2026-08-17"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/winning-new-management-contracts-a-playbook-for-growing-your.webp"
@@ -69,7 +70,7 @@ Navigating the regulatory environment is also critical. Registering every lease 
 
 Accez.Cloud is built to equip property managers in Saudi Arabia with the tools they need to streamline operations, enhance client satisfaction, and confidently pursue new business. By leveraging its comprehensive features, you can demonstrate unparalleled efficiency and professionalism, making you the clear choice for new management contracts.
 
-- **Reservations and Channel Sync:** Manage short-term bookings with Airbnb, Booking.com and Expedia from one availability calendar, showing owners you can keep their units booked.
+- **Reservations and Channel Sync:** Manage short-term bookings with Airbnb, Booking.com and Expedia from one availability calendar through the optional channel manager add-on, showing owners you can keep their units booked.
 - **Owners, Statements and Payouts:** Give each owner clear statements and payouts, building trust and demonstrating your reliability.
 - **Leases and Sales:** Keep long-term leases and rent payments in one place, and follow each sale unit from first interest to signed contract.
 - **Work Orders and Maintenance:** Track every maintenance job from request to done, assuring clients of prompt and effective property upkeep.
@@ -157,7 +158,7 @@ See the tools you can show prospective owners on the [property managers solution
 
 تم تصميم Accez.Cloud لتزويد مديري العقارات في المملكة العربية السعودية بالأدوات التي يحتاجونها لتبسيط العمليات، وتعزيز رضا العملاء، والسعي بثقة نحو أعمال جديدة. من خلال الاستفادة من ميزاتها الشاملة، يمكنك إظهار كفاءة واحترافية لا مثيل لهما، مما يجعلك الخيار الواضح لعقود الإدارة الجديدة.
 
-- **الحجوزات ومزامنة القنوات:** أدر الحجوزات قصيرة الأجل مع Airbnb وBooking.com وExpedia من تقويم توافر واحد، لتُظهر للملاك قدرتك على إبقاء وحداتهم محجوزة.
+- **الحجوزات ومزامنة القنوات:** أدر الحجوزات قصيرة الأجل مع Airbnb وBooking.com وExpedia من تقويم توافر واحد عبر إضافة مدير القنوات الاختيارية، لتُظهر للملاك قدرتك على إبقاء وحداتهم محجوزة.
 - **الملاك والكشوف والدفعات:** قدّم لكل مالك كشوفًا ودفعات واضحة، مما يبني الثقة ويُظهر موثوقيتك.
 - **عقود الإيجار والمبيعات:** احتفظ بعقود الإيجار طويلة الأجل ومدفوعاتها في مكان واحد، وتابع كل وحدة معروضة للبيع من أول اهتمام حتى توقيع العقد.
 - **أوامر العمل والصيانة:** تابع كل مهمة صيانة من الطلب حتى الإنجاز، مما يطمئن العملاء إلى العناية بعقاراتهم بسرعة وفعالية.

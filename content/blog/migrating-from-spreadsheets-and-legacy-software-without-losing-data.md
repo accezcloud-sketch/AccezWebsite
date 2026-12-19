@@ -9,6 +9,7 @@ primaryKeyword: "migrate data from spreadsheets"
 excerpt: "Moving your property operations from outdated spreadsheets and legacy software can seem daunting, but with the right strategy, you can ensure a seamless transition and prevent data loss. This guide outlines key steps to a successful migration."
 excerptAr: "قد يبدو نقل عملياتك العقارية من جداول البيانات والبرامج القديمة أمرًا شاقًا، ولكن مع الاستراتيجية الصحيحة، يمكنك ضمان انتقال سلس ومنع فقدان البيانات. هذا الدليل يوضح الخطوات الرئيسية للترحيل الناجح."
 date: "2026-10-16"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/migrating-from-spreadsheets-and-legacy-software-without-losing-data.webp"
@@ -55,7 +56,7 @@ With [internet penetration in the Kingdom reaching 99% in 2024, according to the
 
 Moving off spreadsheets is easier when the destination already has a clear place for every kind of record. The [Accez property management platform](/solutions/property-managers/) brings the work you now spread across sheets into one system:
 
-- **Availability Calendar and Channels:** Sync your calendar with Airbnb, Booking.com and Expedia, update prices in bulk, and import or export calendar data.
+- **Availability Calendar and Channels:** Sync your calendar with Airbnb, Booking.com and Expedia through the optional channel manager add-on, update prices in bulk, and import or export calendar data.
 - **Reservations:** Each stay is recorded with its timeline, payment and accepted policies, instead of a row in a booking sheet.
 - **Leases and Rent Payments:** Keep long-term contracts in one place and see which rent payments are paid and which are due.
 - **Sales and Projects:** Track sale units by status, price and buyer, follow each sale to a signed contract, and group units into projects.
@@ -132,7 +133,7 @@ See where each kind of record lives in Accez on the [property managers solution 
 
 يصبح الانتقال من جداول البيانات أسهل عندما يكون للنظام الجديد مكان واضح لكل نوع من السجلات. وتجمع [منصة أكسيز لإدارة العقارات](/ar/solutions/property-managers/) العمل الموزع حاليًا بين الجداول في نظام واحد:
 
-- **تقويم التوفر والقنوات:** زامن تقويمك مع Airbnb وBooking.com وExpedia، وحدّث الأسعار دفعة واحدة، واستورد بيانات التقويم أو صدّرها.
+- **تقويم التوفر والقنوات:** زامن تقويمك مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، وحدّث الأسعار دفعة واحدة، واستورد بيانات التقويم أو صدّرها.
 - **الحجوزات:** تُسجَّل كل إقامة بجدولها الزمني ودفعتها والسياسات المقبولة، بدلًا من صف في جدول حجوزات.
 - **عقود الإيجار ومدفوعات الإيجار:** احتفظ بالعقود طويلة الأجل في مكان واحد، واعرف أي دفعات الإيجار سُددت وأيها مستحقة.
 - **المبيعات والمشاريع:** تابع وحدات البيع بحسب الحالة والسعر والمشتري، ورافق كل عملية بيع حتى العقد الموقّع، واجمع الوحدات في مشاريع.

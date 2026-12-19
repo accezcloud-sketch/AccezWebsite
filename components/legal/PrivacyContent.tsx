@@ -95,8 +95,8 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
             <strong>Card or bank account on file for platform fees.</strong> To bill the platform
             fee on bookings your customers pay for at the venue rather than through the platform,
             you keep a card or bank account on file. Its details are held and processed by our
-            payment provider (Stripe or Tap), which uses them to charge these fees. We keep only the
-            provider&apos;s reference to it, never a full card number.
+            payment provider (Stripe or Tap), through which we charge these fees. We keep only the
+            provider&apos;s reference to it, never a card number.
           </p>
         </Only>
         <LegalCallout title="We never see or store card numbers">

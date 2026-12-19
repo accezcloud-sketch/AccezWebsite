@@ -9,6 +9,7 @@ primaryKeyword: "short-term rental noise complaints"
 excerpt: "Proactive measures and clear communication are key to preventing parties and minimizing noise complaints in short-term rentals. Implementing strict house rules, thorough guest screening, and utilizing smart technology can significantly reduce disturbances, ensuring a peaceful stay for neighbors and a positive reputation for your property."
 excerptAr: "الإجراءات الاستباقية والتواصل الواضح هما مفتاح منع الحفلات وتقليل شكاوى الضوضاء في عقارات التأجير قصيرة الأجل. يمكن لتطبيق قواعد منزلية صارمة، وفحص دقيق للضيوف، واستخدام التكنولوجيا الذكية أن يقلل بشكل كبير من الإزعاج، مما يضمن إقامة هادئة للجيران وسمعة إيجابية لعقارك."
 date: "2026-10-06"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/preventing-parties-and-noise-complaints-in-your-short-term-rentals.webp"
@@ -68,7 +69,7 @@ Short-term rentals in the Kingdom are regulated by the Ministry of Tourism: host
 
 The [Accez.Cloud property management solution](/solutions/property-managers/#rentals) cannot stop a party on its own, but it keeps the information and messages you need in one place so you can act early.
 
-- **Reservations with accepted policies:** Each stay shows its timeline, payment and the policies the guest accepted, while availability stays in sync with Airbnb, Booking.com and Expedia.
+- **Reservations with accepted policies:** Each stay shows its timeline, payment and the policies the guest accepted, while availability stays in sync with Airbnb, Booking.com and Expedia through the optional channel manager add-on.
 - **Email templates and SMS:** Send house rules and quiet hours in your confirmation and check-in emails, and reach a guest quickly by SMS if a neighbour raises a concern.
 - **One inbox:** Keep every guest conversation in one inbox, so there is a clear record of what was said and when.
 - **Work orders:** Log any damage found after a stay and track the repair from request to done.
@@ -158,7 +159,7 @@ See how reservations, messaging and work orders support your house rules on the 
 
 لا يستطيع [حل Accez.Cloud لإدارة العقارات](/ar/solutions/property-managers/#rentals) إيقاف حفلة بمفرده، لكنه يجمع المعلومات والرسائل التي تحتاجها في مكان واحد لتتصرف مبكرًا.
 
-- **حجوزات بسياسات مقبولة:** تظهر كل إقامة بجدولها الزمني ودفعتها والسياسات التي قبلها الضيف، بينما يبقى التوفر متزامنًا مع Airbnb وBooking.com وExpedia.
+- **حجوزات بسياسات مقبولة:** تظهر كل إقامة بجدولها الزمني ودفعتها والسياسات التي قبلها الضيف، بينما يبقى التوفر متزامنًا مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية.
 - **قوالب البريد الإلكتروني والرسائل النصية:** أرسل قواعد المنزل وساعات الهدوء ضمن رسائل التأكيد وتفاصيل الوصول، وتواصل مع الضيف سريعًا برسالة نصية إذا أبدى أحد الجيران ملاحظة.
 - **صندوق وارد واحد:** احتفظ بكل محادثات الضيوف في صندوق وارد واحد، ليبقى لديك سجل واضح بما قيل ومتى.
 - **أوامر العمل:** سجّل أي ضرر يُكتشف بعد الإقامة وتابع إصلاحه من الطلب حتى الإنجاز.

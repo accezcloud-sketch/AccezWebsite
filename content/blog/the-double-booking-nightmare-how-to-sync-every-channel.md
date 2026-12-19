@@ -8,7 +8,7 @@ metaDescriptionAr: "لماذا يقع الحجز المزدوج عندما تخ�
 excerpt: "Double bookings happen when a booking on one channel does not close the same dates on the others in time. Here is why calendars drift, what it costs, and how to keep Airbnb, Booking.com and Expedia in sync."
 excerptAr: "يقع الحجز المزدوج عندما لا يغلق حجز على قناة ما التواريخ نفسها على القنوات الأخرى في الوقت المناسب. إليك لماذا تختلف التقاويم، وكم يكلفك ذلك، وكيف تبقي Airbnb وBooking.com وExpedia متزامنة."
 date: "2026-04-22"
-updated: "2026-10-26"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/the-double-booking-nightmare-how-to-sync-every-channel.webp"
@@ -93,7 +93,7 @@ Saudi Arabia adds three pressures to the sync problem.
 
 Accez brings [rentals, reservations and the availability calendar](/solutions/property-managers/#rentals) into one platform, so every booking lands in the same place:
 
-- **Channel sync for Airbnb, Booking.com and Expedia:** keep availability aligned across the three channels from one availability calendar.
+- **Channel sync for Airbnb, Booking.com and Expedia:** keep availability aligned across the three channels from one availability calendar through the optional channel manager add-on (SAR 112.50 a month, VAT included where it applies).
 - **Bulk price updates:** change prices across dates and units in one step instead of editing each listing by hand.
 - **Calendar import and export:** bring existing calendars in and take your data out whenever you need it.
 - **Reservations in one place:** see each stay with its timeline, payment and accepted policies, whichever channel it came from.
@@ -109,7 +109,7 @@ Accez brings [rentals, reservations and the availability calendar](/solutions/pr
 - One master calendar, connected channels, a side-door rule, consistent rates and a daily audit prevent most conflicts.
 - Have a written playbook for the rare double booking that still gets through.
 - In Saudi Arabia, licensing, seasonal peaks and chat-based date changes make tight sync even more important.
-- Accez keeps Airbnb, Booking.com and Expedia availability, reservations, pricing and guest messages in one place.
+- Accez keeps Airbnb, Booking.com and Expedia availability, reservations, pricing and guest messages in one place, with channel sync through the optional channel manager add-on.
 
 See how Accez keeps every channel on one calendar on the [property managers solution page](/solutions/property-managers/).
 
@@ -185,7 +185,7 @@ See how Accez keeps every channel on one calendar on the [property managers solu
 
 يجمع Accez [الإيجارات والحجوزات وتقويم التوفر](/ar/solutions/property-managers/#rentals) في منصة واحدة، لتصل كل الحجوزات إلى المكان نفسه:
 
-- **مزامنة القنوات مع Airbnb وBooking.com وExpedia:** أبقِ التوفر متوافقًا عبر القنوات الثلاث من تقويم توفر واحد.
+- **مزامنة القنوات مع Airbnb وBooking.com وExpedia:** أبقِ التوفر متوافقًا عبر القنوات الثلاث من تقويم توفر واحد عبر إضافة مدير القنوات الاختيارية (112.50 ريال شهريًا، شاملة ضريبة القيمة المضافة حيثما تنطبق).
 - **تحديث الأسعار بالجملة:** غيّر الأسعار لعدة تواريخ ووحدات بخطوة واحدة بدل تعديل كل إعلان يدويًا.
 - **استيراد التقويم وتصديره:** أدخل تقاويمك الحالية وصدّر بياناتك متى احتجت إليها.
 - **الحجوزات في مكان واحد:** اطلع على كل إقامة مع جدولها الزمني والدفع والسياسات المقبولة، أيًا كانت القناة التي جاءت منها.
@@ -201,6 +201,6 @@ See how Accez keeps every channel on one calendar on the [property managers solu
 - التقويم الرئيسي الواحد، والقنوات المرتبطة، وقاعدة الأبواب الجانبية، والأسعار المتسقة، والمراجعة اليومية تمنع معظم التضاربات.
 - جهّز خطة مكتوبة للحجز المزدوج النادر الذي قد يفلت رغم ذلك.
 - في السعودية، يجعل الترخيص وذروات المواسم وتغيير التواريخ عبر المحادثات المزامنة الدقيقة أكثر أهمية.
-- يجمع Accez توفر Airbnb وBooking.com وExpedia والحجوزات والأسعار ورسائل الضيوف في مكان واحد.
+- يجمع Accez توفر Airbnb وBooking.com وExpedia والحجوزات والأسعار ورسائل الضيوف في مكان واحد، مع مزامنة القنوات عبر إضافة مدير القنوات الاختيارية.
 
 اكتشف كيف يبقي Accez كل القنوات على تقويم واحد في [صفحة حلول مديري العقارات](/ar/solutions/property-managers/).

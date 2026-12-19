@@ -54,8 +54,8 @@ export const FAQS: FaqItem[] = [
   {
     category: 'pricingBilling',
     solution: 'property-managers',
-    question: `How is the ${FEE} platform fee worked out?`,
-    questionAr: `كيف تُحتسب رسوم المنصة ${FEE}؟`,
+    question: `How is the ${FEE} platform fee worked out on Accez property management?`,
+    questionAr: `كيف تُحتسب رسوم المنصة ${FEE} في أكسيز لإدارة العقارات؟`,
     answer:
       `It is ${FEE} of the amount paid through Accez for the unit reservation or service booking. For example, a SAR 200 booking paid online carries a SAR 6 platform fee, deducted from your payout. If you then refund SAR 100 of that booking to the customer, the fee drops to SAR 3. Reservations from Airbnb, Booking.com or Expedia carry no Accez platform fee.`,
     answerAr:
@@ -64,8 +64,8 @@ export const FAQS: FaqItem[] = [
   {
     category: 'pricingBilling',
     solution: 'property-managers',
-    question: 'What happens to the platform fee on refunds, cancellations and no shows?',
-    questionAr: 'ماذا يحدث لرسوم المنصة عند الاسترداد أو الإلغاء أو عدم الحضور؟',
+    question: 'What happens to the Accez property management platform fee on refunds, cancellations and no shows?',
+    questionAr: 'ماذا يحدث لرسوم منصة أكسيز لإدارة العقارات عند الاسترداد أو الإلغاء أو عدم الحضور؟',
     answer:
       `The platform fee follows the money you keep. If you refund a customer in full, the platform fee on that booking is reversed in full; a partial refund reduces it in proportion. A cancellation or no show where you keep nothing carries no platform fee. If you keep a deposit or a cancellation or no show charge, the fee is ${FEE} of the amount you keep. Processing fees on refunds follow the payment provider's own rules.`,
     answerAr:
@@ -94,8 +94,8 @@ export const FAQS: FaqItem[] = [
   {
     category: 'pricingBilling',
     solution: '3eesh-life',
-    question: `How is the ${FEE} platform fee worked out?`,
-    questionAr: `كيف تُحتسب رسوم المنصة ${FEE}؟`,
+    question: `How is the ${FEE} platform fee worked out on 3eesh.life?`,
+    questionAr: `كيف تُحتسب رسوم المنصة ${FEE} في 3eesh.life؟`,
     answer:
       `It is ${FEE} of what the customer pays for the booking; tips are not included and pass to you in full. For example, a SAR 200 booking paid online carries a SAR 6 platform fee, deducted from your payout. The same SAR 200 booking paid at your venue carries the same SAR 6, billed to you later. If you then refund SAR 100 of that booking to the customer, the fee drops to SAR 3.`,
     answerAr:
@@ -104,8 +104,8 @@ export const FAQS: FaqItem[] = [
   {
     category: 'pricingBilling',
     solution: '3eesh-life',
-    question: 'What happens to the platform fee on refunds, cancellations and no shows?',
-    questionAr: 'ماذا يحدث لرسوم المنصة عند الاسترداد أو الإلغاء أو عدم الحضور؟',
+    question: 'What happens to the 3eesh.life platform fee on refunds, cancellations and no shows?',
+    questionAr: 'ماذا يحدث لرسوم منصة 3eesh.life عند الاسترداد أو الإلغاء أو عدم الحضور؟',
     answer:
       `The platform fee follows the money you keep. If you refund a customer in full, the platform fee on that booking is reversed in full; a partial refund reduces it in proportion. A cancellation or no show where you keep nothing carries no platform fee. If you keep a deposit or a cancellation or no show charge, the fee is ${FEE} of the amount you keep. Processing fees on refunds follow the payment provider's own rules.`,
     answerAr:

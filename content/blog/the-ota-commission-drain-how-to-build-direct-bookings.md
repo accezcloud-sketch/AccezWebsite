@@ -8,6 +8,7 @@ metaDescriptionAr: "عمولات منصات الحجز تقتطع جزءًا م�
 excerpt: "Discover how to bypass OTA commissions and boost your direct bookings, reclaiming revenue and strengthening your property management business."
 excerptAr: "اكتشف كيفية تجاوز عمولات وكالات السفر عبر الإنترنت وزيادة حجوزاتك المباشرة، واستعادة الإيرادات وتعزيز أعمالك في إدارة العقارات."
 date: "2026-07-10"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/the-ota-commission-drain-how-to-build-direct-bookings.webp"
@@ -58,7 +59,7 @@ Accez.Cloud helps property managers run OTA and direct business side by side fro
 
 Here are the Accez.Cloud features that support a healthier booking mix:
 
-- **Availability Calendar and Channel Sync:** Sync availability with Airbnb, Booking.com and Expedia, update prices in bulk and import or export your calendar, so a direct booking never clashes with an OTA reservation.
+- **Availability Calendar and Channel Sync:** Sync availability with Airbnb, Booking.com and Expedia through the optional channel manager add-on, update prices in bulk and import or export your calendar, so a direct booking never clashes with an OTA reservation.
 - **Reservations in One Place:** Every stay has its own timeline, payment record and accepted policies, whichever channel it came from.
 - **Add-ons Sold With Stays:** Offer meals, cleaning and transport with a stay to raise the value of each booking.
 - **Guest Communication:** Use email templates for confirmations, check-ins and cancellations, send SMS messages and keep conversations in one inbox, so past guests hear from you directly.
@@ -121,7 +122,7 @@ See how Accez runs OTA and direct bookings side by side on the [property manager
 
 فيما يلي ميزات Accez.Cloud التي تدعم مزيجًا أفضل من الحجوزات:
 
-- **تقويم التوفر ومزامنة القنوات:** زامن التوفر مع Airbnb وBooking.com وExpedia، وحدّث الأسعار دفعة واحدة، واستورد تقويمك أو صدّره، حتى لا يتعارض حجز مباشر مع حجز من منصة.
+- **تقويم التوفر ومزامنة القنوات:** زامن التوفر مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، وحدّث الأسعار دفعة واحدة، واستورد تقويمك أو صدّره، حتى لا يتعارض حجز مباشر مع حجز من منصة.
 - **الحجوزات في مكان واحد:** لكل إقامة جدولها الزمني وسجل الدفع والسياسات المقبولة، أيًا كانت القناة التي جاءت منها.
 - **إضافات تُباع مع الإقامة:** قدّم الوجبات والتنظيف والنقل مع الإقامة لرفع قيمة كل حجز.
 - **التواصل مع الضيوف:** استخدم قوالب البريد الإلكتروني للتأكيدات وتسجيل الوصول والإلغاءات، وأرسل الرسائل النصية، واجمع المحادثات في صندوق وارد واحد، ليسمع منك الضيوف السابقون مباشرة.

@@ -8,6 +8,7 @@ metaDescriptionAr: "الوصول المتأخر والمفاتيح المفقو�
 excerpt: "Property managers are struggling to meet modern guest expectations for seamless, tech-driven check-ins. Discover how keyless entry and smart locks are the solution."
 excerptAr: "يواجه مديرو العقارات صعوبة في تلبية توقعات الضيوف الحديثة لتسجيل وصول سلس تدعمه التقنية. اكتشف كيف يقدّم الدخول بدون مفتاح والأقفال الذكية الحل."
 date: "2026-07-22"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/keyless-entry-and-smart-locks-the-self-check-in-setup-guests-expect.webp"
@@ -58,7 +59,7 @@ Access codes are usually issued from the smart lock maker's own app. The [Accez.
 - **Check-In Email Templates:** Send consistent check-in and confirmation emails that carry your arrival instructions, using templates instead of rewriting them for every guest. Our [guest messaging templates](/blog/the-guest-messaging-templates-every-vacation-rental-manager/) are a good starting point.
 - **SMS Messaging:** Reach guests on their phone with arrival details or last-minute updates.
 - **One Inbox for Conversations:** Keep guest questions in one place, so a late arrival who needs help gets a quick answer.
-- **Availability Calendar:** Keep stays synced with Airbnb, Booking.com and Expedia so arrival plans match the real calendar.
+- **Availability Calendar:** Keep stays synced with Airbnb, Booking.com and Expedia through the optional channel manager add-on, so arrival plans match the real calendar.
 
 Together with a reliable smart lock, this gives guests a smooth arrival and cuts the operational overhead of key handovers.
 
@@ -114,7 +115,7 @@ See the reservation and messaging tools around self check-in on the [property ma
 - **قوالب بريد تسجيل الوصول:** أرسل رسائل تأكيد وتسجيل وصول متسقة تتضمن تعليمات الوصول، باستخدام قوالب بدلاً من إعادة كتابتها لكل ضيف. وتعد [قوالب رسائل الضيوف](/ar/blog/the-guest-messaging-templates-every-vacation-rental-manager/) نقطة انطلاق جيدة.
 - **الرسائل النصية:** تواصل مع الضيوف على هواتفهم بتفاصيل الوصول أو التحديثات في اللحظة الأخيرة.
 - **صندوق وارد واحد للمحادثات:** اجمع أسئلة الضيوف في مكان واحد، ليحصل الضيف المتأخر الذي يحتاج إلى مساعدة على رد سريع.
-- **تقويم التوفر:** أبقِ الإقامات متزامنة مع Airbnb وBooking.com وExpedia لتتطابق خطط الوصول مع التقويم الفعلي.
+- **تقويم التوفر:** أبقِ الإقامات متزامنة مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية لتتطابق خطط الوصول مع التقويم الفعلي.
 
 ومع قفل ذكي موثوق، يمنح ذلك الضيوف وصولاً سلسًا ويقلل العبء التشغيلي لتسليم المفاتيح.
 

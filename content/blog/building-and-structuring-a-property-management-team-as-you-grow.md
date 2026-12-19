@@ -9,6 +9,7 @@ primaryKeyword: "property management team structure"
 excerpt: "As a property management business grows, the small team that did everything starts to buckle. This guide covers when to hire, which roles to specialize first and how to keep communication and work flowing as the team gets bigger."
 excerptAr: "مع نمو نشاط إدارة العقارات يبدأ الفريق الصغير الذي كان ينجز كل شيء بالتعثر. يشرح هذا الدليل متى توظف، وأي الأدوار تخصصها أولًا، وكيف تحافظ على سلاسة التواصل والعمل مع كبر الفريق."
 date: "2026-11-03"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/building-and-structuring-a-property-management-team-as-you-grow.webp"
@@ -89,7 +90,7 @@ If you manage serviced apartments or short-term stays, guest communication and t
 Accez gives a growing team one place to work, so roles stay clear and information does not get lost between people.
 
 - **Staff and Roles:** Add team members and give each one a role, so access follows the job and every function has a clear owner.
-- **Reservations and Channel Sync:** Manage bookings from Airbnb, Booking.com and Expedia in one calendar, so the whole team sees the same availability.
+- **Reservations and Channel Sync:** Manage bookings from Airbnb, Booking.com and Expedia in one calendar through the optional channel manager add-on, so the whole team sees the same availability.
 - **Leases and Rent Payments:** See which rent payments are paid and which are still due on each long-term contract.
 - **Work Orders:** Follow maintenance from request to done, so the maintenance coordinator always knows what is open.
 - **Owners and Payouts:** Keep statements and payouts per owner, so owner relations and finance work from the same figures.
@@ -198,7 +199,7 @@ See how a growing team works from one system on the [property managers solution 
 تمنح أكسيز الفريق المتنامي مكانًا واحدًا للعمل، فتبقى الأدوار واضحة ولا تضيع المعلومات بين الأشخاص.
 
 - **الموظفون والأدوار:** أضف أعضاء الفريق وامنح كلًّا منهم دورًا، فتتبع الصلاحيات الوظيفة ويكون لكل مهمة مسؤول واضح.
-- **الحجوزات ومزامنة القنوات:** أدر حجوزات Airbnb وBooking.com وExpedia في تقويم واحد، فيرى الفريق كله التوفر نفسه.
+- **الحجوزات ومزامنة القنوات:** أدر حجوزات Airbnb وBooking.com وExpedia في تقويم واحد عبر إضافة مدير القنوات الاختيارية، فيرى الفريق كله التوفر نفسه.
 - **عقود الإيجار ودفعات الإيجار:** اعرف أي دفعات الإيجار سُددت وأيها ما زال مستحقًا في كل عقد طويل المدى.
 - **أوامر العمل:** تابع الصيانة من الطلب حتى الإنجاز، فيعرف منسق الصيانة دائمًا ما هو مفتوح.
 - **الملاك والمدفوعات:** احفظ الكشوفات والمدفوعات لكل مالك، فتعمل علاقات الملاك والمالية من الأرقام نفسها.

@@ -9,6 +9,7 @@ primaryKeyword: "rate shopping property pricing"
 excerpt: "Effective property pricing in Saudi Arabia requires more than just looking at your own costs. It means understanding the market through strategic rate shopping and building accurate competitive sets. This guide helps you price against your real rivals."
 excerptAr: "التسعير الفعال للعقارات في المملكة العربية السعودية يتطلب أكثر من مجرد النظر إلى تكاليفك الخاصة. إنه يعني فهم السوق من خلال الرصد الاستراتيجي للأسعار وبناء مجموعات تنافسية دقيقة. هذا الدليل يساعدك على التسعير في مواجهة منافسيك الحقيقيين."
 date: "2026-09-18"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/rate-shopping-and-comp-sets-pricing-against-your-real-competition.webp"
@@ -68,7 +69,7 @@ Furthermore, the rapid adoption of digital platforms and services in Saudi Arabi
 
 Accez.Cloud does not shop competitor rates for you, but its [property management tools](/solutions/property-managers/#rentals) give you one place to act on what your comp set tells you and to see the results.
 
-- **Availability calendar and channel sync**: Keep availability in sync with Airbnb, Booking.com and Expedia, and apply bulk price updates on the calendar when your comp set moves.
+- **Availability calendar and channel sync**: Keep availability in sync with Airbnb, Booking.com and Expedia through the optional channel manager add-on, and apply bulk price updates on the calendar when your comp set moves.
 - **Properties overview**: See revenue, residents, units and work orders for each property, so you can check whether a price change is paying off.
 - **Sales and projects**: Track each sale unit's status, price and buyer, grouped by project, to see which price points are moving.
 - **Owners and payouts**: Statements and payouts per owner give owners a clear view of what each property earns.
@@ -154,7 +155,7 @@ See how bulk price updates and the properties overview work on the [property man
 
 لا يرصد Accez.Cloud أسعار المنافسين نيابةً عنك، لكن [أدوات إدارة العقارات](/ar/solutions/property-managers/#rentals) فيه تمنحك مكانًا واحدًا لتطبيق ما تكشفه مجموعتك التنافسية ومتابعة النتائج.
 
-- **تقويم الإتاحة ومزامنة القنوات**: حافظ على تزامن الإتاحة مع Airbnb وBooking.com وExpedia، وطبّق تحديثات الأسعار المجمّعة على التقويم عندما تتغير أسعار مجموعتك التنافسية.
+- **تقويم الإتاحة ومزامنة القنوات**: حافظ على تزامن الإتاحة مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، وطبّق تحديثات الأسعار المجمّعة على التقويم عندما تتغير أسعار مجموعتك التنافسية.
 - **نظرة عامة على العقارات**: اطّلع على الإيرادات والمقيمين والوحدات وأوامر العمل لكل عقار، لتتحقق مما إذا كان تغيير السعر يؤتي ثماره.
 - **المبيعات والمشاريع**: تابع حالة كل وحدة معروضة للبيع وسعرها ومشتريها، مجمّعة حسب المشروع، لترى أي مستويات الأسعار تلقى إقبالًا.
 - **المالكون والمدفوعات**: تمنح الكشوفات والمدفوعات لكل مالك صورة واضحة عمّا يحققه كل عقار.

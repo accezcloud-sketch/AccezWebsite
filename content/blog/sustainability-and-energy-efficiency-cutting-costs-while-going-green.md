@@ -9,6 +9,7 @@ primaryKeyword: "sustainability and energy efficiency property operations"
 excerpt: "Embracing sustainability and energy efficiency in property operations offers a dual benefit: it reduces environmental impact and, crucially, drives down operational costs for property managers and owners."
 excerptAr: "إن تبني الاستدامة وكفاءة الطاقة في العمليات العقارية يوفر فائدة مزدوجة: فهو يقلل من التأثير البيئي، والأهم من ذلك، أنه يقلل من التكاليف التشغيلية لمديري وملاك العقارات."
 date: "2026-10-26"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/sustainability-and-energy-efficiency-cutting-costs-while-going-green.webp"
@@ -60,7 +61,7 @@ The Kingdom’s focus on digital transformation also plays a crucial role. Smart
 
 Accez.Cloud provides an integrated solution designed to streamline property operations, enabling managers and operators to achieve both cost savings and greater efficiency through digital transformation.
 
-- **Reservations and Channel Sync:** Manage bookings from Airbnb, Booking.com and Expedia on one availability calendar, so you always know which units are occupied and which can be set to save energy while empty.
+- **Reservations and Channel Sync:** Manage bookings from Airbnb, Booking.com and Expedia on one availability calendar through the optional channel manager add-on, so you always know which units are occupied and which can be set to save energy while empty.
 - **Work Orders and Maintenance:** Track maintenance from request to done, ensuring that equipment like HVAC systems and plumbing are kept in optimal, energy-efficient condition, preventing costly breakdowns and waste.
 - **Resident Communications:** Use one inbox, email templates and SMS messaging to share energy-saving tips, promote sustainable practices, and gather feedback from residents and guests.
 - **Owner Management, Statements and Payouts:** Streamline financial operations, freeing up resources that can be reinvested in sustainability initiatives.
@@ -137,7 +138,7 @@ See how work orders and the properties overview help you plan upgrades on the [p
 
 توفر Accez.Cloud حلاً متكاملاً مصممًا لتبسيط العمليات العقارية، مما يمكّن المديرين والمشغلين من تحقيق وفورات في التكاليف وزيادة الكفاءة من خلال التحول الرقمي.
 
-- **الحجوزات ومزامنة القنوات:** إدارة حجوزات Airbnb وBooking.com وExpedia في تقويم إتاحة واحد، فتعرف دائمًا الوحدات المشغولة والوحدات التي يمكن ضبطها لتوفير الطاقة أثناء خلوها.
+- **الحجوزات ومزامنة القنوات:** إدارة حجوزات Airbnb وBooking.com وExpedia في تقويم إتاحة واحد عبر إضافة مدير القنوات الاختيارية، فتعرف دائمًا الوحدات المشغولة والوحدات التي يمكن ضبطها لتوفير الطاقة أثناء خلوها.
 - **أوامر العمل والصيانة:** متابعة الصيانة من الطلب حتى الإنجاز، مما يضمن أن المعدات مثل أنظمة التدفئة والتهوية وتكييف الهواء والسباكة في حالة مثالية وفعالة من حيث استهلاك الطاقة، مما يمنع الأعطال المكلفة والهدر.
 - **التواصل مع السكان:** استخدم صندوق وارد موحدًا وقوالب البريد الإلكتروني والرسائل النصية لمشاركة نصائح توفير الطاقة، وتعزيز الممارسات المستدامة، وجمع ملاحظات السكان والضيوف.
 - **إدارة الملاك، البيانات المالية، والمدفوعات:** تبسيط العمليات المالية، مما يوفر موارد يمكن إعادة استثمارها في مبادرات الاستدامة.

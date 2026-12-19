@@ -9,6 +9,7 @@ primaryKeyword: "convince owners to switch to digital platform"
 excerpt: "Switching to digital platforms can unlock significant operational efficiencies and transparency for property owners. This guide offers strategies to overcome skepticism and demonstrate the tangible benefits of modern property management technology."
 excerptAr: "يمكن أن يؤدي التحول إلى المنصات الرقمية إلى تحقيق كفاءة تشغيلية وشفافية كبيرة لملاك العقارات. يقدم هذا الدليل استراتيجيات للتغلب على الشكوك وإظهار الفوائد الملموسة لتقنيات إدارة العقارات الحديثة."
 date: "2026-08-19"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/how-to-convince-skeptical-owners-to-switch-to-a-digital-platform.webp"
@@ -59,7 +60,7 @@ Moreover, the Kingdom is highly connected: internet penetration reached 99% in 2
 
 The [Accez property management solution](/solutions/property-managers/) gives property managers one platform to run operations and show owners exactly what is happening with their assets, which addresses many of the concerns behind owner skepticism.
 
-- **Reservations and Channel Sync:** Manage bookings from Airbnb, Booking.com and Expedia on one synced availability calendar, reducing administrative burden.
+- **Reservations and Channel Sync:** Manage bookings from Airbnb, Booking.com and Expedia on one synced availability calendar through the optional channel manager add-on, reducing administrative burden.
 - **Owners, Statements and Payouts:** Produce clear statements and payouts per owner, so every owner can see what their property earned.
 - **Rentals and Sales:** Manage rental units and sale units in one place, with a sales path that runs through to the signed contract.
 - **Leases and Rent Payments:** Keep long-term leases on record and see which rent payments are paid and which are due.
@@ -141,7 +142,7 @@ See the statements and payouts you can show owners on the [property managers sol
 
 يمنح [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) مديري العقارات منصة واحدة لإدارة العمليات وإطلاع الملاك بدقة على ما يحدث في أصولهم، وهذا يعالج كثيراً من المخاوف التي تقف وراء تشكك الملاك.
 
-- **الحجوزات ومزامنة القنوات:** أدر الحجوزات القادمة من Airbnb وBooking.com وExpedia على تقويم إتاحة واحد متزامن، مما يقلل العبء الإداري.
+- **الحجوزات ومزامنة القنوات:** أدر الحجوزات القادمة من Airbnb وBooking.com وExpedia على تقويم إتاحة واحد متزامن عبر إضافة مدير القنوات الاختيارية، مما يقلل العبء الإداري.
 - **الملاك وكشوف الحساب والمدفوعات:** أصدر كشوف حساب واضحة ومدفوعات لكل مالك، ليعرف كل مالك ما حققه عقاره.
 - **الإيجارات والمبيعات:** أدر وحدات الإيجار ووحدات البيع في مكان واحد، مع مسار مبيعات يمتد حتى توقيع العقد.
 - **عقود الإيجار ودفعات الإيجار:** احتفظ بعقود الإيجار طويلة الأجل واعرف الدفعات المسددة والمستحقة.

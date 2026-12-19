@@ -283,7 +283,8 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           <p>
             <strong>Bookings paid at the venue.</strong> Where a customer books through 3eesh.life and
             pays you at the venue rather than through the platform, the 3% platform fee is still due
-            and we bill it to you later. For this you must keep a credit card or bank account on file
+            and we bill it to you later, on the booking price shown in 3eesh.life after any discount.
+            Bookings you mark as cancelled or as a no-show, where you keep nothing, are not billed. For this you must keep a credit card or bank account on file
             with us, or sign an agreement with us to be invoiced. The card or bank account is held
             and processed by our payment processor (Stripe or Tap). When you add the card or bank
             account for this purpose, you authorise us to charge it for these fees. Unpaid fees
@@ -306,10 +307,10 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           <Only for="sp" as="li">
             where a booking is taken with a deposit, the fee is still 3% of the booking value: the
             part on the deposit is charged when the deposit is paid, and the rest is billed to you
-            later, as for bookings paid at the venue; and
+            later if the booking goes ahead, as for bookings paid at the venue; and
           </Only>
           <li>
-            where a booking is refunded, cancelled or a no-show, the fee follows the money you
+            where a booking is refunded or cancelled, or the customer does not show up, the fee follows the money you
             keep, as set out in section <SectionNo to="refunds" />.
           </li>
         </ul>
@@ -427,7 +428,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           </li>
         </ul>
         <p>
-          Payment processing fees on a refunded payment follow the payment processor&apos;s own
+          A refund of the full amount you approve counts as a full refund, even where the payment processor keeps its own fee. Payment processing fees on a refunded payment follow the payment processor&apos;s own
           rules, and we cannot promise they are returned.
         </p>
         <p>

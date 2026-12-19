@@ -8,6 +8,7 @@ metaDescriptionAr: "تعلّم إنشاء الوحدات طويلة وقصيرة
 excerpt: "Guide to creating and managing rental units in Accez.Cloud. Learn about long-term vs short-term units, pricing, lease management, and tenant assignments."
 excerptAr: "دليل لإنشاء وإدارة الوحدات الإيجارية في Accez.Cloud. تعرف على الوحدات طويلة وقصيرة الأجل والتسعير وإدارة العقود وتعيين المستأجرين."
 date: "2024-12-18"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/how-to-create-manage-units-accez-cloud.webp"
@@ -36,7 +37,7 @@ Accez.Cloud supports two fundamentally different unit types, and the choice you 
 
 **Long-Term Units**: Designed for traditional residential rentals, monthly or annual leases with specific tenants assigned to each unit. These units track lease start and end dates, rental pricing, and tenant information. They're the right choice for apartments, villas, and any unit rented on a lease agreement.
 
-**Short-Term Units**: Built for vacation rentals, furnished apartments, and flexible booking arrangements. These units support nightly or weekly bookings, an availability calendar with bulk price updates, and guest management. If you list on Airbnb, Booking.com or Expedia, short-term units can sync with those channels.
+**Short-Term Units**: Built for vacation rentals, furnished apartments, and flexible booking arrangements. These units support nightly or weekly bookings, an availability calendar with bulk price updates, and guest management. If you list on Airbnb, Booking.com or Expedia, short-term units can sync with those channels through the optional channel manager add-on.
 
 ![Availability calendar for a short-term unit in Accez, with the Sync Channels, Bulk Update, Export and Import buttons](/product/pm/en/availability-calendar-1400.webp)
 
@@ -208,7 +209,7 @@ With your units created, you're ready to:
 
 - **Set up work order management** for maintenance requests, see our [work order tutorial](/blog/how-to-create-manage-work-orders-accez-cloud/)
 - **Set up add-ons** such as cleaning or transport for short-term stays
-- **Sync Airbnb, Booking.com and Expedia** for short-term units
+- **Sync Airbnb, Booking.com and Expedia** for short-term units through the optional channel manager add-on
 - **Start tracking metrics** like occupancy rates and rental income across your portfolio
 
 ![Add-ons catalog in Accez with food and beverages, cleaning and transport add-ons assigned to a property's units](/product/pm/en/add-ons-1400.webp)
@@ -238,7 +239,7 @@ To see everything else the platform covers, visit the [property managers solutio
 
 **الوحدات طويلة الأجل**: مصممة للإيجارات السكنية التقليدية مع عقود الإيجار وتعيينات المستأجرين وفترات الإقامة الممتدة.
 
-**الوحدات قصيرة الأجل**: مثالية لإيجارات العطلات والإقامات المؤقتة وترتيبات الحجز المرنة، ويمكن مزامنتها مع Airbnb وBooking.com وExpedia.
+**الوحدات قصيرة الأجل**: مثالية لإيجارات العطلات والإقامات المؤقتة وترتيبات الحجز المرنة، ويمكن مزامنتها مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية.
 
 ![تقويم التوفر لوحدة قصيرة الأجل في أكسيز مع أزرار مزامنة القنوات والتحديث الجماعي والتصدير والاستيراد](/product/pm/ar/availability-calendar-1400.webp)
 
@@ -355,7 +356,7 @@ To see everything else the platform covers, visit the [property managers solutio
 
 - إعداد إدارة أوامر العمل لطلبات الصيانة، راجع [درس أوامر العمل](/ar/blog/how-to-create-manage-work-orders-accez-cloud/)
 - إعداد الإضافات مثل التنظيف أو النقل للإقامات القصيرة
-- مزامنة Airbnb وBooking.com وExpedia للوحدات قصيرة الأجل
+- مزامنة Airbnb وBooking.com وExpedia للوحدات قصيرة الأجل عبر إضافة مدير القنوات الاختيارية
 
 ![كتالوج الإضافات في أكسيز مع إضافات الطعام والمشروبات والتنظيف والنقل المخصصة لوحدات العقار](/product/pm/ar/add-ons-1400.webp)
 

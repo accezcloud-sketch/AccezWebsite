@@ -8,7 +8,7 @@ metaDescriptionAr: "يقيّم الضيوف تسجيل الوصول والتوا
 excerpt: "Many review points are decided before the guest opens the door. Here is how to run the journey from booking to arrival, including late check-ins, so it earns better reviews."
 excerptAr: "تُحسم نقاط كثيرة في التقييم قبل أن يفتح الضيف الباب. إليك كيف تدير الرحلة من الحجز حتى الوصول، بما فيها الوصول المتأخر، لتكسب تقييمات أفضل."
 date: "2026-07-26"
-updated: "2026-10-26"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/first-impressions-how-the-booking-to-arrival-experience-makes-or-breaks-reviews.webp"
@@ -105,7 +105,7 @@ The [Accez rentals tools for property managers](/solutions/property-managers/#re
 - **SMS messaging:** send short arrival updates by SMS, which guests can read even when they are not checking email.
 - **One inbox for conversations:** keep guest messages in a single inbox instead of scattered across personal phones.
 - **Reservations with full context:** each stay has its timeline, payment and accepted policies, so whoever handles the arrival sees the whole picture.
-- **Synced availability calendar:** bookings from Airbnb, Booking.com and Expedia land on one calendar, which helps prevent double bookings and plan cleaning before each arrival.
+- **Synced availability calendar:** bookings from Airbnb, Booking.com and Expedia land on one calendar through the optional channel manager add-on, which helps prevent double bookings and plan cleaning before each arrival.
 - **Work orders:** track repairs from request to done, so the unit is ready when the guest arrives.
 - **Online payments and add-ons:** take payment through Stripe or Tap before arrival, and sell transport, meals or extra cleaning with the stay so arrival needs are sorted before the guest travels.
 
@@ -118,7 +118,7 @@ The [Accez rentals tools for property managers](/solutions/property-managers/#re
 - Late check-ins need their own plan: known arrival times, a flexible window, an on-call contact and tested access.
 - A unit that is ready on time and a calendar without double bookings are the foundation of a good arrival.
 - A follow-up message after check-in catches problems before they become reviews.
-- Accez brings templates, SMS, one inbox, reservations, a synced calendar, work orders and payments together.
+- Accez brings templates, SMS, one inbox, reservations, a calendar synced through the optional channel manager add-on, work orders and payments together.
 
 See how Accez keeps every step from booking to arrival in one place on the [property managers solution page](/solutions/property-managers/).
 
@@ -207,7 +207,7 @@ See how Accez keeps every step from booking to arrival in one place on the [prop
 - **الرسائل النصية:** أرسل تحديثات وصول قصيرة عبر الرسائل النصية، يقرؤها الضيوف حتى إن لم يتفقدوا بريدهم.
 - **صندوق وارد واحد للمحادثات:** اجمع رسائل الضيوف في صندوق وارد واحد بدل تشتتها بين الهواتف الشخصية.
 - **حجوزات بسياقها الكامل:** لكل إقامة جدولها الزمني والدفع والسياسات المقبولة، فيرى من يتولى الوصول الصورة كاملة.
-- **تقويم توفر متزامن:** تصل الحجوزات من Airbnb وBooking.com وExpedia إلى تقويم واحد، مما يساعد على منع الحجز المزدوج وتخطيط التنظيف قبل كل وصول.
+- **تقويم توفر متزامن:** تصل الحجوزات من Airbnb وBooking.com وExpedia إلى تقويم واحد عبر إضافة مدير القنوات الاختيارية، مما يساعد على منع الحجز المزدوج وتخطيط التنظيف قبل كل وصول.
 - **أوامر العمل:** تابع الإصلاحات من الطلب حتى الإنجاز، لتكون الوحدة جاهزة عند وصول الضيف.
 - **المدفوعات الإلكترونية والإضافات:** استقبل الدفع عبر Stripe أو Tap قبل الوصول، وبِع التوصيل أو الوجبات أو التنظيف الإضافي مع الإقامة لتُرتب احتياجات الوصول قبل سفر الضيف.
 
@@ -220,6 +220,6 @@ See how Accez keeps every step from booking to arrival in one place on the [prop
 - يحتاج الوصول المتأخر إلى خطة خاصة: موعد وصول معروف، ونافذة مرنة، وجهة اتصال مناوبة، ودخول مُختبر.
 - الوحدة الجاهزة في موعدها والتقويم الخالي من الحجز المزدوج هما أساس الوصول الجيد.
 - رسالة المتابعة بعد تسجيل الوصول تلتقط المشكلات قبل أن تتحول إلى تقييمات.
-- يجمع Accez القوالب والرسائل النصية وصندوق الوارد الواحد والحجوزات والتقويم المتزامن وأوامر العمل والمدفوعات معًا.
+- يجمع Accez القوالب والرسائل النصية وصندوق الوارد الواحد والحجوزات والتقويم المتزامن عبر إضافة مدير القنوات الاختيارية وأوامر العمل والمدفوعات معًا.
 
 اكتشف كيف يجمع Accez كل خطوة من الحجز حتى الوصول في مكان واحد في [صفحة حلول مديري العقارات](/ar/solutions/property-managers/).

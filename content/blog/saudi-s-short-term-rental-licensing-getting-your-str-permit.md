@@ -9,6 +9,7 @@ primaryKeyword: "saudi short term rental license"
 excerpt: "Navigating Saudi Arabia's short-term rental licensing can be complex. This guide provides a clear path to obtaining your STR permit efficiently, avoiding common pitfalls."
 excerptAr: "قد يكون التعامل مع لوائح ترخيص الإيجارات قصيرة الأجل في السعودية أمرًا معقدًا. يقدم هذا الدليل مسارًا واضحًا للحصول على تصريح الإيجار الخاص بك بكفاءة، وتجنب الأخطاء الشائعة."
 date: "2026-09-06"
+updated: "2026-12-19"
 reviewed: "2026-10-26"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
@@ -58,7 +59,7 @@ Seasonal demand, particularly around Ramadan, Hajj and Umrah, underscores the ne
 
 The license itself is issued by the Ministry of Tourism, and Accez.Cloud does not apply for it on your behalf. Once your units are licensed, the [Accez.Cloud property management solution](/solutions/property-managers/#rentals) helps you run them in an organized way.
 
-- **Channel Sync:** Connect Airbnb, Booking.com and Expedia to one availability calendar, so every booking is accounted for and double bookings are avoided.
+- **Channel Sync:** Connect Airbnb, Booking.com and Expedia to one availability calendar through the optional channel manager add-on, so every booking is accounted for and double bookings are avoided.
 - **Reservations:** See each stay with its timeline, payment and accepted policies, giving you a clear record of who stayed and when.
 - **Availability Calendar:** Update prices in bulk and import or export availability as you add or pause units.
 - **Work Orders:** Track maintenance and safety jobs from request to done, so issues are fixed before the next guest arrives.
@@ -137,7 +138,7 @@ See how Accez helps you run licensed units on the [property managers solution pa
 
 تصدر وزارة السياحة الترخيص نفسه، ولا يتقدم Accez.Cloud بطلبه نيابة عنك. وبعد ترخيص وحداتك، يساعدك [حل إدارة العقارات من Accez.Cloud](/ar/solutions/property-managers/#rentals) على تشغيلها بشكل منظم.
 
-- **مزامنة القنوات:** اربط Airbnb وBooking.com وExpedia بتقويم إتاحة واحد، ليُحتسب كل حجز وتتجنب الحجز المزدوج.
+- **مزامنة القنوات:** اربط Airbnb وBooking.com وExpedia بتقويم إتاحة واحد عبر إضافة مدير القنوات الاختيارية، ليُحتسب كل حجز وتتجنب الحجز المزدوج.
 - **الحجوزات:** اطلع على كل إقامة مع جدولها الزمني ودفعتها والسياسات المقبولة، ليكون لديك سجل واضح بمن أقام ومتى.
 - **تقويم الإتاحة:** حدّث الأسعار دفعة واحدة واستورد الإتاحة أو صدّرها عند إضافة وحدات أو إيقافها.
 - **أوامر العمل:** تابع أعمال الصيانة والسلامة من الطلب حتى الإنجاز، لتُصلح المشكلات قبل وصول الضيف التالي.

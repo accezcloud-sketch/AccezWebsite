@@ -9,6 +9,7 @@ primaryKeyword: "corporate housing"
 excerpt: "Securing long-term corporate housing clients is crucial for steady occupancy. This strategy offers reliable income streams and reduces the constant churn of short-term bookings. By understanding and catering to the unique needs of business travelers and relocating employees, property managers can unlock a valuable and consistent revenue source."
 excerptAr: "يعد تأمين عملاء الإسكان المؤسسي على المدى الطويل أمرًا بالغ الأهمية للإشغال المستقر. توفر هذه الاستراتيجية تدفقات دخل موثوقة وتقلل من الاضطراب المستمر للحجوزات قصيرة الأجل. من خلال فهم وتلبية الاحتياجات الفريدة للمسافرين من رجال الأعمال والموظفين المنتقلين، يمكن لمديري العقارات فتح مصدر دخل قيّم ومتسق."
 date: "2026-09-24"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/corporate-housing-landing-long-stay-business-clients.webp"
@@ -58,7 +59,7 @@ The Kingdom is actively embracing digital transformation and streamlined service
 
 Accez.Cloud gives property managers one place to run [both short stays and long-term leases](/solutions/property-managers/#rentals), which is exactly the mix a corporate housing business needs.
 
-- **Booking channels and availability calendar**: Sync availability with Airbnb, Booking.com and Expedia, so units held for a corporate client are never sold twice.
+- **Booking channels and availability calendar**: Sync availability with Airbnb, Booking.com and Expedia through the optional channel manager add-on, so units held for a corporate client are never sold twice.
 - **Leases and rent payments**: Record long-term contracts for corporate tenants and see which rent is paid and which is due.
 - **Billing and payments**: Issue invoices and track revenue and refunds, which companies need for their own approvals.
 - **Add-ons sold with stays**: Offer cleaning, meals or transport as part of a stay, the building blocks of a corporate service package.
@@ -138,7 +139,7 @@ See how Accez runs short stays and long-term leases side by side on the [propert
 
 تمنح Accez.Cloud مديري العقارات مكانًا واحدًا لإدارة [الإقامات القصيرة وعقود الإيجار الطويلة معًا](/ar/solutions/property-managers/#rentals)، وهو بالضبط المزيج الذي يحتاجه نشاط الإسكان المؤسسي.
 
-- **قنوات الحجز وتقويم التوفر**: زامن التوفر مع Airbnb وBooking.com وExpedia، حتى لا تُباع الوحدات المحجوزة لعميل مؤسسي مرتين.
+- **قنوات الحجز وتقويم التوفر**: زامن التوفر مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، حتى لا تُباع الوحدات المحجوزة لعميل مؤسسي مرتين.
 - **عقود الإيجار ودفعات الإيجار**: سجّل العقود طويلة الأجل للمستأجرين من الشركات واعرف الإيجار المدفوع والمستحق.
 - **الفوترة والمدفوعات**: أصدر الفواتير وتابع الإيرادات والمبالغ المستردة، وهو ما تحتاجه الشركات لاعتماداتها الداخلية.
 - **الإضافات المباعة مع الإقامات**: اعرض التنظيف أو الوجبات أو النقل ضمن الإقامة، وهي اللبنات الأساسية لحزمة خدمات مؤسسية.

@@ -78,7 +78,7 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
   })
 
   it('gives the worked examples from the spec: PM online and refund, 3eesh.life all three', () => {
-    const worked = (solution: string) => pricingFaqsFor(solution).find((f) => f.question === 'How is the 3% platform fee worked out?')!
+    const worked = (solution: string) => pricingFaqsFor(solution).find((f) => f.question.startsWith('How is the 3% platform fee worked out'))!
     const pm = worked('property-managers')
     const sp = worked('3eesh-life')
     for (const f of [pm, sp]) {

@@ -8,6 +8,7 @@ metaDescriptionAr: "الأسعار الثابتة تضيّع عليك إيراد
 excerpt: "Property managers often struggle with static rental pricing, leaving potential revenue unrealized. This guide explores dynamic pricing and how Accez.cloud helps you apply your rates faster."
 excerptAr: "كثيرًا ما يُضيّع التسعير الثابت على مديري العقارات إيرادات كان بالإمكان تحقيقها. يشرح هذا الدليل التسعير الديناميكي وكيف يساعدك Accez.cloud على تطبيق أسعارك بسرعة أكبر."
 date: "2026-07-08"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/dynamic-pricing-101-how-to-stop-leaving-money-on-the-table-e.webp"
@@ -59,7 +60,7 @@ For short-term stays, seasonal demand spikes around Hajj and Umrah present signi
 Accez.Cloud does not set your prices for you. You decide the strategy; Accez makes it fast to apply and keeps every channel in line with it. The [Accez property management solution for rentals](/solutions/property-managers/#rentals) gives you:
 
 - **Availability Calendar with Bulk Price Updates**: Change rates for many dates and units at once instead of editing night by night, and import or export your calendar.
-- **Channel Sync**: Keep the rates and availability you set aligned across Airbnb, Booking.com and Expedia from one calendar.
+- **Channel Sync**: Keep the rates and availability you set aligned across Airbnb, Booking.com and Expedia from one calendar through the optional channel manager add-on.
 - **Reservations in One Place**: See each stay with its timeline, payment and accepted policies, so you can read your booking pace before you change prices.
 - **Add-ons Sold with Stays**: Offer meals, cleaning or transport alongside the booking to lift revenue per stay without touching the nightly rate.
 - **Properties Overview**: Review revenue, residents, units and work orders per property to see which properties need a pricing rethink.
@@ -74,7 +75,7 @@ With the mechanics handled, you can spend your time on the pricing decisions the
 - Understanding market segmentation and demand elasticity is crucial for effective dynamic pricing.
 - Saudi Arabia's market, with Vision 2030 and high digital adoption, offers unique opportunities for dynamic pricing of short-term stays, while long-term lease rents follow the Ejar contract and local rules such as the Riyadh rent freeze.
 - Seasonal demand around Hajj and Umrah provides predictable windows for revenue optimization.
-- Accez.Cloud lets you apply rate changes in bulk on one availability calendar and keep Airbnb, Booking.com and Expedia in sync.
+- Accez.Cloud lets you apply rate changes in bulk on one availability calendar and keep Airbnb, Booking.com and Expedia in sync through the optional channel manager add-on.
 - Implementing dynamic pricing can lead to significant increases in rental income and profitability.
 
 See how bulk price updates and channel sync work on the [property managers solution page](/solutions/property-managers/).
@@ -120,7 +121,7 @@ See how bulk price updates and channel sync work on the [property managers solut
 لا تحدد Accez.Cloud أسعارك نيابة عنك. أنت تضع الاستراتيجية، وتجعل Accez تطبيقها سريعًا وتُبقي كل القنوات متوافقة معها. يوفر لك [حل Accez لإدارة العقارات المؤجرة](/ar/solutions/property-managers/#rentals) ما يلي:
 
 - **تقويم التوفر مع تحديث الأسعار بالجملة**: غيّر الأسعار لعدة تواريخ ووحدات دفعة واحدة بدلًا من التعديل ليلة بليلة، واستورد تقويمك أو صدّره.
-- **مزامنة القنوات**: حافظ على توافق الأسعار والتوفر الذي تحدده عبر Airbnb وBooking.com وExpedia من تقويم واحد.
+- **مزامنة القنوات**: حافظ على توافق الأسعار والتوفر الذي تحدده عبر Airbnb وBooking.com وExpedia من تقويم واحد عبر إضافة مدير القنوات الاختيارية.
 - **الحجوزات في مكان واحد**: اطلع على كل إقامة بجدولها الزمني ودفعتها والسياسات المقبولة، لتقرأ وتيرة الحجز قبل تغيير الأسعار.
 - **إضافات تُباع مع الإقامة**: قدّم الوجبات أو التنظيف أو النقل مع الحجز لرفع الإيراد لكل إقامة دون المساس بسعر الليلة.
 - **نظرة عامة على العقارات**: راجع الإيرادات والمقيمين والوحدات وأوامر العمل لكل عقار لتعرف أي العقارات تحتاج إلى إعادة نظر في التسعير.
@@ -135,7 +136,7 @@ See how bulk price updates and channel sync work on the [property managers solut
 - فهم تقسيم السوق ومرونة الطلب أمر بالغ الأهمية للتسعير الديناميكي الفعال.
 - يوفر سوق المملكة العربية السعودية، مع رؤية 2030 والاعتماد الرقمي العالي، فرصًا فريدة للتسعير الديناميكي للإقامات القصيرة، بينما تخضع أجرة العقود الطويلة لعقد "إيجار" وللقواعد المحلية مثل تجميد الإيجارات في الرياض.
 - يوفر الطلب الموسمي حول الحج والعمرة نوافذ يمكن التنبؤ بها لتحسين الإيرادات.
-- تتيح لك Accez.Cloud تطبيق تغييرات الأسعار بالجملة من تقويم توفر واحد، مع مزامنة Airbnb وBooking.com وExpedia.
+- تتيح لك Accez.Cloud تطبيق تغييرات الأسعار بالجملة من تقويم توفر واحد، مع مزامنة Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية.
 - يمكن أن يؤدي تطبيق التسعير الديناميكي إلى زيادة كبيرة في دخل الإيجار والربحية.
 
 تعرّف على التحديث الجماعي للأسعار ومزامنة القنوات في [صفحة حل مديري العقارات](/ar/solutions/property-managers/).

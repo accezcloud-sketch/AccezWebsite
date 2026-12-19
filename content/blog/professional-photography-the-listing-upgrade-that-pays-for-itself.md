@@ -9,6 +9,7 @@ primaryKeyword: "professional photography property listings"
 excerpt: "Investing in professional photography for your property listings is not an expense, but a strategic investment that demonstrably improves booking rates and rental income. High-quality visuals are crucial in a competitive market."
 excerptAr: "التصوير الاحترافي لإعلانات عقاراتك ليس تكلفة، بل هو استثمار استراتيجي يحسن بشكل كبير معدلات الحجز ودخل الإيجار. الصور عالية الجودة ضرورية في سوق تنافسي."
 date: "2026-10-04"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/professional-photography-the-listing-upgrade-that-pays-for-i.webp"
@@ -57,7 +58,7 @@ The Saudi Vision 2030 initiative has spurred significant growth and modernizatio
 
 Great photos create demand; the [Accez.Cloud property management solution](/solutions/property-managers/) helps you handle it once it arrives.
 
-- **Availability calendar and channel sync:** Keep availability in sync across Airbnb, Booking.com and Expedia, so the extra bookings your photos win never turn into double bookings.
+- **Availability calendar and channel sync:** Keep availability in sync across Airbnb, Booking.com and Expedia through the optional channel manager add-on, so the extra bookings your photos win never turn into double bookings.
 - **Analytics integrations:** Connect Google Analytics and Meta Pixel to measure the traffic and campaigns that bring guests to your booking pages.
 - **Owners and payouts:** Produce statements and payouts per owner, so owners can see how their property is performing after the upgrade.
 - **Leases and rent payments:** When a long-term tenant signs, keep the lease on the platform and track rent paid versus due.
@@ -135,7 +136,7 @@ See how Accez handles the bookings your photos bring in on the [property manager
 
 الصور الرائعة تصنع الطلب، و[حل Accez.Cloud لإدارة العقارات](/ar/solutions/property-managers/) يساعدك على التعامل معه حين يصل.
 
-- **تقويم التوفر ومزامنة القنوات:** أبقِ التوفر متزامنًا عبر Airbnb وBooking.com وExpedia، حتى لا تتحول الحجوزات الإضافية التي تجلبها صورك إلى حجوزات مزدوجة.
+- **تقويم التوفر ومزامنة القنوات:** أبقِ التوفر متزامنًا عبر Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، حتى لا تتحول الحجوزات الإضافية التي تجلبها صورك إلى حجوزات مزدوجة.
 - **تكاملات التحليلات:** اربط Google Analytics وMeta Pixel لقياس الزيارات والحملات التي تجلب الضيوف إلى صفحات الحجز لديك.
 - **الملاك والمدفوعات:** أصدر الكشوفات والمدفوعات لكل مالك، ليرى الملاك أداء عقاراتهم بعد التحسين.
 - **العقود ودفعات الإيجار:** عندما يوقّع مستأجر طويل الأجل، احتفظ بالعقد على المنصة وتابع الإيجار المدفوع والمستحق.

@@ -8,7 +8,7 @@ metaTitleAr: "التجهيز في اليوم نفسه: من المغادرة إ�
 metaDescription: "Turn a rental from check-out to check-in in about four hours with a fixed timeline, unit checklists, staged supplies, fast issue reports and a backup plan."
 metaDescriptionAr: "كيف تجهّز وحدة الإيجار بين المغادرة والوصول خلال أربع ساعات تقريبًا: جدول زمني ثابت، وقوائم لكل وحدة، ومستلزمات جاهزة، وإبلاغ سريع عن الأعطال، وخطة بديلة."
 date: "2026-06-12"
-updated: "2026-10-26"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/the-4-hour-turnover-systems-for-same-day-check-out-to-check-in.webp"
@@ -98,7 +98,7 @@ Seasonal peaks around [Ramadan, Hajj and Umrah](/blog/ramadan-hajj-and-umrah-cap
 
 Accez gives short-term rental managers one place to see who is leaving, who is arriving and what needs fixing in between, as part of its [rentals and reservations tools](/solutions/property-managers/#rentals):
 
-- **Availability calendar with channel sync:** bookings from Airbnb, Booking.com and Expedia sync to one availability calendar, so every same-day check-out and check-in is visible in advance.
+- **Availability calendar with channel sync:** bookings from Airbnb, Booking.com and Expedia sync to one availability calendar through the optional channel manager add-on, so every same-day check-out and check-in is visible in advance.
 - **Reservations with full details:** each stay shows its timeline, payment and accepted policies, so your team knows exactly what the next guest booked.
 - **Add-ons sold with stays:** extras such as cleaning, meals and transport are attached to the booking, so the team knows in advance what to prepare.
 - **Work orders:** log any repair found during the turn and track it from request to done.
@@ -196,7 +196,7 @@ See how Accez supports turnovers from booking to arrival on the [property manage
 
 يمنح Accez مديري الإيجارات قصيرة الأجل مكانًا واحدًا يرون فيه من يغادر ومن يصل وما يحتاج إلى إصلاح بينهما، ضمن [أدوات الإيجارات والحجوزات](/ar/solutions/property-managers/#rentals):
 
-- **تقويم التوفر مع مزامنة القنوات:** تتزامن الحجوزات من Airbnb وBooking.com وExpedia في تقويم توفر واحد، فتظهر كل مغادرة ووصول في اليوم نفسه مسبقًا.
+- **تقويم التوفر مع مزامنة القنوات:** تتزامن الحجوزات من Airbnb وBooking.com وExpedia في تقويم توفر واحد عبر إضافة مدير القنوات الاختيارية، فتظهر كل مغادرة ووصول في اليوم نفسه مسبقًا.
 - **حجوزات بتفاصيلها الكاملة:** تعرض كل إقامة جدولها الزمني والدفع والسياسات المقبولة، فيعرف فريقك بالضبط ما حجزه الضيف التالي.
 - **إضافات تباع مع الإقامة:** ترتبط الإضافات مثل التنظيف والوجبات والتوصيل بالحجز، فيعرف الفريق مسبقًا ما يجب تجهيزه.
 - **أوامر العمل:** سجّل أي إصلاح يُكتشف أثناء التجهيز وتابعه من الطلب حتى الإنجاز.

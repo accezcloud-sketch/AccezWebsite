@@ -9,6 +9,7 @@ primaryKeyword: "property management refunds chargebacks"
 excerpt: "Effectively manage refunds and chargebacks in property operations to safeguard revenue and maintain strong relationships with tenants and guests. Learn best practices for dispute resolution and proactive prevention."
 excerptAr: "أدِر المبالغ المستردة ورد المبالغ المدفوعة بفعالية في عمليات العقارات لحماية الإيرادات والحفاظ على علاقات قوية مع المستأجرين والضيوف. تعرف على أفضل الممارسات لحل النزاعات والوقاية الاستباقية."
 date: "2026-08-29"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/handling-refunds-and-chargebacks-without-losing-money-or-tru.webp"
@@ -59,7 +60,7 @@ Digital payment is now the norm. For new residential Ejar contracts, [rent must 
 
 Accez.Cloud helps property operators in Saudi Arabia keep the records and processes that prevent and settle refund and chargeback disputes. By keeping bookings, payments and conversations in one place, Accez.Cloud helps you maintain clarity and control. You can see the billing tools on the [Accez property management page](/solutions/property-managers/#billing).
 
-- **Reservations and Channel Sync:** Helps prevent the double bookings and discrepancies that lead to refund requests by keeping availability in sync across Airbnb, Booking.com and Expedia. Each reservation keeps its timeline, payment and the policies the guest accepted.
+- **Reservations and Channel Sync:** Helps prevent the double bookings and discrepancies that lead to refund requests by keeping availability in sync across Airbnb, Booking.com and Expedia through the optional channel manager add-on. Each reservation keeps its timeline, payment and the policies the guest accepted.
 - **Billing and Payments:** Tracks revenue, invoices and refunds in one place, with payments through Stripe and Tap.
 - **Leases and Rent Payments:** Shows what each tenant has paid and what is due, so you can answer a payment query quickly.
 - **Owners and Payouts:** Provides statements and payouts per owner, making it easier to verify charges and resolve any owner-related discrepancies.
@@ -138,7 +139,7 @@ See how billing and refunds work in Accez on the [property managers solution pag
 
 يساعد Accez.Cloud مشغلي العقارات في المملكة العربية السعودية على الاحتفاظ بالسجلات والإجراءات التي تمنع نزاعات الاسترداد ورد المبالغ المدفوعة وتحسمها. فمن خلال جمع الحجوزات والمدفوعات والمحادثات في مكان واحد، يساعدك Accez.Cloud على الحفاظ على الوضوح والتحكم. ويمكنك الاطلاع على أدوات الفوترة في [صفحة أكسيز لإدارة العقارات](/ar/solutions/property-managers/#billing).
 
-- **الحجوزات ومزامنة القنوات:** يساعد على منع الحجوزات المزدوجة والتناقضات التي تؤدي إلى طلبات الاسترداد، عبر مزامنة التوفر مع Airbnb وBooking.com وExpedia. ويحتفظ كل حجز بجدوله الزمني ودفعته والسياسات التي وافق عليها الضيف.
+- **الحجوزات ومزامنة القنوات:** يساعد على منع الحجوزات المزدوجة والتناقضات التي تؤدي إلى طلبات الاسترداد، عبر مزامنة التوفر مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية. ويحتفظ كل حجز بجدوله الزمني ودفعته والسياسات التي وافق عليها الضيف.
 - **الفوترة والمدفوعات:** يتابع الإيرادات والفواتير والمبالغ المستردة في مكان واحد، مع الدفع عبر Stripe وTap.
 - **العقود ومدفوعات الإيجار:** يوضح ما دفعه كل مستأجر وما هو مستحق عليه، فتجيب عن أي استفسار حول الدفع بسرعة.
 - **الملاك والمدفوعات:** يوفر كشوف حسابات ومدفوعات لكل مالك، مما يسهل التحقق من الرسوم وحل أي تناقضات تتعلق بالملاك.

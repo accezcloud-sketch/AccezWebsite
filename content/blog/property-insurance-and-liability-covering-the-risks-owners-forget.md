@@ -9,6 +9,7 @@ primaryKeyword: "property insurance and liability"
 excerpt: "Property owners often overlook critical insurance and liability risks, leaving them vulnerable to unexpected financial burdens. This post details common oversights and how to mitigate them."
 excerptAr: "غالباً ما يغفل مالكو العقارات عن مخاطر التأمين والمسؤولية الحاسمة، مما يجعلهم عرضة للأعباء المالية غير المتوقعة. يسلط هذا المقال الضوء على الإغفالات الشائعة وكيفية التخفيف منها."
 date: "2026-10-24"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/property-insurance-and-liability-covering-the-risks-owners-forget.webp"
@@ -65,7 +66,7 @@ Considering the seasonal demand around **Hajj and Umrah**, properties in key pil
 
 Accez.Cloud is not an insurer, but the [Accez.Cloud property management solution](/solutions/property-managers/) helps owners and managers keep the records that matter when something goes wrong.
 
-- **Availability calendar and channel sync:** Keeps availability in sync across Airbnb, Booking.com and Expedia, reducing the risk of double bookings and the disputes they cause.
+- **Availability calendar and channel sync:** Keeps availability in sync across Airbnb, Booking.com and Expedia through the optional channel manager add-on, reducing the risk of double bookings and the disputes they cause.
 - **Leases and rent payments:** Keeps long-term contracts on the platform and shows rent paid versus due for every unit.
 - **Work orders:** Tracks maintenance from request to done, giving you a documented history of upkeep and hazard repairs.
 - **Owners and payouts:** Produces statements and payouts per owner, reducing disputes over money.
@@ -153,7 +154,7 @@ See how Accez keeps the records that matter when something goes wrong on the [pr
 
 Accez.Cloud ليست شركة تأمين، لكن [حل Accez.Cloud لإدارة العقارات](/ar/solutions/property-managers/) يساعد الملاك والمديرين على الاحتفاظ بالسجلات المهمة عند وقوع أي مشكلة.
 
-- **تقويم التوفر ومزامنة القنوات:** يبقي التوفر متزامنًا عبر Airbnb وBooking.com وExpedia، مما يقلل خطر الحجوزات المزدوجة والنزاعات التي تسببها.
+- **تقويم التوفر ومزامنة القنوات:** يبقي التوفر متزامنًا عبر Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، مما يقلل خطر الحجوزات المزدوجة والنزاعات التي تسببها.
 - **العقود ودفعات الإيجار:** يحفظ عقود الإيجار طويلة الأجل على المنصة ويُظهر الإيجار المدفوع والمستحق لكل وحدة.
 - **أوامر العمل:** يتابع الصيانة من الطلب حتى الإنجاز، ليمنحك سجلًا موثقًا للعناية بالعقار وإصلاح المخاطر.
 - **الملاك والمدفوعات:** يُصدر الكشوفات والمدفوعات لكل مالك، مما يقلل النزاعات المالية.

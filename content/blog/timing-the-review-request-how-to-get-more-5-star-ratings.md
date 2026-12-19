@@ -9,6 +9,7 @@ primaryKeyword: "timing review request"
 excerpt: "Asking guests for reviews at the right moment improves your chances of receiving a 5-star rating. A good rule of thumb is to follow up within a day of checkout, while the stay is fresh in their mind. Personalization and ease of submission also play crucial roles."
 excerptAr: "يؤدي طلب التقييمات من الضيوف في الوقت المناسب إلى زيادة فرص حصولك على تقييم 5 نجوم. والقاعدة العملية الجيدة هي المتابعة خلال يوم من تسجيل المغادرة، حين تكون تجربة الإقامة حاضرة في ذهن الضيف. ويلعب التخصيص وسهولة كتابة التقييم دورًا حاسمًا أيضًا."
 date: "2026-10-08"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/timing-the-review-request-how-to-get-more-5-star-ratings.webp"
@@ -66,7 +67,7 @@ Saudi guests live on their phones: WhatsApp alone is used by 92.2% of internet u
 
 Great reviews start with a smooth stay. The [Accez property management platform](/solutions/property-managers/#rentals) helps you run the operations that guests end up rating.
 
-- **Calendar sync across your channels:** The availability calendar syncs your Airbnb, Booking.com and Expedia listings, which helps you avoid the double bookings that lead to some of the worst reviews.
+- **Calendar sync across your channels:** The availability calendar syncs your Airbnb, Booking.com and Expedia listings through the optional channel manager add-on, which helps you avoid the double bookings that lead to some of the worst reviews.
 - **Reservations with full context:** Each stay shows its timeline, payment and accepted policies, so you know exactly when a guest checked out and when to follow up.
 - **One inbox for conversations:** Answer guest questions during the stay from a single shared inbox, so small problems are solved before they become a review.
 - **Work orders:** Log and track maintenance issues from request to done, so a broken air conditioner is fixed during the stay rather than mentioned in the review.
@@ -149,7 +150,7 @@ See the tools behind a smooth stay on the [property managers solution page](/sol
 
 التقييمات الممتازة تبدأ بإقامة سلسة. وتساعدك [منصة أكسيز لإدارة العقارات](/ar/solutions/property-managers/#rentals) على إدارة العمليات التي يقيّمها الضيوف في النهاية.
 
-- **مزامنة التقويم عبر قنواتك:** يزامن تقويم التوفر إعلاناتك على Airbnb وBooking.com وExpedia، مما يساعدك على تجنب الحجز المزدوج الذي يسبب بعضًا من أسوأ التقييمات.
+- **مزامنة التقويم عبر قنواتك:** يزامن تقويم التوفر إعلاناتك على Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، مما يساعدك على تجنب الحجز المزدوج الذي يسبب بعضًا من أسوأ التقييمات.
 - **حجوزات بسياقها الكامل:** تعرض كل إقامة مسارها الزمني والدفع والسياسات المقبولة، فتعرف بالضبط متى غادر الضيف ومتى تتابع معه.
 - **صندوق وارد واحد للمحادثات:** أجب عن أسئلة الضيوف أثناء الإقامة من صندوق وارد مشترك واحد، فتُحل المشكلات الصغيرة قبل أن تتحول إلى تقييم.
 - **أوامر العمل:** سجّل أعطال الصيانة وتابعها من الطلب حتى الإنجاز، فيُصلَح المكيف المعطل أثناء الإقامة بدلًا من أن يُذكر في التقييم.

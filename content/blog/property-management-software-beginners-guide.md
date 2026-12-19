@@ -48,7 +48,7 @@ Not every platform is built for the same job. Knowing the categories helps you a
 | Vacation rental | Nightly and short stays | Channel connections to booking sites, reservations, pricing tools, guest messaging |
 | Combined platform | Mixed portfolios | Long-term leases and short-term stays in one system, often with sales and owner accounting |
 
-If you manage both long-term and short-term units, look for one platform that handles both rather than running two systems side by side. Our guide to [managing a mixed portfolio](/blog/short-term-vs-long-term-rentals-managing-a-mixed-portfolio/) explains why. Accez is an example of the combined type: it combines long-term leases, short-term rentals with channel sync, sales units and projects, billing and owner payouts in a single platform.
+If you manage both long-term and short-term units, look for one platform that handles both rather than running two systems side by side. Our guide to [managing a mixed portfolio](/blog/short-term-vs-long-term-rentals-managing-a-mixed-portfolio/) explains why. Accez is an example of the combined type: it combines long-term leases, short-term rentals with channel sync through the optional channel manager add-on, sales units and projects, billing and owner payouts in a single platform.
 
 ## Key Features to Look For
 
@@ -105,7 +105,7 @@ The [Accez property management solution](/solutions/property-managers/) brings t
 
 - **Properties overview:** revenue, residents, units and work orders for each property.
 - **Leases and rent payments:** long-term contracts with rent tracked as paid or due.
-- **Short-term rentals:** an availability calendar synced with Airbnb, Booking.com and Expedia, bulk price updates, and reservations with timeline, payment and accepted policies.
+- **Short-term rentals:** an availability calendar synced with Airbnb, Booking.com and Expedia through the optional channel manager add-on, bulk price updates, and reservations with timeline, payment and accepted policies.
 - **Sales and projects:** sale units with status, price and buyer, with a sales path to the signed contract.
 - **Billing and payments:** revenue, invoices and refunds, with payments through Stripe and Tap.
 - **Owners and payouts:** statements and payouts per owner.
@@ -174,7 +174,7 @@ See how Accez brings every part of property management into one platform on the 
 | تأجير العطلات | الإقامات الليلية والقصيرة | ربط القنوات بمواقع الحجز، والحجوزات، وأدوات التسعير، ومراسلة الضيوف |
 | المنصة الموحدة | المحافظ المختلطة | العقود طويلة الأجل والإقامات القصيرة في نظام واحد، وغالبًا مع المبيعات ومحاسبة الملاك |
 
-وإذا كنت تدير وحدات طويلة الأجل وأخرى قصيرة الأجل، فابحث عن منصة واحدة تتعامل مع الاثنتين بدل تشغيل نظامين متوازيين، ويشرح دليلنا عن [إدارة المحفظة المختلطة](/ar/blog/short-term-vs-long-term-rentals-managing-a-mixed-portfolio/) السبب. ويُعد Accez مثالًا على النوع الموحد: فهو يجمع عقود الإيجار طويلة الأجل، والإيجارات قصيرة الأجل مع مزامنة القنوات، ووحدات البيع والمشروعات، والفوترة، ومدفوعات الملاك في منصة واحدة.
+وإذا كنت تدير وحدات طويلة الأجل وأخرى قصيرة الأجل، فابحث عن منصة واحدة تتعامل مع الاثنتين بدل تشغيل نظامين متوازيين، ويشرح دليلنا عن [إدارة المحفظة المختلطة](/ar/blog/short-term-vs-long-term-rentals-managing-a-mixed-portfolio/) السبب. ويُعد Accez مثالًا على النوع الموحد: فهو يجمع عقود الإيجار طويلة الأجل، والإيجارات قصيرة الأجل مع مزامنة القنوات عبر إضافة مدير القنوات الاختيارية، ووحدات البيع والمشروعات، والفوترة، ومدفوعات الملاك في منصة واحدة.
 
 ## الميزات التي يجب البحث عنها
 
@@ -231,7 +231,7 @@ See how Accez brings every part of property management into one platform on the 
 
 - **نظرة عامة على العقارات:** الإيرادات والسكان والوحدات وأوامر العمل لكل عقار.
 - **العقود ودفعات الإيجار:** عقود طويلة الأجل مع متابعة الإيجار مدفوعًا أو مستحقًا.
-- **الإيجارات قصيرة الأجل:** تقويم توفر متزامن مع Airbnb وBooking.com وExpedia، وتحديث الأسعار بالجملة، وحجوزات بجدولها الزمني والدفع والسياسات المقبولة.
+- **الإيجارات قصيرة الأجل:** تقويم توفر متزامن مع Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية، وتحديث الأسعار بالجملة، وحجوزات بجدولها الزمني والدفع والسياسات المقبولة.
 - **المبيعات والمشروعات:** وحدات البيع بحالتها وسعرها ومشتريها، مع مسار البيع حتى توقيع العقد.
 - **الفوترة والمدفوعات:** الإيرادات والفواتير والمبالغ المستردة، مع استقبال المدفوعات عبر Stripe وTap.
 - **الملاك والمدفوعات:** كشوف الحسابات والمدفوعات لكل مالك.

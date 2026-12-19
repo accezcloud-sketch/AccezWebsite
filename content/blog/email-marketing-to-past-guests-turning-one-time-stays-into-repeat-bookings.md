@@ -9,6 +9,7 @@ primaryKeyword: "email marketing past guests repeat bookings"
 excerpt: "Discover how to transform past guest stays into loyal customers through targeted email marketing strategies. Turn one-time visitors into repeat bookers."
 excerptAr: "اكتشف كيف تحوّل الضيوف السابقين إلى عملاء أوفياء عبر رسائل بريد إلكتروني موجهة، وكيف تحوّل الإقامة الواحدة إلى حجوزات متكررة."
 date: "2026-09-30"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/email-marketing-to-past-guests-turning-one-time-stays-into-repeat-bookings.webp"
@@ -67,7 +68,7 @@ Furthermore, understanding seasonal demand, such as the periods around Hajj and 
 
 Accez.Cloud gives you the guest records and communication tools that a repeat booking strategy depends on. With the [Accez property management solution for rentals](/solutions/property-managers/#rentals) you get:
 
-- **Reservations and Channel Sync:** Every stay from Airbnb, Booking.com and Expedia lands in one calendar, with its timeline, payment and accepted policies, so you know exactly who stayed, when and for how long.
+- **Reservations and Channel Sync:** Every stay from Airbnb, Booking.com and Expedia lands in one calendar through the optional channel manager add-on, with its timeline, payment and accepted policies, so you know exactly who stayed, when and for how long.
 - **Email Templates:** Set up your own templates for confirmations, check-ins and cancellations, so every guest receives a consistent, on-brand message.
 - **SMS and One Inbox:** Reach guests by SMS and keep every conversation in one inbox, which makes personal follow-ups easier.
 - **Add-ons Sold with Stays:** Offer meals, cleaning or transport with a booking, a natural way to create a "welcome back" package.
@@ -157,7 +158,7 @@ See how email templates, SMS and one inbox work together on the [property manage
 
 توفر لك Accez.Cloud سجلات الضيوف وأدوات التواصل التي تعتمد عليها أي استراتيجية للحجوزات المتكررة. ومن خلال [حل Accez لإدارة العقارات المؤجرة](/ar/solutions/property-managers/#rentals) تحصل على:
 
-- **الحجوزات ومزامنة القنوات:** تصل كل إقامة من Airbnb وBooking.com وExpedia إلى تقويم واحد، مع جدولها الزمني ودفعتها والسياسات المقبولة، فتعرف بدقة من أقام ومتى وكم بقي.
+- **الحجوزات ومزامنة القنوات:** تصل كل إقامة من Airbnb وBooking.com وExpedia إلى تقويم واحد عبر إضافة مدير القنوات الاختيارية، مع جدولها الزمني ودفعتها والسياسات المقبولة، فتعرف بدقة من أقام ومتى وكم بقي.
 - **قوالب البريد الإلكتروني:** أعدّ قوالبك الخاصة لرسائل التأكيد وتسجيل الوصول والإلغاء، ليتلقى كل ضيف رسالة متسقة تحمل هوية علامتك.
 - **الرسائل النصية وصندوق وارد واحد:** تواصل مع الضيوف عبر الرسائل النصية واحتفظ بكل المحادثات في صندوق وارد واحد، مما يسهّل المتابعة الشخصية.
 - **إضافات تُباع مع الإقامة:** قدّم الوجبات أو التنظيف أو النقل مع الحجز، وهي طريقة طبيعية لإعداد باقة "أهلًا بعودتك".
