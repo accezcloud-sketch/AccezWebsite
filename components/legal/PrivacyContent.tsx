@@ -109,8 +109,8 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
 
         <h3>Communications</h3>
         <p>
-          Messages sent through the platform&apos;s inbox and chat, and the content of SMS and
-          WhatsApp messages sent or received through the platform&apos;s messaging features,
+          Messages sent through the platform&apos;s inbox and chat, and the content of SMS
+          messages sent or received through the platform&apos;s messaging features,
           together with the phone numbers involved. Support tickets and any correspondence with us.
         </p>
 
@@ -181,7 +181,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
               ['Running the property manager portal: properties, units, leases, reservations, work orders and staff', 'Performance of a contract'],
               ['Recording owner earnings and payout records', 'Performance of a contract'],
               ['Processing payments, payouts, refunds and disputes', 'Performance of a contract; legal obligation'],
-              ['Sending service messages: confirmations, reminders, alerts', 'Performance of a contract'],
+              ['Sending service messages: confirmations and alerts', 'Performance of a contract'],
               ['Support and troubleshooting', 'Performance of a contract; legitimate interest'],
               ['Security, fraud detection and abuse prevention', 'Legitimate interest; legal obligation'],
               ['Keeping records and issuing invoices', 'Legal obligation'],
@@ -198,7 +198,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
               ['Publishing your listing on the 3eesh.life marketplace so customers can find and book you', 'Performance of a contract'],
               ['Running the 3eesh.life partner portal: services, calendar, availability, staff and bookings', 'Performance of a contract'],
               ['Processing payments, payouts, platform fees, refunds and disputes', 'Performance of a contract; legal obligation'],
-              ['Sending service messages: booking confirmations, reminders, alerts', 'Performance of a contract'],
+              ['Sending service messages: booking confirmations and alerts', 'Performance of a contract'],
               ['Support and troubleshooting', 'Performance of a contract; legitimate interest'],
               ['Security, fraud detection and abuse prevention', 'Legitimate interest; legal obligation'],
               ['Keeping records and issuing invoices', 'Legal obligation'],
@@ -264,7 +264,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
             head={['Category', 'What they receive']}
             rows={[
               ['Payment processing', 'Name, email, phone, transaction and verification data'],
-              ['SMS and WhatsApp messaging', 'Phone number and message content'],
+              ['SMS messaging', 'Phone number and message content'],
               ['Email delivery', 'Recipient address and message content'],
               ['File and media storage', 'Uploaded images and documents'],
               ['Error monitoring and diagnostics', 'Technical data, and an account identifier'],
@@ -281,7 +281,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
             head={['Category', 'What they receive']}
             rows={[
               ['Payment processing', 'Name, email, phone, transaction and verification data, and the card or bank account you keep on file for platform fees'],
-              ['SMS and WhatsApp messaging', 'Phone number and message content'],
+              ['SMS messaging', 'Phone number and message content'],
               ['Email delivery', 'Recipient address and message content'],
               ['File and media storage', 'Uploaded images and documents'],
               ['Error monitoring and diagnostics', 'Technical data, and an account identifier'],
@@ -488,7 +488,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
         <p>
           The chatbot runs as a separate service, so <strong>what you type into it is sent to that
           service</strong> in order to generate a reply, together with the technical information any
-          web request carries. We use it to answer questions about Accez and to pass you to our team
+          web request carries. We use it to answer questions about {brand} and to pass you to our team
           when it cannot. Please do not enter passwords, card numbers or identity document numbers
           into it. Use <a href="/support/">our support form</a> for anything sensitive.
         </p>

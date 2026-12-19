@@ -9,6 +9,7 @@ primaryKeyword: "property platform mobile app"
 excerpt: "In today's fast-paced world, property managers need to be everywhere at once. Mobile access to your property platform isn't a luxury; it's a necessity for efficient operations, tenant satisfaction, and staying competitive."
 excerptAr: "في عالم اليوم سريع الخطى، يحتاج مديرو العقارات إلى أن يكونوا في كل مكان في وقت واحد. لا يعد الوصول إلى منصتك العقارية عبر الجوال رفاهية؛ بل هو ضرورة للعمليات الفعالة ورضا المستأجرين والمحافظة على القدرة التنافسية."
 date: "2026-08-23"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/manager-on-the-go-why-your-property-platform-needs-a-mobile-.webp"
@@ -61,7 +62,7 @@ Accez.Cloud is a web-based property operations platform: your team signs in thro
 
 Here's what your team can keep in one place:
 
-- **Availability Calendar and Reservations:** Manage availability across Airbnb, Booking.com and Expedia from one calendar, with bulk price updates, and see each stay with its timeline, payment and accepted policies.
+- **Availability Calendar and Reservations:** Manage availability across Airbnb, Booking.com and Expedia from one calendar through the optional channel manager add-on, with bulk price updates, and see each stay with its timeline, payment and accepted policies.
 - **Work Orders and Maintenance:** Track maintenance from request to done, so everyone sees what is open, assigned and finished. See our tutorial on [creating and managing work orders in Accez.Cloud](/blog/how-to-create-manage-work-orders-accez-cloud/).
 - **Resident and Guest Communications:** Keep conversations in one inbox, send SMS messages and use email templates for confirmations, check-ins and cancellations.
 - **Owners, Statements and Payouts:** Keep owners informed with statements and payouts per owner.
@@ -140,7 +141,7 @@ Accez.Cloud منصة ويب لعمليات العقارات: يسجل فريقك
 
 إليك ما يمكن لفريقك جمعه في مكان واحد:
 
-- **تقويم الإتاحة والحجوزات:** أدر الإتاحة عبر Airbnb وBooking.com وExpedia من تقويم واحد مع تحديث الأسعار دفعة واحدة، واطّلع على كل إقامة بجدولها الزمني ودفعاتها والسياسات المقبولة.
+- **تقويم الإتاحة والحجوزات:** أدر الإتاحة عبر Airbnb وBooking.com وExpedia من تقويم واحد عبر إضافة مدير القنوات الاختيارية مع تحديث الأسعار دفعة واحدة، واطّلع على كل إقامة بجدولها الزمني ودفعاتها والسياسات المقبولة.
 - **أوامر العمل والصيانة:** تابع الصيانة من الطلب حتى الإنجاز، ليعرف الجميع ما هو مفتوح وما تم تعيينه وما اكتمل. اطّلع على دليلنا حول [إنشاء أوامر العمل وإدارتها في Accez.Cloud](/ar/blog/how-to-create-manage-work-orders-accez-cloud/).
 - **التواصل مع السكان والضيوف:** اجمع المحادثات في صندوق وارد واحد، وأرسل الرسائل النصية، واستخدم قوالب البريد الإلكتروني للتأكيدات وتسجيل الوصول والإلغاءات.
 - **الملاك والكشوف والمستحقات:** أبقِ الملاك على اطلاع من خلال الكشوف والمستحقات الخاصة بكل مالك.

@@ -97,7 +97,7 @@ SEO is a long-term strategy, and results usually take **months rather than weeks
 
 *This article is general information for property operators and is not legal, tax, or financial advice. Confirm specifics with a qualified professional.*
 
-See how Accez handles reservations, channel sync and payments on the [property managers solution page](/solutions/property-managers/).
+See how Accez handles reservations and payments, plus channel sync through the optional channel manager add-on, on the [property managers solution page](/solutions/property-managers/).
 
 <!-- AR -->
 
@@ -178,4 +178,4 @@ See how Accez handles reservations, channel sync and payments on the [property m
 
 *هذه المقالة معلومات عامة لمشغلي العقارات وليست استشارة قانونية أو ضريبية أو مالية. تأكد من التفاصيل مع متخصص مؤهل.*
 
-اكتشف كيف تدير أكسيز الحجوزات ومزامنة القنوات والمدفوعات في [صفحة حل مديري العقارات](/ar/solutions/property-managers/).
+اكتشف كيف تدير أكسيز الحجوزات والمدفوعات، إلى جانب مزامنة القنوات عبر إضافة مدير القنوات الاختيارية، في [صفحة حل مديري العقارات](/ar/solutions/property-managers/).

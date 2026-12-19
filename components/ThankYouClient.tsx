@@ -28,12 +28,12 @@ export default function ThankYou() {
   const content = {
     en: {
       title: 'Thank you',
-      message: 'Your message has been successfully submitted. Our team will get back to you within 24-48 hours.',
+      message: 'Your message has been successfully submitted. Our team will get back to you as soon as possible.',
       backHome: 'Back to home',
     },
     ar: {
       title: 'شكرًا لك',
-      message: 'تم إرسال رسالتك بنجاح. سيتواصل معك فريقنا خلال 24-48 ساعة.',
+      message: 'تم إرسال رسالتك بنجاح. سيتواصل معك فريقنا في أقرب وقت ممكن.',
       backHome: 'العودة للرئيسية',
     },
   }

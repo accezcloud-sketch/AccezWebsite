@@ -103,7 +103,7 @@ Adjust minimum stay requirements based on demand, seasonality, and property type
 
 *This article is general information for property operators and is not legal, tax, or financial advice. Confirm specifics with a qualified professional.*
 
-See how one synced calendar helps you spot and fill gaps on the [property managers solution page](/solutions/property-managers/).
+See how one calendar, synced with your channels through the optional channel manager add-on, helps you spot and fill gaps on the [property managers solution page](/solutions/property-managers/).
 
 <!-- AR -->
 
@@ -188,4 +188,4 @@ See how one synced calendar helps you spot and fill gaps on the [property manage
 
 *هذا المقال معلومات عامة لمشغلي العقارات وليس استشارة قانونية أو ضريبية أو مالية. تحقق من التفاصيل مع مختص مؤهل.*
 
-اكتشف كيف يساعدك تقويم واحد متزامن على رصد الفجوات وملئها عبر [صفحة حل مديري العقارات](/ar/solutions/property-managers/).
+اكتشف كيف يساعدك تقويم واحد، متزامن مع قنواتك عبر إضافة مدير القنوات الاختيارية، على رصد الفجوات وملئها عبر [صفحة حل مديري العقارات](/ar/solutions/property-managers/).

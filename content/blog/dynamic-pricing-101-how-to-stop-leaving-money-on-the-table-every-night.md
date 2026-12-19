@@ -78,7 +78,7 @@ With the mechanics handled, you can spend your time on the pricing decisions the
 - Accez.Cloud lets you apply rate changes in bulk on one availability calendar and keep Airbnb, Booking.com and Expedia in sync through the optional channel manager add-on.
 - Implementing dynamic pricing can lead to significant increases in rental income and profitability.
 
-See how bulk price updates and channel sync work on the [property managers solution page](/solutions/property-managers/).
+See how bulk price updates work on the [property managers solution page](/solutions/property-managers/), along with channel sync through the optional channel manager add-on.
 
 <!-- AR -->
 
@@ -139,4 +139,4 @@ See how bulk price updates and channel sync work on the [property managers solut
 - تتيح لك Accez.Cloud تطبيق تغييرات الأسعار بالجملة من تقويم توفر واحد، مع مزامنة Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية.
 - يمكن أن يؤدي تطبيق التسعير الديناميكي إلى زيادة كبيرة في دخل الإيجار والربحية.
 
-تعرّف على التحديث الجماعي للأسعار ومزامنة القنوات في [صفحة حل مديري العقارات](/ar/solutions/property-managers/).
+تعرّف على التحديث الجماعي للأسعار في [صفحة حل مديري العقارات](/ar/solutions/property-managers/)، إلى جانب مزامنة القنوات عبر إضافة مدير القنوات الاختيارية.

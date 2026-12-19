@@ -153,7 +153,7 @@ No. Annual tenants do not book through travel sites, so a long-term leasing busi
 
 *This article is general information. Booking channel terms and fees change; check each channel's current terms.*
 
-See how Accez handles reservations and channel sync on the [property managers page](/solutions/property-managers/).
+See how Accez handles reservations, plus channel sync through the optional channel manager add-on, on the [property managers page](/solutions/property-managers/).
 
 <!-- AR -->
 
@@ -286,4 +286,4 @@ See how Accez handles reservations and channel sync on the [property managers pa
 
 *هذه المقالة معلومات عامة. شروط قنوات الحجز ورسومها تتغير، فراجع الشروط الحالية لكل قناة.*
 
-تعرّف على طريقة إدارة أكسيز للحجوزات ومزامنة القنوات في [صفحة مديري العقارات](/ar/solutions/property-managers/).
+تعرّف على طريقة إدارة أكسيز للحجوزات، إلى جانب مزامنة القنوات عبر إضافة مدير القنوات الاختيارية، في [صفحة مديري العقارات](/ar/solutions/property-managers/).

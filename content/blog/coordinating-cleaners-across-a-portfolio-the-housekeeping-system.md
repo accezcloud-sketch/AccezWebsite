@@ -9,6 +9,7 @@ primaryKeyword: "scale housekeeping operations"
 excerpt: "Managing housekeeping across multiple properties presents unique challenges. This post explores how a scalable housekeeping system can streamline operations and improve efficiency."
 excerptAr: "تفرض إدارة التنظيف في عقارات متعددة تحديات خاصة. يوضح هذا المقال كيف يبسّط نظام تنظيف قابل للتوسع العمليات ويرفع الكفاءة."
 date: "2026-08-13"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/coordinating-cleaners-across-a-portfolio-the-housekeeping-system.webp"
@@ -61,7 +62,7 @@ Vision 2030 is driving a fundamental shift in service expectations, making stand
 
 Accez.Cloud offers a [property management platform for rentals](/solutions/property-managers/#rentals) designed to tackle the complexities of managing a growing portfolio. It does not replace your cleaning checklists, but it gives your housekeeping plan the booking data and records it depends on.
 
-- **Availability calendar and reservations:** Bookings from Airbnb, Booking.com and Expedia land in one calendar, and each stay has its own timeline, so you can plan cleans around real check-out and check-in dates.
+- **Availability calendar and reservations:** Bookings from Airbnb, Booking.com and Expedia land in one calendar through the optional channel manager add-on, and each stay has its own timeline, so you can plan cleans around real check-out and check-in dates.
 - **Work orders:** When a cleaner finds a broken fixture or a leak, log it as a work order and follow it from request to done.
 - **Staff and roles:** Give housekeeping supervisors access to what they need and nothing more.
 - **Add-ons sold with stays:** Offer extra cleaning to guests as a paid add-on alongside their booking.
@@ -141,7 +142,7 @@ See how the availability calendar and work orders support housekeeping on the [p
 
 يقدم Accez.Cloud [منصة إدارة عقارات للإيجارات](/ar/solutions/property-managers/#rentals) مصممة لمعالجة تعقيدات إدارة محفظة متنامية. لا تحل المنصة محل قوائم التنظيف لديك، لكنها تمنح خطة التدبير المنزلي بيانات الحجوزات والسجلات التي تعتمد عليها.
 
-- **تقويم التوفر والحجوزات:** تصل الحجوزات من Airbnb وBooking.com وExpedia إلى تقويم واحد، ولكل إقامة جدولها الزمني، فتخطط لعمليات التنظيف وفق مواعيد المغادرة والوصول الفعلية.
+- **تقويم التوفر والحجوزات:** تصل الحجوزات من Airbnb وBooking.com وExpedia إلى تقويم واحد عبر إضافة مدير القنوات الاختيارية، ولكل إقامة جدولها الزمني، فتخطط لعمليات التنظيف وفق مواعيد المغادرة والوصول الفعلية.
 - **أوامر العمل:** عندما يجد عامل النظافة تجهيزًا معطلًا أو تسربًا، سجّله كأمر عمل وتابعه من الطلب حتى الإنجاز.
 - **الموظفون والأدوار:** امنح مشرفي التدبير المنزلي صلاحية الوصول إلى ما يحتاجونه فقط.
 - **الإضافات المباعة مع الإقامات:** اعرض التنظيف الإضافي على الضيوف كإضافة مدفوعة مع حجزهم.

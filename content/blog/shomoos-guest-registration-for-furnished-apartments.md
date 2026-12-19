@@ -9,6 +9,7 @@ primaryKeyword: "shomoos guest registration"
 excerpt: "Navigating Shomoos guest registration for furnished apartments in Saudi Arabia. Understand what you need to know."
 excerptAr: "دليلك الشامل لتسجيل ضيوف الشموس للشقق المفروشة في السعودية. كل ما تحتاج معرفته."
 date: "2026-12-02"
+updated: "2026-12-19"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/shomoos-guest-registration-for-furnished-apartments.jpg"
@@ -75,16 +76,13 @@ Understand how long you need to retain guest registration data. Municipal regula
 
 Proactively prepare for potential audits. This means ensuring your registration system is organized, complete, and readily accessible. Regularly review your records to identify any gaps or inconsistencies. Being prepared means you can respond swiftly and accurately to any requests from authorities, demonstrating your commitment to regulatory adherence.
 
-## ONE SHORT ACCEZ SECTION
+## Keeping Reservation Records Organised with Accez
 
-## Streamlining Shomoos Compliance with Accez
+Accez does not register guests with Shomoos or submit anything to it, and it has no Shomoos integration. Shomoos registration is done on Shomoos itself. What Accez does is keep your reservation and guest records organised in one place, which makes it easier to do the registration yourself on Shomoos.
 
-Accez offers features that directly support property managers in meeting Shomoos guest registration requirements. By centralizing reservation data, the platform simplifies the process of recording and managing guest information.
-
-*   **Reservation Timeline and Policies:** Each reservation within Accez captures essential details, including the guest's stay duration and accepted policies, which forms a crucial part of the registration data.
-*   **Communication Tools:** Accez’s communication features allow for clear and documented exchanges with guests, which can be used to request and confirm identification details.
-*   **Payment Tracking:** While not directly registration, the ability to track payments through integrations like Stripe and Tap for each stay is linked to confirmed bookings and their associated guests.
-*   **Data Organization:** All reservation information, including guest details and stay specifics, is organized within a single platform, making it easier to access and review for compliance purposes.
+*   **Every reservation:** Each stay with its timeline, payment and accepted policies.
+*   **Unit and property records:** Every unit and property in one list, so you can see where each stay is.
+*   **One inbox:** Your messages with guests in one place.
 
 ## Frequently Asked Questions
 
@@ -174,16 +172,13 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 
 استعد بشكل استباقي لعمليات التدقيق المحتملة. هذا يعني ضمان تنظيم نظام التسجيل الخاص بك، واكتماله، وسهولة الوصول إليه. راجع سجلاتك بانتظام لتحديد أي فجوات أو تناقضات. الاستعداد يعني قدرتك على الاستجابة بسرعة ودقة لأي طلبات من السلطات، مما يدل على التزامك بالامتثال التنظيمي.
 
-## قسم واحد قصير خاص بـ Accez
+## تنظيم سجلات الحجوزات مع أكسيز
 
-## تبسيط الامتثال للشموس مع Accez
+لا تسجّل أكسيز الضيوف في الشموس ولا ترسل إليه أي شيء، وليس لديها أي ربط مع الشموس. يتم تسجيل الضيوف في نظام الشموس نفسه. ما تفعله أكسيز هو تنظيم سجلات الحجوزات والضيوف في مكان واحد، مما يسهّل عليك إجراء التسجيل بنفسك في الشموس.
 
-تقدم Accez ميزات تدعم مديري العقارات مباشرة في تلبية متطلبات تسجيل ضيوف الشموس. من خلال مركزية بيانات الحجز، تعمل المنصة على تبسيط عملية تسجيل وإدارة معلومات الضيوف.
-
-*   **الجدول الزمني للحجز والسياسات:** يلتقط كل حجز ضمن Accez التفاصيل الأساسية، بما في ذلك مدة إقامة الضيف والسياسات المقبولة، والتي تشكل جزءًا هامًا من بيانات التسجيل.
-*   **أدوات التواصل:** تسمح ميزات التواصل الخاصة بـ Accez بتبادل واضح وموثق مع الضيوف، والذي يمكن استخدامه لطلب وتأكيد تفاصيل الهوية.
-*   **تتبع المدفوعات:** بينما لا يتعلق مباشرة بالتسجيل، فإن القدرة على تتبع المدفوعات من خلال تكاملات مثل Stripe و Tap لكل إقامة ترتبط بالحجوزات المؤكدة والضيوف المرتبطين بها.
-*   **تنظيم البيانات:** يتم تنظيم جميع معلومات الحجز، بما في ذلك تفاصيل الضيف ومواصفات الإقامة، ضمن منصة واحدة، مما يسهل الوصول إليها ومراجعتها لأغراض الامتثال.
+*   **كل حجز:** كل إقامة مع جدولها الزمني ودفعها والسياسات المقبولة.
+*   **سجلات الوحدات والعقارات:** كل وحدة وعقار في قائمة واحدة، لترى مكان كل إقامة.
+*   **صندوق وارد واحد:** رسائلك مع الضيوف في مكان واحد.
 
 ## الأسئلة الشائعة
 
@@ -214,6 +209,5 @@ See how the [Accez property management solution](/solutions/property-managers/) 
 *   المراجعة المنتظمة والاستعداد لعمليات التدقيق المحتملة يضمنان الامتثال المستمر.
 
 هذه المقالة هي معلومات عامة لمديري العقارات ولا تُعتبر استشارة قانونية أو ضريبية أو مالية. قم بتأكيد التفاصيل مع متخصص مؤهل.
-تعرف على كيفية الحفاظ على كل شيء في مكان واحد مع حل أكسيز لإدارة العقارات.
 
 اكتشف كيف يجمع [حل أكسيز لإدارة العقارات](/ar/solutions/property-managers/) هذه الأعمال في مكان واحد.

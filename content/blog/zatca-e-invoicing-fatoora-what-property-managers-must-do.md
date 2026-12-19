@@ -9,6 +9,7 @@ primaryKeyword: "zatca e-invoicing property manager"
 excerpt: "Navigating ZATCA's e-invoicing regulations is crucial for property managers in Saudi Arabia. This guide outlines the two Fatoora phases, which of your charges are affected, and the practical steps to prepare your team and systems."
 excerptAr: "فهم لوائح الفوترة الإلكترونية الصادرة عن هيئة الزكاة والضريبة والجمارك أمر بالغ الأهمية لمديري العقارات في المملكة العربية السعودية. يشرح هذا الدليل مرحلتي نظام فاتورة، وأي الرسوم تتأثر به، والخطوات العملية لتجهيز فريقك وأنظمتك."
 date: "2026-09-04"
+updated: "2026-12-19"
 reviewed: "2026-10-26"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
@@ -73,7 +74,7 @@ E-invoicing is also separate from Ejar, the national platform for residential le
 
 Whatever e-invoicing set-up you use, the figures on each invoice should come from accurate records that are easy to trace. Within [Accez's billing and payments tools for property managers](/solutions/property-managers/#billing), you can:
 
-- **Track reservations from Airbnb, Booking.com and Expedia:** each stay with its timeline, payment and accepted policies.
+- **Track reservations from Airbnb, Booking.com and Expedia through the optional channel manager add-on:** each stay with its timeline, payment and accepted policies.
 - **Manage leases and rent payments:** long-term contracts with a clear view of what has been paid and what is due.
 - **Follow billing and payments:** revenue, invoices and refunds in one place.
 - **Prepare owner statements and payouts:** statements and payouts per owner.
@@ -163,7 +164,7 @@ See how Accez keeps billing and lease records organised on the [property manager
 
 أيًّا كان إعداد الفوترة الإلكترونية لديك، ينبغي أن تأتي المبالغ في كل فاتورة من سجلات دقيقة يسهل تتبعها. ومن خلال [أدوات الفوترة والمدفوعات في أكسيز لمديري العقارات](/ar/solutions/property-managers/#billing) يمكنك:
 
-- **تتبع الحجوزات من Airbnb وBooking.com وExpedia:** كل إقامة بجدولها الزمني ودفعتها والسياسات المقبولة.
+- **تتبع الحجوزات من Airbnb وBooking.com وExpedia عبر إضافة مدير القنوات الاختيارية:** كل إقامة بجدولها الزمني ودفعتها والسياسات المقبولة.
 - **إدارة عقود الإيجار ودفعات الإيجار:** عقود طويلة الأجل مع رؤية واضحة لما دُفع وما هو مستحق.
 - **متابعة الفوترة والمدفوعات:** الإيرادات والفواتير والمبالغ المستردة في مكان واحد.
 - **إعداد كشوف حسابات الملاك ومدفوعاتهم:** كشوف حساب ومدفوعات لكل مالك.

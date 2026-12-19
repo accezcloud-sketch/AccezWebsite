@@ -54,8 +54,8 @@ const POINTS: TrustPoint[] = [
     icon: CreditCard,
     title: 'Card payments',
     titleAr: 'مدفوعات بالبطاقات',
-    desc: 'Collect rent, fees and bookings through secure online card payments',
-    descAr: 'حصّل الإيجارات والرسوم والحجوزات عبر مدفوعات بطاقات آمنة عبر الإنترنت.',
+    desc: 'Take bookings, add-ons and invoices through secure online card payments',
+    descAr: 'استقبل مدفوعات الحجوزات والإضافات والفواتير عبر مدفوعات بطاقات آمنة عبر الإنترنت.',
 
   },
   {
