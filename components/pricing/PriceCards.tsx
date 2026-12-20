@@ -42,8 +42,8 @@ export default function PriceCards({
                 className="ui-card relative flex flex-col p-6 h-full"
                 style={card.highlight ? { borderColor: 'var(--accent-line)', boxShadow: '0 0 0 1px var(--accent-line), 0 8px 24px rgb(var(--shadow-rgb) / calc(0.16 * var(--shadow-k)))' } : undefined}
               >
-                <h3 className="text-strong font-semibold mb-1" style={{ fontSize: 18 }}>{card.name}</h3>
-                <p className="mb-4" style={{ fontSize: 13.5, color: 'var(--text-muted)' }}>{card.tagline}</p>
+                <h3 className={`text-strong font-semibold ${card.tagline ? 'mb-1' : 'mb-4'}`} style={{ fontSize: 18 }}>{card.name}</h3>
+                {card.tagline && <p className="mb-4" style={{ fontSize: 13.5, color: 'var(--text-muted)' }}>{card.tagline}</p>}
 
                 <div className="flex items-end gap-1.5 mb-2 flex-wrap">
                   <span className="hero-display text-strong tabular-nums" style={{ fontSize: 34 }}>{card.price}</span>

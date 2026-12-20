@@ -31,7 +31,7 @@ export function formatSar(amount: number, locale: Locale): string {
 /** One pricing card. */
 export interface PriceCard {
   name: string
-  tagline: string
+  tagline?: string
   /** The big figure: "Free" or a monthly price. */
   price: string
   /** Shown after the price: "to join", or "/mo (USD 30)". */

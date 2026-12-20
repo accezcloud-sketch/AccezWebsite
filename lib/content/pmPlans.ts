@@ -21,7 +21,6 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
     cards: [
       {
         name: 'Property management',
-        tagline: 'Every module included, for a portfolio of any size.',
         price: 'Free',
         priceNote: 'to join',
         fee: { value: PLATFORM_FEE, suffix: 'of each booking paid through Accez' },
@@ -62,7 +61,6 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
     cards: [
       {
         name: 'إدارة العقارات',
-        tagline: 'كل الأقسام متاحة، لمحفظة بأي حجم.',
         price: 'مجانًا',
         priceNote: 'للانضمام',
         fee: { value: PLATFORM_FEE, suffix: 'من كل حجز مدفوع عبر أكسيز' },
