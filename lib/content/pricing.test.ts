@@ -20,8 +20,8 @@ const COST_FAQS = FAQS.filter((f) => /^How much does .* cost\?$/.test(f.question
 
 describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
   it('charges one platform fee on every booking, and prices the add-on at USD 30 in riyals', () => {
-    expect(PLATFORM_FEE_PERCENT).toBe(3)
-    expect(PLATFORM_FEE).toBe('3%')
+    expect(PLATFORM_FEE_PERCENT).toBe(1)
+    expect(PLATFORM_FEE).toBe('1%')
     expect(CHANNEL_MANAGER_ADD_ON).toEqual({ monthlyUsd: 30, monthlySar: 112.5 })
   })
 
@@ -43,16 +43,16 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
 
   it('has no plans, tiers or old prices left anywhere in the pricing copy or FAQ', () => {
     const text = JSON.stringify([ALL_COPY, FAQS])
-    for (const old of [/Growth/, /النمو/, /\bBasic\b(?! analytics)/, /Professional/, /Enterprise/, /(?<!التحليلات )الأساسية/, /الاحترافية/, /المؤسسات/, /185/, /3\.5 ?%/, /\b5 ?%/, /first (marketplace )?booking/i, /أول حجز/, /no (platform )?fee on direct/i]) {
+    for (const old of [/Growth/, /النمو/, /\bBasic\b(?! analytics)/, /Professional/, /Enterprise/, /(?<!التحليلات )الأساسية/, /الاحترافية/, /المؤسسات/, /185/, /3\.5 ?%/, /\b5 ?%/, /(?<![\d.])3 ?%/, /SAR 6\b/, /6 ريالات/, /first (marketplace )?booking/i, /أول حجز/, /no (platform )?fee on direct/i]) {
       expect(text, String(old)).not.toMatch(old)
     }
   })
 
-  it('says payment processing fees are separate from the 3%, never that processing is included', () => {
-    for (const copy of ALL_COPY) expect(copy.subtitle).toMatch(/Payment processing fees are separate from the 3%|رسوم معالجة المدفوعات منفصلة عن رسوم 3%/)
+  it('says payment processing fees are separate from the 1%, never that processing is included', () => {
+    for (const copy of ALL_COPY) expect(copy.subtitle).toMatch(/Payment processing fees are separate from the 1%|رسوم معالجة المدفوعات منفصلة عن رسوم 1%/)
     expect(COST_FAQS).toHaveLength(2)
     for (const f of COST_FAQS) {
-      expect(f.answer).toContain('The 3% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.')
+      expect(f.answer).toContain('The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.')
       expect(f.answerAr).toContain('منفصلة عن أي رسوم لمعالجة المدفوعات قد تنطبق')
     }
     const text = JSON.stringify([ALL_COPY, FAQS])
@@ -82,15 +82,15 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
   })
 
   it('gives the worked examples from the spec: PM online and refund, 3eesh.life all three', () => {
-    const worked = (solution: string) => pricingFaqsFor(solution).find((f) => f.question.startsWith('How is the 3% platform fee worked out'))!
+    const worked = (solution: string) => pricingFaqsFor(solution).find((f) => f.question.startsWith('How is the 1% platform fee worked out'))!
     const pm = worked('property-managers')
     const sp = worked('3eesh-life')
     for (const f of [pm, sp]) {
-      expect(f.answer).toContain('a SAR 200 booking paid online carries a SAR 6 platform fee, deducted from your payout')
-      expect(f.answer).toContain('refund SAR 100 of that booking to the customer, the fee drops to SAR 3')
-      expect(f.answerAr).toMatch(/200 ريال[\s\S]*6 ريالات[\s\S]*100 ريال[\s\S]*3 ريالات/)
+      expect(f.answer).toContain('a SAR 500 booking paid online carries a SAR 5 platform fee, deducted from your payout')
+      expect(f.answer).toContain('refund SAR 200 of that booking to the customer, the fee drops to SAR 3')
+      expect(f.answerAr).toMatch(/500 ريال[\s\S]*5 ريالات[\s\S]*200 ريال[\s\S]*3 ريالات/)
     }
-    expect(sp.answer).toContain('The same SAR 200 booking paid at your venue carries the same SAR 6, billed to you later.')
+    expect(sp.answer).toContain('The same SAR 500 booking paid at your venue carries the same SAR 5, billed to you later.')
     expect(pm.answer).not.toMatch(/venue/)
     for (const s of ['property-managers', '3eesh-life']) {
       expect(pricingFaqsFor(s).some((f) => f.solution === s && /refunds, cancellations and no shows/.test(f.question))).toBe(true)
@@ -99,17 +99,17 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
 
   it('quotes the same fee and add-on price in the FAQ, in both languages', () => {
     const pm = FAQS.find((f) => f.question === 'How much does Accez property management cost?')!
-    expect(pm.answer).toContain('3% platform fee')
+    expect(pm.answer).toContain('1% platform fee')
     expect(pm.answer).toContain('SAR 112.50 a month (USD 30)')
     expect(pm.answerAr).toContain('112.50 ريال شهريًا')
     const sp = FAQS.find((f) => f.question === 'How much does 3eesh.life cost?')!
-    expect(sp.answer).toContain('3% platform fee on each booking a customer makes through 3eesh.life')
-    expect(sp.answerAr).toContain('رسوم منصة 3%')
+    expect(sp.answer).toContain('1% platform fee on each booking a customer makes through 3eesh.life')
+    expect(sp.answerAr).toContain('رسوم منصة 1%')
   })
 
   it('shows no discount, launch, trial or VAT breakdown', () => {
     const text = JSON.stringify([PM_PRICING_COPY, FAQS])
-    for (const word of [/50 ?%/, /launch/i, /discount/i, /\boff\b/i, /trial/i, /\b1 ?%/, /300/, /1,000/, /15 ?%/, /excl/i, /\+ ?VAT/, /plus VAT/i, /VAT (of|at) /i, /خصم/, /(?<!ت)وفر/, /تجربة/, /غير شامل/]) expect(text, String(word)).not.toMatch(word)
+    for (const word of [/50 ?%/, /launch/i, /discount/i, /\boff\b/i, /trial/i, /300/, /1,000/, /15 ?%/, /excl/i, /\+ ?VAT/, /plus VAT/i, /VAT (of|at) /i, /خصم/, /(?<!ت)وفر/, /تجربة/, /غير شامل/]) expect(text, String(word)).not.toMatch(word)
   })
 
   it('lists no feature the product does not have', () => {
@@ -155,10 +155,10 @@ describe('owner ruling, 20 Dec 2026: no tips, OTA or self added booking rules fo
     }
   })
 
-  it('still says the 3% applies at the venue and is billed later', () => {
+  it('still says the 1% applies at the venue and is billed later', () => {
     const sp = FAQS.find((f) => f.question === 'Do I pay the platform fee on bookings paid at my venue?')!
     expect(sp.answer).toContain('whether they pay online or at your venue')
     expect(sp.answer).toContain('billed to you later, so you keep a card or bank account on file, or sign an agreement to be invoiced')
-    expect(read('components', 'legal', 'TermsContent.tsx')).toContain('the 3% platform fee is still due')
+    expect(read('components', 'legal', 'TermsContent.tsx')).toContain('the 1% platform fee is still due')
   })
 })

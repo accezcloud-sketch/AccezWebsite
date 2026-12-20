@@ -100,7 +100,7 @@ The marketplace is part of 3eesh.life, the booking solution for service business
 
 ### Is Accez.Cloud suitable for small property managers?
 
-The platform is built to work for small portfolios as well as larger operations, with staff roles and owner statements that matter more as you grow. It is free to join, with no plans or limits, and takes a 3% platform fee on unit reservations and service bookings paid through Accez. See the details on the [property manager pricing page](/pricing/property-managers/).
+The platform is built to work for small portfolios as well as larger operations, with staff roles and owner statements that matter more as you grow. It is free to join, with no plans or limits, and takes a 1% platform fee on unit reservations and service bookings paid through Accez. See the details on the [property manager pricing page](/pricing/property-managers/).
 
 ### Does Accez.Cloud integrate with Saudi government platforms like Ejar?
 
@@ -197,7 +197,7 @@ Yardi وBuildium منصتان عالميتان راسختان بُنيتا في 
 
 ### هل Accez.Cloud مناسب لمديري العقارات الصغار؟
 
-صُممت المنصة لتناسب المحافظ الصغيرة والعمليات الأكبر على حد سواء، مع صلاحيات للموظفين وكشوف حسابات للملاك تزداد أهميتها كلما نمَوت. والانضمام إليها مجاني، بلا باقات ولا حدود، وتأخذ رسوم منصة 3% على حجوزات الوحدات وحجوزات الخدمات التي تُدفع عبر أكسيز. وتجد التفاصيل في [صفحة أسعار مديري العقارات](/ar/pricing/property-managers/).
+صُممت المنصة لتناسب المحافظ الصغيرة والعمليات الأكبر على حد سواء، مع صلاحيات للموظفين وكشوف حسابات للملاك تزداد أهميتها كلما نمَوت. والانضمام إليها مجاني، بلا باقات ولا حدود، وتأخذ رسوم منصة 1% على حجوزات الوحدات وحجوزات الخدمات التي تُدفع عبر أكسيز. وتجد التفاصيل في [صفحة أسعار مديري العقارات](/ar/pricing/property-managers/).
 
 ### هل يتكامل Accez.Cloud مع المنصات الحكومية السعودية مثل إيجار؟
 

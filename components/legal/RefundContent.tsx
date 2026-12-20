@@ -42,7 +42,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
                 <>Non-refundable for the month already paid; the add-on stays active to the end of that month (section <SectionNo to="billing" />)</>,
               ],
               [
-                <strong key="f">The Accez 3% platform fee</strong>,
+                <strong key="f">The Accez 1% platform fee</strong>,
                 'Accez',
                 <>Follows the money you keep: reversed in full on a full refund, reduced in proportion on a partial refund (section <SectionNo to="fees-on-refund" />)</>,
               ],
@@ -105,8 +105,8 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         <ul>
           <Only for="pm" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value;</Only>
           <Only for="sp" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value;</Only>
-          <Only for="pm" as="li">the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 3% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />).</Only>
-          <Only for="sp" as="li">where the booking is cancelled or the customer does not show up, the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 3% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />); and</Only>
+          <Only for="pm" as="li">the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 1% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />).</Only>
+          <Only for="sp" as="li">where the booking is cancelled or the customer does not show up, the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 1% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />); and</Only>
           <Only for="sp" as="li">any balance a customer paid you directly, outside the platform, is a matter between you and that customer. We do not hold that money and cannot refund it.</Only>
         </ul>
         <Only for="pm">
@@ -141,7 +141,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         </Only>
         <Only for="sp">
           <p>
-            Joining 3eesh.life is free and there is no monthly fee. We charge a 3% platform fee on
+            Joining 3eesh.life is free and there is no monthly fee. We charge a 1% platform fee on
             bookings, as set out in our <DocLink to="terms">Terms of Service</DocLink>. When a
             booking is refunded, cancelled or a no-show, the platform fee follows the money you keep,
             as set out in section <SectionNo to="fees-on-refund" />.
@@ -164,7 +164,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           actually comes back, so it is set out here explicitly.
         </p>
 
-        <h3>{brand} platform fee (3%)</h3>
+        <h3>{brand} platform fee (1%)</h3>
         <p>The platform fee follows the money you keep:</p>
         <ul>
           <li>if the customer receives a full refund, the platform fee on that booking is reversed in full;</li>
@@ -174,12 +174,12 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
             is no platform fee; and
           </li>
           <li>
-            if you keep a deposit, or a cancellation or no-show charge, the platform fee is 3% of
+            if you keep a deposit, or a cancellation or no-show charge, the platform fee is 1% of
             the amount you keep.
           </li>
         </ul>
         <p>
-          A refund of the full amount you approve counts as a full refund, even where the payment processor keeps its own fee. For example, a SAR 200 booking carries a platform fee of SAR 6. If SAR 100 is refunded to
+          A refund of the full amount you approve counts as a full refund, even where the payment processor keeps its own fee. For example, a SAR 500 booking carries a platform fee of SAR 5. If SAR 200 is refunded to
           the customer, the fee drops to SAR 3.
         </p>
 

@@ -153,14 +153,14 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           {audience === 'pm'
             ? 'with no plans to buy; the only monthly charge is the optional channel manager add-on.'
             : 'and there is no monthly fee.'}{' '}
-          We charge a 3% platform fee on the bookings set out in section{' '}
+          We charge a 1% platform fee on the bookings set out in section{' '}
           <SectionNo to="fees" />, which is also where you will find how it is calculated and
           collected.
         </p>
         <Only for="sp">
           <LegalCallout title="Who you pay and who pays you">
             <p>
-              Every amount payable for 3eesh.life under these Terms, including the 3% platform fee,
+              Every amount payable for 3eesh.life under these Terms, including the 1% platform fee,
               is charged by and payable to{' '}
               <strong>Cloud Valley LLC</strong>. Payments your customers make through 3eesh.life
               are collected through our payment processor, and we transfer your share to your
@@ -241,8 +241,8 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
       <S id="fees" title="Platform fees">
         <p>
           {audience === 'sp'
-            ? 'We charge a platform fee of 3% on every booking a customer makes through 3eesh.life, whether they book on the 3eesh.life marketplace or on your own 3eesh.life booking page, and whether they pay online or at the venue.'
-            : 'We charge a platform fee of 3% on every unit reservation and every service booking paid through Accez.'}{' '}
+            ? 'We charge a platform fee of 1% on every booking a customer makes through 3eesh.life, whether they book on the 3eesh.life marketplace or on your own 3eesh.life booking page, and whether they pay online or at the venue.'
+            : 'We charge a platform fee of 1% on every unit reservation and every service booking paid through Accez.'}{' '}
           Where a booking is paid online through the platform, the fee is deducted from your payout
           at the time the payment is processed, before funds reach you.
         </p>
@@ -251,13 +251,13 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           <LegalTable
             head={['Transaction type', 'Fee basis']}
             rows={[
-              ['Unit reservations paid through Accez', '3% of the amount paid through Accez.'],
+              ['Unit reservations paid through Accez', '1% of the amount paid through Accez.'],
               [
                 "Resident and guest bookings of your property's services paid through Accez",
-                '3% of the amount paid through Accez.',
+                '1% of the amount paid through Accez.',
               ],
             ]}
-            caption="The 3% platform fee is the same for every account and is shown in the platform."
+            caption="The 1% platform fee is the same for every account and is shown in the platform."
           />
         </Only>
         <Only for="sp">
@@ -267,14 +267,14 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             rows={[
               [
                 'Bookings customers make on the 3eesh.life marketplace or on your own 3eesh.life booking page',
-                '3% of the booking value, whether the customer pays online or at the venue.',
+                '1% of the booking value, whether the customer pays online or at the venue.',
               ],
             ]}
-            caption="The 3% platform fee is the same for every business and is shown in your 3eesh.life dashboard."
+            caption="The 1% platform fee is the same for every business and is shown in your 3eesh.life dashboard."
           />
           <p>
             <strong>Bookings paid at the venue.</strong> Where a customer books through 3eesh.life and
-            pays you at the venue rather than through the platform, the 3% platform fee is still due
+            pays you at the venue rather than through the platform, the 1% platform fee is still due
             and we bill it to you later, on the booking price shown in 3eesh.life after any discount.
             Bookings you mark as cancelled or as a no-show, where you keep nothing, are not billed. For this you must keep a credit card or bank account on file
             with us, or sign an agreement with us to be invoiced. The card or bank account is held
@@ -286,7 +286,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         <p><strong>How the fee is calculated:</strong></p>
         <ul>
           <li>
-            it is 3% of the amount the customer pays for the booking, after any discount, and
+            it is 1% of the amount the customer pays for the booking, after any discount, and
             including any extras booked with it;
           </li>
           <Only for="pm" as="li">
@@ -294,7 +294,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             deposit, the fee is charged on the amount actually paid through Accez; and
           </Only>
           <Only for="sp" as="li">
-            where a booking is taken with a deposit, the fee is still 3% of the booking value: the
+            where a booking is taken with a deposit, the fee is still 1% of the booking value: the
             part on the deposit is charged when the deposit is paid, and the rest is billed to you
             later if the booking goes ahead, as for bookings paid at the venue; and
           </Only>
@@ -305,11 +305,11 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </ul>
         <p>
           {audience === 'sp'
-            ? 'For example, a SAR 200 booking paid online carries a platform fee of SAR 6, deducted from your payout. The same SAR 200 booking paid at the venue carries a platform fee of SAR 6, billed to you later. If SAR 100 of a SAR 200 booking is refunded to the customer, the fee drops to SAR 3.'
-            : 'For example, a SAR 200 booking paid online carries a platform fee of SAR 6, deducted from your payout. If SAR 100 of it is refunded to the customer, the fee drops to SAR 3.'}
+            ? 'For example, a SAR 500 booking paid online carries a platform fee of SAR 5, deducted from your payout. The same SAR 500 booking paid at the venue carries a platform fee of SAR 5, billed to you later. If SAR 200 of a SAR 500 booking is refunded to the customer, the fee drops to SAR 3.'
+            : 'For example, a SAR 500 booking paid online carries a platform fee of SAR 5, deducted from your payout. If SAR 200 of it is refunded to the customer, the fee drops to SAR 3.'}
         </p>
         <p>
-          <strong>Payment processing fees.</strong> The 3% platform fee is separate from any
+          <strong>Payment processing fees.</strong> The 1% platform fee is separate from any
           payment processing fees that apply. Processing fees depend on the provider (Stripe or
           Tap), the payment method and the merchant agreement. They are not part of our platform
           fee, and our platform fee does not include them.
@@ -380,8 +380,8 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </p>
         <p>
           {audience === 'pm'
-            ? 'Our prices, the 3% platform fee and the channel manager add-on, include VAT where it applies.'
-            : 'Our prices, including the 3% platform fee, include VAT where it applies.'}{' '}
+            ? 'Our prices, the 1% platform fee and the channel manager add-on, include VAT where it applies.'
+            : 'Our prices, including the 1% platform fee, include VAT where it applies.'}{' '}
           We do not provide tax or legal advice.
         </p>
       </S>
@@ -412,7 +412,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             is no platform fee; and
           </li>
           <li>
-            if you keep a deposit, or a cancellation or no-show charge, the platform fee is 3% of
+            if you keep a deposit, or a cancellation or no-show charge, the platform fee is 1% of
             the amount you keep.
           </li>
         </ul>
