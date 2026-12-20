@@ -21,8 +21,9 @@ export const PORTAL_SIGN_UP = 'https://portal.accez.cloud/sign-up'
 /**
  * 3eesh.life, the second solution, has its own partner portal. Buttons that
  * promise a new account ("Get started", "Start free", "Create an account")
- * open its sign-up page; "Sign in" opens PROVIDER_LOGIN. Changed 19 Dec 2026
- * after the team found sign-up buttons landing on the login screen.
+ * open its sign-up page. Changed 19 Dec 2026 after the team found sign-up
+ * buttons landing on the login screen. Since 20 Dec 2026 the header menu is
+ * "Sign up" too (owner), so the login URLs below are kept for reference only.
  */
 export const PROVIDER_SIGN_UP = 'https://partners.3eesh.life/sp/signup'
 

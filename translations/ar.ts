@@ -11,7 +11,7 @@ export const ar = {
     bookDemo: 'اطلب عرضًا توضيحيًا',
     product: 'الحلول',
     about: 'من نحن',
-    signIn: 'تسجيل الدخول',
+    signIn: 'إنشاء حساب',
     signInPM: 'مدير العقارات',
     signInPMDesc: 'إدارة العقارات والحجوزات والملاك',
     signInSP: '3eesh.life',

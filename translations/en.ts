@@ -11,7 +11,7 @@ export const en = {
     bookDemo: 'Book a demo',
     product: 'Solutions',
     about: 'About',
-    signIn: 'Sign in',
+    signIn: 'Sign up',
     signInPM: 'Property manager',
     signInPMDesc: 'Manage properties, bookings and owners',
     signInSP: '3eesh.life',

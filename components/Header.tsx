@@ -93,9 +93,9 @@ export default function Header() {
     { links: LEGAL_DOCUMENTS.map((d) => ({ label: d.title[language], href: href(legalHref(d.key)) })) },
   ]
 
-  // Sign in: each solution has its own portal, so the menu names the role.
+  // Sign up: each solution has its own sign-up page, so the menu names the role.
   const signInSections: NavSection[] = [
-    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.role[language], href: s.loginUrl, external: true, intent: 'sign-in' as const, logo: s.logo })) },
+    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.role[language], href: s.signUpUrl, external: true, logo: s.logo })) },
   ]
 
   // Before scrolling, on a photo, the header is white text on the photo.
@@ -162,7 +162,7 @@ export default function Header() {
             <button onClick={() => setLanguage(ar ? 'en' : 'ar')} className={linkClass}>
               {ar ? 'English' : 'العربية'}
             </button>
-            <NavDropdown name="sign-in" label={t.header.signIn} sections={signInSections} align="end" triggerClassName={linkClass} />
+            <NavDropdown name="sign-up" label={t.header.signIn} sections={signInSections} align="end" triggerClassName={linkClass} />
             <a href={action.href} {...actionProps} className="ui-btn ui-btn-primary" style={{ padding: '.55rem 1rem', fontSize: 14 }}>
               {action.label}
             </a>
@@ -210,11 +210,11 @@ export default function Header() {
                   ))}
                   <MobileNavGroup name="resources" label={ar ? 'الموارد' : 'Resources'} sections={markCurrent(resourcesSections)} onNavigate={closeMobile} />
 
-                  {/* Sign in: flat, since a nested dropdown in a drawer is an extra tap. */}
+                  {/* Sign up: flat, since a nested dropdown in a drawer is an extra tap. */}
                   <div className="mt-3 pt-3 flex flex-col gap-1" style={{ borderTop: '1px solid var(--border)' }}>
                     <p className="text-xs pb-1 text-muted">{t.header.signIn}</p>
                     {PLATFORM_SOLUTIONS.map((s) => (
-                      <a key={s.key} href={s.loginUrl} target="_blank" rel="noopener noreferrer" data-intent="sign-in" onClick={closeMobile} className="inline-flex items-center gap-2 text-soft hover:text-strong font-medium transition-colors duration-200 py-2">
+                      <a key={s.key} href={s.signUpUrl} target="_blank" rel="noopener noreferrer" onClick={closeMobile} className="inline-flex items-center gap-2 text-soft hover:text-strong font-medium transition-colors duration-200 py-2">
                         <SolutionLogo solution={s} height={16} />
                         {s.role[language]}
                       </a>
