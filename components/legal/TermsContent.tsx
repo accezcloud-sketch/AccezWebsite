@@ -2,7 +2,7 @@ import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/com
 import { TERMS_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
 const LAST_UPDATED = '19 December 2026'
-const EFFECTIVE = '25 August 2026'
+const EFFECTIVE = '20 December 2026'
 
 export default function TermsContent({ audience }: { audience: AudienceView }) {
   const { S, Only, SectionNo, DocLink } = legalDocumentParts(TERMS_SECTIONS, audience, 'en')

@@ -2,7 +2,7 @@ import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/com
 import { REFUND_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
 const LAST_UPDATED = '١٩ ديسمبر ٢٠٢٦'
-const EFFECTIVE = '٢٥ أغسطس ٢٠٢٦'
+const EFFECTIVE = '٢٠ ديسمبر ٢٠٢٦'
 
 export default function RefundContentAr({ audience }: { audience: AudienceView }) {
   const { S, Only, SectionNo, DocLink } = legalDocumentParts(REFUND_SECTIONS, audience, 'ar')
@@ -186,7 +186,7 @@ export default function RefundContentAr({ audience }: { audience: AudienceView }
           <LegalCallout tone="warning" title="رسوم المعالجة على استرداد حجوزات الوحدات">
             <p>
               في استرداد حجوزات الوحدات، <strong>تُخصم</strong> من مبلغ الاسترداد أي رسوم معالجة يحتفظ
-              بها مزوّد الدفع. ويُظهر سجل الاسترداد قيمة الخصم وسببه بوضوح.
+              بها مزوّد الدفع، لذلك قد يستلم الضيف مبلغًا أقل قليلًا مما دفعه حتى عند الاسترداد الكامل. ويُظهر سجل الاسترداد قيمة الخصم وسببه بوضوح.
             </p>
           </LegalCallout>
         </Only>

@@ -2,7 +2,7 @@ import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/com
 import { REFUND_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
 const LAST_UPDATED = '19 December 2026'
-const EFFECTIVE = '25 August 2026'
+const EFFECTIVE = '20 December 2026'
 
 export default function RefundContent({ audience }: { audience: AudienceView }) {
   const { S, Only, SectionNo, DocLink } = legalDocumentParts(REFUND_SECTIONS, audience, 'en')
@@ -193,8 +193,9 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           <LegalCallout tone="warning" title="Processing fees on reservation refunds">
             <p>
               For unit reservation refunds, any processing fee the payment processor keeps is{' '}
-              <strong>deducted from the refund</strong>. The refund record shows the deduction, so
-              you can see exactly what was withheld and why.
+              <strong>deducted from the refund</strong>, so even on a full refund the guest can receive
+              slightly less than they paid. The refund record shows the deduction, so you can see
+              exactly what was withheld and why.
             </p>
           </LegalCallout>
         </Only>
