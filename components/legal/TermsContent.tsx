@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { TERMS_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '19 December 2026'
+const LAST_UPDATED = '20 December 2026'
 const EFFECTIVE = '20 December 2026'
 
 export default function TermsContent({ audience }: { audience: AudienceView }) {

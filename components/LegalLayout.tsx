@@ -110,7 +110,7 @@ export default function LegalLayout({
               className="mt-6 flex flex-wrap gap-x-6 gap-y-1 text-sm"
               style={{ color: 'var(--text-muted)' }}
             >
-              {effectiveDate && effectiveDate !== lastUpdated && (
+              {effectiveDate && (
                 <span>
                   {L.effective}{' '}
                   <span style={{ color: 'var(--text)' }}>{effectiveDate}</span>
