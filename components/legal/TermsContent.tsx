@@ -336,7 +336,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
                 <a key="s2" href="https://stripe.com/pricing" target="_blank" rel="noopener noreferrer">stripe.com/pricing</a>,
               ],
               [
-                'Currency conversion',
+                'Stripe currency conversion',
                 <strong key="r3">+ 1%</strong>,
                 <a key="s3" href="https://stripe.com/pricing" target="_blank" rel="noopener noreferrer">stripe.com/pricing</a>,
               ],

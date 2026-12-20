@@ -295,7 +295,7 @@ export default function TermsContentAr({ audience }: { audience: AudienceView })
                 <a key="s2" href="https://stripe.com/pricing" target="_blank" rel="noopener noreferrer">stripe.com/pricing</a>,
               ],
               [
-                'تحويل العملة',
+                'تحويل العملة لدى Stripe',
                 <strong key="r3">+ ١٪</strong>,
                 <a key="s3" href="https://stripe.com/pricing" target="_blank" rel="noopener noreferrer">stripe.com/pricing</a>,
               ],
