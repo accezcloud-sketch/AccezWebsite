@@ -1,3 +1,5 @@
+import { readFileSync, readdirSync } from 'node:fs'
+import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { en } from '@/translations/en'
 import { ar } from '@/translations/ar'
@@ -8,6 +10,11 @@ import { PROVIDER_PRICING_COPY } from './providerPricing'
 import { solutionByKey } from '@/lib/platform/solutions'
 
 const ALL_COPY = [PM_PRICING_COPY.en, PM_PRICING_COPY.ar, PROVIDER_PRICING_COPY.en, PROVIDER_PRICING_COPY.ar]
+
+const ROOT = path.join(import.meta.dirname, '..', '..')
+const read = (...p: string[]) => readFileSync(path.join(ROOT, ...p), 'utf8')
+const LEGAL = readdirSync(path.join(ROOT, 'components', 'legal')).filter((f) => /^(Terms|Refund|Privacy)Content(Ar)?\.tsx$/.test(f))
+const BLOG = readdirSync(path.join(ROOT, 'content', 'blog')).filter((f) => f.endsWith('.md'))
 
 const COST_FAQS = FAQS.filter((f) => /^How much does .* cost\?$/.test(f.question))
 
@@ -69,10 +76,7 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
   })
 
   it('states which bookings carry the fee, for each solution', () => {
-    for (const s of [PM_PRICING_COPY.en.subtitle, COST_FAQS[0].answer]) {
-      expect(s).toContain('paid through Accez')
-      expect(s).toMatch(/Airbnb, Booking\.com or Expedia/)
-    }
+    for (const s of [PM_PRICING_COPY.en.subtitle, COST_FAQS[0].answer]) expect(s).toContain('paid through Accez')
     for (const s of [PROVIDER_PRICING_COPY.en.subtitle, COST_FAQS[1].answer]) expect(s).toContain('each booking a customer makes through 3eesh.life')
     expect(JSON.stringify([ALL_COPY, FAQS])).not.toMatch(/every (booking|reservation)/i)
   })
@@ -113,5 +117,48 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
     for (const claim of [/tenant perks/i, /news feed/i, /amenit/i, /owner portal/i, /announcement/i, /api access/i, /branded domain/i, /امتيازات/, /حجز المرافق/, /بوابة مالك/]) {
       expect(text, String(claim)).not.toMatch(claim)
     }
+  })
+})
+
+describe('owner ruling, 20 Dec 2026: no tips, OTA or self added booking rules for the fee', () => {
+  // Say nothing about tips, about Airbnb, Booking.com or Expedia reservations
+  // and the fee, or about bookings the business adds itself (phone, walk in).
+  const FEE_RULES = [
+    /\btips\b/i, /إكرامي/, /بقشيش/,
+    /(Airbnb|Booking\.com|Expedia)[^.]*(carr(y|ies) (no|none)|no Accez platform fee|\bnone\b)/i,
+    /(none|no (Accez )?platform fee) on (reservations|bookings) (from|that come in from) (Airbnb|Booking\.com|Expedia)/i,
+    /(لا|بلا|ولا) (تُحتسب )?(رسوم|شيئًا)[^.]*(Airbnb|Booking\.com|Expedia)/,
+    /(Airbnb|Booking\.com|Expedia)[^.]*(فلا تحمل|لا رسوم)/,
+    /(bookings?|reservations?) (you|the business|the salon|your staff)[^.]{0,30}(add|adds|enter)\b/i,
+    /walk-?in booking/i, /phone booking/i,
+    /تضيفها بنفسك|يضيفها (النشاط|الصالون) بنفسه|يدخلها فريقك|حجز هاتفي|حجز حضوري/,
+  ]
+  const expectClean = (label: string, text: string) => {
+    for (const rule of FEE_RULES) expect(text, `${label}: ${rule}`).not.toMatch(rule)
+  }
+
+  it('keeps them out of the pricing copy and every FAQ', () => {
+    expectClean('pricing copy', JSON.stringify(ALL_COPY))
+    expectClean('FAQs', JSON.stringify(FAQS))
+  })
+
+  it('keeps them out of the legal pages, in both languages', () => {
+    expect(LEGAL.length).toBeGreaterThanOrEqual(6)
+    for (const file of LEGAL) expectClean(file, read('components', 'legal', file))
+  })
+
+  it('keeps them out of llms.txt and the blog posts about the fee', () => {
+    expectClean('llms.txt', read('app', 'llms.txt', 'route.ts'))
+    for (const file of BLOG) {
+      const text = read('content', 'blog', file)
+      if (/platform fee|رسوم منصة/.test(text)) expectClean(file, text.replace(/(local|practical|energy-saving|screening|barbershop|Hajj and Umrah) tips/gi, ''))
+    }
+  })
+
+  it('still says the 3% applies at the venue and is billed later', () => {
+    const sp = FAQS.find((f) => f.question === 'Do I pay the platform fee on bookings paid at my venue?')!
+    expect(sp.answer).toContain('whether they pay online or at your venue')
+    expect(sp.answer).toContain('billed to you later, so you keep a card or bank account on file, or sign an agreement to be invoiced')
+    expect(read('components', 'legal', 'TermsContent.tsx')).toContain('the 3% platform fee is still due')
   })
 })

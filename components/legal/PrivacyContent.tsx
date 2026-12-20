@@ -111,7 +111,8 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
         <p>
           Messages sent through the platform&apos;s inbox and chat, and the content of SMS
           messages sent or received through the platform&apos;s messaging features,
-          together with the phone numbers involved. Support tickets and any correspondence with us.
+          together with the phone numbers involved. Support tickets and any correspondence with us. If you message us on WhatsApp, your message
+          and phone number reach us through WhatsApp (Meta), and we use them to answer you.
         </p>
 
         <Only for="pm">

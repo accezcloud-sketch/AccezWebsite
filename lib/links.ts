@@ -36,8 +36,8 @@ export const PORTAL_LOGIN = 'https://portal.accez.cloud/login'
 export const PROVIDER_LOGIN = 'https://partners.3eesh.life/sp/login'
 
 /**
- * The WhatsApp chat link shown in the contact section and the footer.
- * Still the +1 844 number: the team decided on 18 Dec 2026 to replace it with
- * a Saudi WhatsApp number connected to an AI assistant. Change it here only.
+ * The WhatsApp chat link shown in the contact section and the footer: the
+ * Saudi company number +966 55 132 7626 (team call 18 Dec 2026, replaces the
+ * old +1 844 number). Change it here only.
  */
-export const WHATSAPP = 'https://wa.me/18444603371'
+export const WHATSAPP = 'https://wa.me/966551327626'

@@ -241,8 +241,8 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
       <S id="fees" title="Platform fees">
         <p>
           {audience === 'sp'
-            ? 'We charge a platform fee of 3% on every booking a customer makes through 3eesh.life, whether they book on the 3eesh.life marketplace or on your own 3eesh.life booking page, and whether they pay online or at the venue. Bookings you add yourself, for example a phone or walk-in booking you enter in your calendar, carry no platform fee, unless the customer pays for that booking through the platform, in which case the 3% applies.'
-            : 'We charge a platform fee of 3% on every unit reservation and every service booking paid through Accez. Reservations that come in from Airbnb, Booking.com or Expedia carry no Accez platform fee, because those channels collect the payment. Reservations you or your staff enter yourselves carry the fee only when they are paid through Accez.'}{' '}
+            ? 'We charge a platform fee of 3% on every booking a customer makes through 3eesh.life, whether they book on the 3eesh.life marketplace or on your own 3eesh.life booking page, and whether they pay online or at the venue.'
+            : 'We charge a platform fee of 3% on every unit reservation and every service booking paid through Accez.'}{' '}
           Where a booking is paid online through the platform, the fee is deducted from your payout
           at the time the payment is processed, before funds reach you.
         </p>
@@ -256,10 +256,6 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
                 "Resident and guest bookings of your property's services paid through Accez",
                 '3% of the amount paid through Accez.',
               ],
-              [
-                'Reservations from Airbnb, Booking.com or Expedia',
-                'No Accez platform fee.',
-              ],
             ]}
             caption="The 3% platform fee is the same for every account and is shown in the platform."
           />
@@ -272,10 +268,6 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
               [
                 'Bookings customers make on the 3eesh.life marketplace or on your own 3eesh.life booking page',
                 '3% of the booking value, whether the customer pays online or at the venue.',
-              ],
-              [
-                'Bookings you add yourself, for example a phone or walk-in booking',
-                'No platform fee, unless the customer pays for the booking through the platform, in which case 3% applies.',
               ],
             ]}
             caption="The 3% platform fee is the same for every business and is shown in your 3eesh.life dashboard."
@@ -297,9 +289,6 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             it is 3% of the amount the customer pays for the booking, after any discount, and
             including any extras booked with it;
           </li>
-          <Only for="sp" as="li">
-            <strong>tips are not subject to platform fees</strong> and pass to you in full;
-          </Only>
           <Only for="pm" as="li">
             where only part of a reservation or booking is paid through Accez, for example a
             deposit, the fee is charged on the amount actually paid through Accez; and

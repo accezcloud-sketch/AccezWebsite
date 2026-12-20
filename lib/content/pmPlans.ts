@@ -2,9 +2,9 @@
  * Accez property management pricing copy, in both languages. Plain data for
  * the property management pricing section. Team decision, 18 Dec 2026: free
  * to join, no plans and no limits on properties or units, a platform fee on
- * each unit reservation and service booking paid through Accez (none on
- * Airbnb, Booking.com or Expedia reservations), and an optional channel
- * manager add-on (pricing spec v2, 19 Dec 2026).
+ * each unit reservation and service booking paid through Accez, and an
+ * optional channel manager add-on (pricing spec v2, 19 Dec 2026; owner
+ * ruling 20 Dec 2026: say nothing about OTA reservations and the fee).
  */
 import type { Locale } from '@/lib/i18n'
 import { PORTAL_SIGN_UP } from '@/lib/links'
@@ -17,7 +17,7 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
     eyebrow: 'Pricing',
     titleLead: 'Free to join,',
     titleAccent: `${PLATFORM_FEE} per booking`,
-    subtitle: `No plans to buy and no limits on properties or units. Accez takes a ${PLATFORM_FEE} platform fee on each unit reservation and service booking paid through Accez; reservations from Airbnb, Booking.com or Expedia carry none. Prices include VAT where it applies. Payment processing fees are separate from the ${PLATFORM_FEE}.`,
+    subtitle: `No plans to buy and no limits on properties or units. Accez takes a ${PLATFORM_FEE} platform fee on each unit reservation and service booking paid through Accez. Prices include VAT where it applies. Payment processing fees are separate from the ${PLATFORM_FEE}.`,
     cards: [
       {
         name: 'Property management',
@@ -58,7 +58,7 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
     eyebrow: 'الأسعار',
     titleLead: 'الانضمام مجاني،',
     titleAccent: `و${PLATFORM_FEE} لكل حجز`,
-    subtitle: `بلا باقات تشتريها، وبلا حدود على عدد العقارات أو الوحدات. تأخذ أكسيز رسوم منصة ${PLATFORM_FEE} على كل حجز وحدة وكل حجز خدمة يُدفع عبر أكسيز، ولا رسوم على الحجوزات القادمة من Airbnb أو Booking.com أو Expedia. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم معالجة المدفوعات منفصلة عن رسوم ${PLATFORM_FEE}.`,
+    subtitle: `بلا باقات تشتريها، وبلا حدود على عدد العقارات أو الوحدات. تأخذ أكسيز رسوم منصة ${PLATFORM_FEE} على كل حجز وحدة وكل حجز خدمة يُدفع عبر أكسيز. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم معالجة المدفوعات منفصلة عن رسوم ${PLATFORM_FEE}.`,
     cards: [
       {
         name: 'إدارة العقارات',

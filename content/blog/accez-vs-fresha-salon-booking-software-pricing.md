@@ -9,7 +9,7 @@ primaryKeyword: "fresha alternative"
 excerpt: "Fresha charges a monthly fee per bookable team member and a one time 20% fee on a new client's first marketplace booking, with no fee on direct bookings. 3eesh.life is free to join, with no monthly fee and no seat fees, and takes a 3% platform fee on bookings clients make through 3eesh.life. Here is which costs less for a salon in Saudi Arabia, and when."
 excerptAr: "تحاسب فريشا برسوم شهرية لكل موظف يستقبل الحجوزات ورسوم 20% لمرة واحدة على أول حجز لعميل جديد من السوق، ولا رسوم على الحجوزات المباشرة. أما 3eesh.life فالانضمام إليها مجاني، بلا رسوم شهرية ولا رسوم لكل موظف، وتأخذ رسوم منصة 3% على الحجوزات التي يجريها العملاء عبر 3eesh.life. إليك أيهما أقل تكلفة لصالون في السعودية، ومتى."
 date: "2026-11-26"
-updated: "2026-12-19"
+updated: "2026-12-20"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/accez-vs-fresha-salon-booking-software-pricing.webp"
@@ -22,7 +22,7 @@ tags: ["3eesh.life vs fresha", "fresha alternative", "salon booking software", "
 tagsAr: ["3eesh.life أم فريشا", "بديل فريشا", "برامج حجز الصالونات", "الأسعار", "صالونات الحلاقة", "السعودية"]
 ---
 
-Fresha charges a monthly fee for each bookable team member, plus a one time 20% fee on a new client's first marketplace booking, and no fee on direct bookings. 3eesh.life is free to join, with no monthly fee and no per seat charge; it takes a 3% platform fee on each booking a client makes through 3eesh.life, whether the booking comes from its marketplace or from your own 3eesh.life booking page. Bookings you add yourself carry no platform fee unless the client pays for them through the platform. So Fresha's bill grows with your team and your new marketplace clients, while 3eesh.life's bill grows with the value of the bookings clients make through it. In our examples at Fresha's US prices, 3eesh.life costs less for a small barbershop, about the same for an 8 stylist salon taking SAR 25,000 of bookings a month, and more for an established salon whose bookings come mostly from regular clients.
+Fresha charges a monthly fee for each bookable team member, plus a one time 20% fee on a new client's first marketplace booking, and no fee on direct bookings. 3eesh.life is free to join, with no monthly fee and no per seat charge; it takes a 3% platform fee on each booking a client makes through 3eesh.life, whether the booking comes from its marketplace or from your own 3eesh.life booking page. So Fresha's bill grows with your team and your new marketplace clients, while 3eesh.life's bill grows with the value of the bookings clients make through it. In our examples at Fresha's US prices, 3eesh.life costs less for a small barbershop, about the same for an 8 stylist salon taking SAR 25,000 of bookings a month, and more for an established salon whose bookings come mostly from regular clients.
 
 The headline price rarely tells the whole story. This guide compares 3eesh.life and Fresha line by line: the monthly subscription, staff costs, direct bookings, marketplace fees and card processing. It then works through three salons of different sizes and shows the monthly booking value at which the two cost the same.
 
@@ -31,7 +31,7 @@ The headline price rarely tells the whole story. This guide compares 3eesh.life 
 | | 3eesh.life | Fresha |
 |---|---|---|
 | Joining and monthly subscription | Free to join, no monthly fee | $14.95 per bookable team member |
-| Direct bookings | 3% platform fee on bookings from your own 3eesh.life booking page; none on bookings you add yourself, unless the client pays through the platform | No fee |
+| Direct bookings | 3% platform fee on bookings from your own 3eesh.life booking page | No fee |
 | New client's first marketplace booking | 3% platform fee | 20%, minimum $6 |
 | A client's later bookings | 3% platform fee on each booking the client makes through 3eesh.life | No fee |
 | Card processing | Separate from the 3%; fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement | Optional, 2.2% to 3.3% plus $0.20 |
@@ -48,7 +48,7 @@ Fresha has three plans. One person businesses use the Independent plan. As soon 
 
 3eesh.life is free to join and has no plans to choose between. There is no monthly fee, no per seat charge and no limit on staff or services.
 
-Instead, 3eesh.life takes a flat 3% platform fee on each booking a client makes through 3eesh.life: bookings from the marketplace and bookings from your own 3eesh.life booking page alike, whether the client pays online or at your venue. Bookings you add yourself, such as a phone or walk-in booking entered in your calendar, carry no platform fee unless the client pays for them through the platform. For a booking the client pays at your venue, 3eesh.life bills you the 3% later, so you keep a card or bank account on file, or sign an agreement to be invoiced. The 3% includes VAT where it applies.
+Instead, 3eesh.life takes a flat 3% platform fee on each booking a client makes through 3eesh.life: bookings from the marketplace and bookings from your own 3eesh.life booking page alike, whether the client pays online or at your venue. For a booking the client pays at your venue, 3eesh.life bills you the 3% later, so you keep a card or bank account on file, or sign an agreement to be invoiced. The 3% includes VAT where it applies.
 
 The platform fee follows the money you keep. If you refund a client in full, the platform fee on that booking is reversed in full; a partial refund reduces it in proportion. A cancellation or no show where you keep nothing carries no platform fee. If you keep a deposit or a cancellation or no show charge, the fee is 3% of the amount you keep. Processing fees on refunds follow the payment provider's own rules. See the details on the [3eesh.life pricing page](/pricing/3eesh-life/).
 
@@ -69,7 +69,7 @@ Each new stylist on Fresha adds about SAR 56 a month at US prices, and the seat 
 
 Here the comparison runs the other way. Fresha charges no booking fee on direct bookings: bookings that come through your own website, direct booking links, Instagram or Facebook. Regular clients who rebook with you carry no Fresha fee either.
 
-3eesh.life charges its 3% platform fee on each booking a client makes through 3eesh.life, including bookings from your own 3eesh.life booking page and repeat bookings regular clients make there. Bookings you add yourself, such as a phone or walk-in booking entered in your calendar, carry no platform fee unless the client pays for them through the platform. If most of your bookings are direct and repeat and clients make them through 3eesh.life, that 3% is the cost to weigh against Fresha's seat fees.
+3eesh.life charges its 3% platform fee on each booking a client makes through 3eesh.life, including bookings from your own 3eesh.life booking page and repeat bookings regular clients make there. If most of your bookings are direct and repeat and clients make them through 3eesh.life, that 3% is the cost to weigh against Fresha's seat fees.
 
 ## How the Marketplace Fees Work
 
@@ -83,7 +83,7 @@ Fresha charges a one time fee on the first booking of a brand new client who dis
 
 3eesh.life takes the same 3% on a marketplace booking as on any other booking a client makes through 3eesh.life, for new and returning clients alike. There is no extra fee for a new client and no charge per lead.
 
-On a SAR 150 first visit from a new marketplace client, Fresha's fee is SAR 30 and 3eesh.life's is SAR 4.50. On that client's next SAR 150 visit, Fresha charges nothing, while 3eesh.life charges SAR 4.50 if the client books the visit through 3eesh.life, and nothing if you add the booking yourself and the client does not pay through the platform.
+On a SAR 150 first visit from a new marketplace client, Fresha's fee is SAR 30 and 3eesh.life's is SAR 4.50. On that client's next SAR 150 visit, Fresha charges nothing, while 3eesh.life charges SAR 4.50 when the client books the visit through 3eesh.life.
 
 ## Card Processing
 
@@ -98,7 +98,7 @@ To compare total monthly cost, we worked through three salons of different sizes
 - Every new marketplace client's first visit is SAR 150, below the level where Fresha's cap applies.
 - Fresha is priced at its US prices, converted at 3.75 riyals to the dollar.
 - The monthly bookings figure is the total value of bookings the salon takes through the platform, including the new clients' first visits. These are example figures we chose to show the range, not market averages.
-- For 3eesh.life, every booking counted is one a client makes through 3eesh.life, so the 3% applies to the whole monthly figure; bookings the salon adds itself carry no platform fee unless the client pays through the platform.
+- For 3eesh.life, every booking counted is one a client makes through 3eesh.life, so the 3% applies to the whole monthly figure.
 - All figures are before card processing on both platforms.
 
 | Salon | Monthly bookings | New marketplace clients this month | Fresha | 3eesh.life |
@@ -149,7 +149,7 @@ No. Fresha's new client fee applies once, on the first booking from a client who
 
 ### Does 3eesh.life charge for direct bookings?
 
-Yes, when clients make them through 3eesh.life. The 3% platform fee applies to each booking a client makes through 3eesh.life, including bookings from your own 3eesh.life booking page, whether the client pays online or at your venue. Bookings you add yourself, such as a phone or walk-in booking, carry no platform fee unless the client pays for them through the platform. Payment processing fees are separate from the 3%.
+Yes, when clients make them through 3eesh.life. The 3% platform fee applies to each booking a client makes through 3eesh.life, including bookings from your own 3eesh.life booking page, whether the client pays online or at your venue. Payment processing fees are separate from the 3%.
 
 ### Does 3eesh.life have a monthly fee or plans?
 
@@ -158,7 +158,7 @@ No. 3eesh.life is free to join, with no monthly fee, no plans to choose between 
 ## Key Takeaways
 
 - Fresha charges $14.95 a month per bookable team member; 3eesh.life is free to join, with no monthly fee and no seat fees.
-- 3eesh.life takes a 3% platform fee on each booking clients make through it, from the marketplace or your own 3eesh.life booking page; bookings you add yourself carry no platform fee unless the client pays through the platform. Fresha charges nothing on direct bookings.
+- 3eesh.life takes a 3% platform fee on each booking clients make through it, from the marketplace or your own 3eesh.life booking page. Fresha charges nothing on direct bookings.
 - On a new marketplace client's first booking, Fresha takes 20% and 3eesh.life takes 3%; that client's later bookings carry no Fresha fee.
 - 3eesh.life costs less while 3% of your monthly bookings through it stays below your Fresha bill; in our examples that point is about SAR 10,600 to SAR 37,400 of bookings a month.
 - Card processing is separate on both: on 3eesh.life, payment processing fees are separate from the 3% and depend on the provider (Stripe or Tap); on Fresha, it is an optional add on.
@@ -169,7 +169,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 
 <!-- AR -->
 
-تفرض فريشا رسومًا شهرية على كل موظف يستقبل الحجوزات، إضافة إلى رسوم 20% لمرة واحدة على أول حجز لعميل جديد من السوق، ولا رسوم على الحجوزات المباشرة. أما 3eesh.life فالانضمام إليها مجاني، بلا رسوم شهرية ولا رسوم لكل موظف، وتأخذ رسوم منصة 3% على كل حجز يجريه العميل عبر 3eesh.life، سواء جاء الحجز من سوقها أو من صفحة الحجز الخاصة بك على 3eesh.life. أما الحجوزات التي تضيفها بنفسك فلا تُحتسب عليها رسوم منصة، إلا إذا دفع العميل قيمتها عبر المنصة. لذلك تكبر فاتورة فريشا مع حجم فريقك وعدد عملائك الجدد من السوق، بينما تكبر فاتورة 3eesh.life مع قيمة الحجوزات التي يجريها العملاء عبرها. وفي أمثلتنا بأسعار فريشا الأمريكية، تكلف 3eesh.life أقل لمحل حلاقة صغير، وتقارب فريشا في التكلفة لصالون فيه 8 مصففين يستقبل حجوزات بقيمة 25,000 ريال شهريًا، وتكلف أكثر لصالون راسخ تأتي معظم حجوزاته من عملاء دائمين.
+تفرض فريشا رسومًا شهرية على كل موظف يستقبل الحجوزات، إضافة إلى رسوم 20% لمرة واحدة على أول حجز لعميل جديد من السوق، ولا رسوم على الحجوزات المباشرة. أما 3eesh.life فالانضمام إليها مجاني، بلا رسوم شهرية ولا رسوم لكل موظف، وتأخذ رسوم منصة 3% على كل حجز يجريه العميل عبر 3eesh.life، سواء جاء الحجز من سوقها أو من صفحة الحجز الخاصة بك على 3eesh.life. لذلك تكبر فاتورة فريشا مع حجم فريقك وعدد عملائك الجدد من السوق، بينما تكبر فاتورة 3eesh.life مع قيمة الحجوزات التي يجريها العملاء عبرها. وفي أمثلتنا بأسعار فريشا الأمريكية، تكلف 3eesh.life أقل لمحل حلاقة صغير، وتقارب فريشا في التكلفة لصالون فيه 8 مصففين يستقبل حجوزات بقيمة 25,000 ريال شهريًا، وتكلف أكثر لصالون راسخ تأتي معظم حجوزاته من عملاء دائمين.
 
 ونادرًا ما يروي السعر المعلن القصة كاملة. يقارن هذا الدليل بين 3eesh.life وفريشا بندًا بندًا: الاشتراك الشهري، وتكلفة الموظفين، والحجوزات المباشرة، ورسوم السوق، ومعالجة البطاقات. ثم يحسب التكلفة لثلاثة صالونات بأحجام مختلفة، ويبين قيمة الحجوزات الشهرية التي تتساوى عندها تكلفة المنصتين.
 
@@ -178,7 +178,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 | | 3eesh.life | فريشا |
 |---|---|---|
 | الانضمام والاشتراك الشهري | الانضمام مجاني، بلا رسوم شهرية | 14.95 دولارًا لكل موظف يستقبل الحجوزات |
-| الحجوزات المباشرة | رسوم منصة 3% على الحجوزات من صفحة الحجز الخاصة بك في 3eesh.life، ولا رسوم على الحجوزات التي تضيفها بنفسك إلا إذا دفع العميل عبر المنصة | بلا رسوم |
+| الحجوزات المباشرة | رسوم منصة 3% على الحجوزات من صفحة الحجز الخاصة بك في 3eesh.life | بلا رسوم |
 | أول حجز لعميل جديد من السوق | رسوم منصة 3% | 20% بحد أدنى 6 دولارات |
 | الحجوزات اللاحقة للعميل | رسوم منصة 3% على كل حجز يجريه العميل عبر 3eesh.life | بلا رسوم |
 | معالجة البطاقات | منفصلة عن رسوم 3%، وتعتمد رسومها على مزوّد الدفع (Stripe أو Tap) وطريقة الدفع واتفاقية التاجر | اختيارية، من 2.2% إلى 3.3% إضافة إلى 0.20 دولار |
@@ -195,7 +195,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 
 الانضمام إلى 3eesh.life مجاني، ولا توجد خطط تختار بينها. فلا رسوم شهرية، ولا رسوم لكل موظف، ولا حد لعدد الموظفين أو الخدمات.
 
-وبدلًا من ذلك، تأخذ 3eesh.life رسوم منصة ثابتة 3% على كل حجز يجريه العميل عبر 3eesh.life: الحجوزات من السوق والحجوزات من صفحة الحجز الخاصة بك على 3eesh.life على حد سواء، سواء دفع العميل عبر الإنترنت أو في مقر نشاطك. أما الحجوزات التي تضيفها بنفسك، مثل حجز هاتفي أو حجز حضوري تدخله في تقويمك، فلا تُحتسب عليها رسوم منصة، إلا إذا دفع العميل قيمتها عبر المنصة. وفي الحجز الذي يدفعه العميل في مقر نشاطك، تحاسبك 3eesh.life على رسوم 3% لاحقًا، لذا تحتفظ ببطاقة أو حساب بنكي مسجل لديها، أو توقّع اتفاقية للمحاسبة بفاتورة. ورسوم 3% تشمل ضريبة القيمة المضافة حيثما تنطبق.
+وبدلًا من ذلك، تأخذ 3eesh.life رسوم منصة ثابتة 3% على كل حجز يجريه العميل عبر 3eesh.life: الحجوزات من السوق والحجوزات من صفحة الحجز الخاصة بك على 3eesh.life على حد سواء، سواء دفع العميل عبر الإنترنت أو في مقر نشاطك. وفي الحجز الذي يدفعه العميل في مقر نشاطك، تحاسبك 3eesh.life على رسوم 3% لاحقًا، لذا تحتفظ ببطاقة أو حساب بنكي مسجل لديها، أو توقّع اتفاقية للمحاسبة بفاتورة. ورسوم 3% تشمل ضريبة القيمة المضافة حيثما تنطبق.
 
 تتبع رسوم المنصة المبلغ الذي تحتفظ به. فإذا رددت للعميل المبلغ كاملًا أُلغيت رسوم المنصة على ذلك الحجز بالكامل، والاسترداد الجزئي يخفضها بالنسبة نفسها. ولا رسوم منصة على الإلغاء أو عدم الحضور إذا لم تحتفظ بأي مبلغ. وإذا احتفظت بعربون أو برسوم إلغاء أو عدم حضور، فالرسوم 3% من المبلغ الذي تحتفظ به. أما رسوم المعالجة على المبالغ المستردة فتخضع لقواعد مزوّد الدفع نفسه. اطّلع على التفاصيل في [صفحة أسعار 3eesh.life](/ar/pricing/3eesh-life/).
 
@@ -216,7 +216,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 
 وهنا تنقلب المقارنة. لا تفرض فريشا رسوم حجز على الحجوزات المباشرة: الحجوزات التي تأتي عبر موقعك أو روابط الحجز المباشرة أو إنستغرام أو فيسبوك. ولا رسوم من فريشا كذلك على العملاء الدائمين الذين يعيدون الحجز معك.
 
-أما 3eesh.life فتأخذ رسوم منصة 3% على كل حجز يجريه العميل عبر 3eesh.life، بما في ذلك الحجوزات من صفحة الحجز الخاصة بك على 3eesh.life والحجوزات المتكررة التي يجريها العملاء الدائمون عبرها. أما الحجوزات التي تضيفها بنفسك، مثل حجز هاتفي أو حجز حضوري تدخله في تقويمك، فلا تُحتسب عليها رسوم منصة، إلا إذا دفع العميل قيمتها عبر المنصة. فإذا كانت معظم حجوزاتك مباشرة ومتكررة ويجريها العملاء عبر 3eesh.life، فرسوم 3% هي التكلفة التي تقارنها برسوم المقاعد في فريشا.
+أما 3eesh.life فتأخذ رسوم منصة 3% على كل حجز يجريه العميل عبر 3eesh.life، بما في ذلك الحجوزات من صفحة الحجز الخاصة بك على 3eesh.life والحجوزات المتكررة التي يجريها العملاء الدائمون عبرها. فإذا كانت معظم حجوزاتك مباشرة ومتكررة ويجريها العملاء عبر 3eesh.life، فرسوم 3% هي التكلفة التي تقارنها برسوم المقاعد في فريشا.
 
 ## كيف تعمل رسوم السوق
 
@@ -230,7 +230,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 
 تأخذ 3eesh.life على حجز السوق نسبة 3% نفسها التي تأخذها على أي حجز آخر يجريه العميل عبر 3eesh.life، للعملاء الجدد والعائدين على حد سواء. فلا رسوم إضافية على العميل الجديد، ولا رسوم لكل عميل محتمل.
 
-وعلى زيارة أولى بقيمة 150 ريالًا لعميل جديد من السوق، تبلغ رسوم فريشا 30 ريالًا ورسوم 3eesh.life 4.50 ريال. وعلى الزيارة التالية لذلك العميل بقيمة 150 ريالًا، لا تأخذ فريشا شيئًا، بينما تأخذ 3eesh.life 4.50 ريال إن حجز العميل الزيارة عبر 3eesh.life، ولا شيء إن أضفت الحجز بنفسك ولم يدفع العميل عبر المنصة.
+وعلى زيارة أولى بقيمة 150 ريالًا لعميل جديد من السوق، تبلغ رسوم فريشا 30 ريالًا ورسوم 3eesh.life 4.50 ريال. وعلى الزيارة التالية لذلك العميل بقيمة 150 ريالًا، لا تأخذ فريشا شيئًا، بينما تأخذ 3eesh.life 4.50 ريال إذا حجز العميل الزيارة عبر 3eesh.life.
 
 ## معالجة البطاقات
 
@@ -245,7 +245,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 - تبلغ الزيارة الأولى لكل عميل جديد من السوق 150 ريالًا، وهو دون المستوى الذي يُطبق فيه الحد الأقصى لدى فريشا.
 - تُحتسب فريشا بأسعارها الأمريكية، محولة بسعر 3.75 ريال للدولار.
 - رقم الحجوزات الشهرية هو إجمالي قيمة الحجوزات التي يستقبلها الصالون عبر المنصة، بما فيها الزيارات الأولى للعملاء الجدد. وهي أرقام اخترناها لتوضيح النطاق، لا متوسطات للسوق.
-- في 3eesh.life، نفترض أن كل الحجوزات المحسوبة هنا يجريها العملاء عبر 3eesh.life، لذا تُحتسب رسوم 3% على الرقم الشهري كله، أما الحجوزات التي يضيفها الصالون بنفسه فلا رسوم منصة عليها إلا إذا دفع العميل عبر المنصة.
+- في 3eesh.life، نفترض أن كل الحجوزات المحسوبة هنا يجريها العملاء عبر 3eesh.life، لذا تُحتسب رسوم 3% على الرقم الشهري كله.
 - كل الأرقام قبل معالجة البطاقات في المنصتين.
 
 | الصالون | الحجوزات الشهرية | العملاء الجدد من السوق هذا الشهر | فريشا | 3eesh.life |
@@ -296,7 +296,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 
 ### هل تفرض 3eesh.life رسومًا على الحجوزات المباشرة؟
 
-نعم، إذا أجراها العملاء عبر 3eesh.life. تُطبق رسوم المنصة 3% على كل حجز يجريه العميل عبر 3eesh.life، بما في ذلك الحجوزات من صفحة الحجز الخاصة بك على 3eesh.life، سواء دفع العميل عبر الإنترنت أو في مقر نشاطك. أما الحجوزات التي تضيفها بنفسك، مثل حجز هاتفي أو حجز حضوري، فلا تُحتسب عليها رسوم منصة إلا إذا دفع العميل قيمتها عبر المنصة. ورسوم معالجة المدفوعات منفصلة عن رسوم 3%.
+نعم، إذا أجراها العملاء عبر 3eesh.life. تُطبق رسوم المنصة 3% على كل حجز يجريه العميل عبر 3eesh.life، بما في ذلك الحجوزات من صفحة الحجز الخاصة بك على 3eesh.life، سواء دفع العميل عبر الإنترنت أو في مقر نشاطك. ورسوم معالجة المدفوعات منفصلة عن رسوم 3%.
 
 ### هل لدى 3eesh.life رسوم شهرية أو خطط؟
 
@@ -305,7 +305,7 @@ See how [3eesh.life](/solutions/3eesh-life/) runs bookings, your team and your c
 ## أبرز النقاط
 
 - تتقاضى فريشا 14.95 دولارًا شهريًا لكل موظف يستقبل الحجوزات، أما الانضمام إلى 3eesh.life فمجاني، بلا رسوم شهرية ولا رسوم مقاعد.
-- تأخذ 3eesh.life رسوم منصة 3% على كل حجز يجريه العملاء عبرها، من السوق أو من صفحة الحجز الخاصة بك على 3eesh.life، ولا رسوم منصة على الحجوزات التي تضيفها بنفسك إلا إذا دفع العميل عبر المنصة. أما فريشا فلا تأخذ شيئًا على الحجوزات المباشرة.
+- تأخذ 3eesh.life رسوم منصة 3% على كل حجز يجريه العملاء عبرها، من السوق أو من صفحة الحجز الخاصة بك على 3eesh.life. أما فريشا فلا تأخذ شيئًا على الحجوزات المباشرة.
 - على أول حجز لعميل جديد من السوق تأخذ فريشا 20% وتأخذ 3eesh.life 3%، ولا رسوم من فريشا على حجوزات ذلك العميل اللاحقة.
 - تكون 3eesh.life أقل تكلفة ما دامت 3% من حجوزاتك الشهرية عبرها أقل من فاتورة فريشا، وفي أمثلتنا تقع هذه النقطة بين نحو 10,600 و37,400 ريال من الحجوزات شهريًا.
 - معالجة البطاقات منفصلة في المنصتين: ففي 3eesh.life رسوم معالجة المدفوعات منفصلة عن رسوم 3% وتعتمد على مزوّد الدفع (Stripe أو Tap)، وهي في فريشا إضافة اختيارية.

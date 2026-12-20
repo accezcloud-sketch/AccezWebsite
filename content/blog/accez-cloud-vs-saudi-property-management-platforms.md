@@ -8,7 +8,7 @@ metaDescriptionAr: "كيف يقارن أكسيز بالأنظمة العالمي
 excerpt: "Compare Accez.Cloud with the main types of property management tools used in Saudi Arabia, and see how one platform for rentals, leases, sales and billing sets it apart."
 excerptAr: "قارن Accez بالأنواع الرئيسية لأدوات إدارة العقارات المستخدمة في السعودية، واكتشف ما يميز منصة واحدة تجمع الإيجارات والعقود والمبيعات والفوترة."
 date: "2026-01-21"
-updated: "2026-12-19"
+updated: "2026-12-20"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
 coverImage: "/images/blog/accez-cloud-vs-saudi-property-management-platforms.webp"
@@ -100,7 +100,7 @@ The marketplace is part of 3eesh.life, the booking solution for service business
 
 ### Is Accez.Cloud suitable for small property managers?
 
-The platform is built to work for small portfolios as well as larger operations, with staff roles and owner statements that matter more as you grow. It is free to join, with no plans or limits, and takes a 3% platform fee on unit reservations and service bookings paid through Accez; reservations from Airbnb, Booking.com or Expedia carry no Accez platform fee, because those channels collect the payment. See the details on the [property manager pricing page](/pricing/property-managers/).
+The platform is built to work for small portfolios as well as larger operations, with staff roles and owner statements that matter more as you grow. It is free to join, with no plans or limits, and takes a 3% platform fee on unit reservations and service bookings paid through Accez. See the details on the [property manager pricing page](/pricing/property-managers/).
 
 ### Does Accez.Cloud integrate with Saudi government platforms like Ejar?
 
@@ -197,7 +197,7 @@ Yardi وBuildium منصتان عالميتان راسختان بُنيتا في 
 
 ### هل Accez.Cloud مناسب لمديري العقارات الصغار؟
 
-صُممت المنصة لتناسب المحافظ الصغيرة والعمليات الأكبر على حد سواء، مع صلاحيات للموظفين وكشوف حسابات للملاك تزداد أهميتها كلما نمَوت. والانضمام إليها مجاني، بلا باقات ولا حدود، وتأخذ رسوم منصة 3% على حجوزات الوحدات وحجوزات الخدمات التي تُدفع عبر أكسيز، ولا تُحتسب رسوم منصة أكسيز على الحجوزات القادمة من Airbnb أو Booking.com أو Expedia، لأن هذه القنوات هي التي تحصّل الدفع. وتجد التفاصيل في [صفحة أسعار مديري العقارات](/ar/pricing/property-managers/).
+صُممت المنصة لتناسب المحافظ الصغيرة والعمليات الأكبر على حد سواء، مع صلاحيات للموظفين وكشوف حسابات للملاك تزداد أهميتها كلما نمَوت. والانضمام إليها مجاني، بلا باقات ولا حدود، وتأخذ رسوم منصة 3% على حجوزات الوحدات وحجوزات الخدمات التي تُدفع عبر أكسيز. وتجد التفاصيل في [صفحة أسعار مديري العقارات](/ar/pricing/property-managers/).
 
 ### هل يتكامل Accez.Cloud مع المنصات الحكومية السعودية مثل إيجار؟
 
