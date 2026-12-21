@@ -134,7 +134,7 @@ Accez is one platform with two independent solutions: Accez property management,
 | Sends email templates and SMS, with conversations in one inbox | Send automatic payment reminders |
 | Handles work orders, owners and payouts, staff roles, and sales and projects for unit sales | Provide electronic signing of leases |
 
-If your list from Step 1 is mostly in the left column, Accez is worth trying: it is free to join, with no plans or limits, and takes a 1% platform fee on unit reservations and service bookings paid through Accez. Prices include VAT where it applies, and payment processing fees are separate from the 1%. If you depend on items in the right column, plan how you will cover them with other tools. For a wider comparison, read [Accez compared with Saudi property management platforms](/blog/accez-cloud-vs-saudi-property-management-platforms/), and if you run short-term rentals, our explainer on [channel managers versus property management systems](/blog/channel-manager-vs-property-management-system/) clarifies which kind of tool you need.
+If your list from Step 1 is mostly in the left column, Accez is worth trying: it is free to join, with no plans or limits, and takes a 3% platform fee on unit reservations and service bookings paid through Accez. Prices include VAT where it applies, and payment processing fees are separate from the 3%. If you depend on items in the right column, plan how you will cover them with other tools. For a wider comparison, read [Accez compared with Saudi property management platforms](/blog/accez-cloud-vs-saudi-property-management-platforms/), and if you run short-term rentals, our explainer on [channel managers versus property management systems](/blog/channel-manager-vs-property-management-system/) clarifies which kind of tool you need.
 
 ## Frequently Asked Questions
 
@@ -281,7 +281,7 @@ See how the Accez property management solution works on the [property managers p
 | يرسل قوالب البريد الإلكتروني ورسائل SMS، مع المحادثات في صندوق وارد واحد | لا يرسل تذكيرات دفع تلقائية |
 | يدير أوامر العمل، والملاك ومستحقاتهم، وأدوار الموظفين، والمبيعات والمشاريع لبيع الوحدات | لا يوفر التوقيع الإلكتروني للعقود |
 
-إذا كانت معظم قائمتك من الخطوة الأولى في العمود الأيمن، فأكسيز يستحق التجربة: الانضمام مجاني، بلا باقات ولا حدود، ويأخذ رسوم منصة 1% على حجوزات الوحدات وحجوزات الخدمات التي تُدفع عبر أكسيز. والأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق، ورسوم معالجة المدفوعات منفصلة عن رسوم 1%. وإذا كنت تعتمد على بنود في العمود الأيسر، فخطط لتغطيتها بأدوات أخرى. ولمقارنة أوسع، اقرأ [مقارنة أكسيز بمنصات إدارة العقارات السعودية](/ar/blog/accez-cloud-vs-saudi-property-management-platforms/)، وإذا كنت تدير إيجارات قصيرة الأجل فإن شرحنا للفرق بين [مدير القنوات ونظام إدارة العقارات](/ar/blog/channel-manager-vs-property-management-system/) يوضح نوع الأداة التي تحتاجها.
+إذا كانت معظم قائمتك من الخطوة الأولى في العمود الأيمن، فأكسيز يستحق التجربة: الانضمام مجاني، بلا باقات ولا حدود، ويأخذ رسوم منصة 3% على حجوزات الوحدات وحجوزات الخدمات التي تُدفع عبر أكسيز. والأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق، ورسوم معالجة المدفوعات منفصلة عن رسوم 3%. وإذا كنت تعتمد على بنود في العمود الأيسر، فخطط لتغطيتها بأدوات أخرى. ولمقارنة أوسع، اقرأ [مقارنة أكسيز بمنصات إدارة العقارات السعودية](/ar/blog/accez-cloud-vs-saudi-property-management-platforms/)، وإذا كنت تدير إيجارات قصيرة الأجل فإن شرحنا للفرق بين [مدير القنوات ونظام إدارة العقارات](/ar/blog/channel-manager-vs-property-management-system/) يوضح نوع الأداة التي تحتاجها.
 
 ## الأسئلة الشائعة
 

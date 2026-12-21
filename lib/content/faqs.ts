@@ -57,9 +57,9 @@ export const FAQS: FaqItem[] = [
     question: `How is the ${FEE} platform fee worked out on Accez property management?`,
     questionAr: `كيف تُحتسب رسوم المنصة ${FEE} في أكسيز لإدارة العقارات؟`,
     answer:
-      `It is ${FEE} of the amount paid through Accez for the unit reservation or service booking. For example, a SAR 500 booking paid online carries a SAR 5 platform fee, deducted from your payout. If you then refund SAR 200 of that booking to the customer, the fee drops to SAR 3.`,
+      `It is ${FEE} of the amount paid through Accez for the unit reservation or service booking. For example, a SAR 200 booking paid online carries a SAR 6 platform fee, deducted from your payout. If you then refund SAR 100 of that booking to the customer, the fee drops to SAR 3.`,
     answerAr:
-      `هي ${FEE} من المبلغ المدفوع عبر أكسيز لحجز الوحدة أو حجز الخدمة. مثلًا، حجز بقيمة 500 ريال مدفوع عبر الإنترنت تُحتسب عليه رسوم منصة 5 ريالات، تُقتطع من مستحقاتك. وإذا رددت بعد ذلك 200 ريال من قيمة الحجز للعميل، تنخفض الرسوم إلى 3 ريالات.`,
+      `هي ${FEE} من المبلغ المدفوع عبر أكسيز لحجز الوحدة أو حجز الخدمة. مثلًا، حجز بقيمة 200 ريال مدفوع عبر الإنترنت تُحتسب عليه رسوم منصة 6 ريالات، تُقتطع من مستحقاتك. وإذا رددت بعد ذلك 100 ريال من قيمة الحجز للعميل، تنخفض الرسوم إلى 3 ريالات.`,
   },
   {
     category: 'pricingBilling',
@@ -97,9 +97,9 @@ export const FAQS: FaqItem[] = [
     question: `How is the ${FEE} platform fee worked out on 3eesh.life?`,
     questionAr: `كيف تُحتسب رسوم المنصة ${FEE} في 3eesh.life؟`,
     answer:
-      `It is ${FEE} of what the customer pays for the booking. For example, a SAR 500 booking paid online carries a SAR 5 platform fee, deducted from your payout. The same SAR 500 booking paid at your venue carries the same SAR 5, billed to you later. If you then refund SAR 200 of that booking to the customer, the fee drops to SAR 3.`,
+      `It is ${FEE} of what the customer pays for the booking. For example, a SAR 200 booking paid online carries a SAR 6 platform fee, deducted from your payout. The same SAR 200 booking paid at your venue carries the same SAR 6, billed to you later. If you then refund SAR 100 of that booking to the customer, the fee drops to SAR 3.`,
     answerAr:
-      `هي ${FEE} مما يدفعه العميل مقابل الحجز. مثلًا، حجز بقيمة 500 ريال مدفوع عبر الإنترنت تُحتسب عليه رسوم منصة 5 ريالات، تُقتطع من مستحقاتك. والحجز نفسه بقيمة 500 ريال إذا دُفع في مقر نشاطك تُحتسب عليه الرسوم نفسها، 5 ريالات، تُفوتر عليك لاحقًا. وإذا رددت بعد ذلك 200 ريال من قيمة الحجز للعميل، تنخفض الرسوم إلى 3 ريالات.`,
+      `هي ${FEE} مما يدفعه العميل مقابل الحجز. مثلًا، حجز بقيمة 200 ريال مدفوع عبر الإنترنت تُحتسب عليه رسوم منصة 6 ريالات، تُقتطع من مستحقاتك. والحجز نفسه بقيمة 200 ريال إذا دُفع في مقر نشاطك تُحتسب عليه الرسوم نفسها، 6 ريالات، تُفوتر عليك لاحقًا. وإذا رددت بعد ذلك 100 ريال من قيمة الحجز للعميل، تنخفض الرسوم إلى 3 ريالات.`,
   },
   {
     category: 'pricingBilling',

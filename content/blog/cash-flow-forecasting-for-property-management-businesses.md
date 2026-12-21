@@ -36,7 +36,7 @@ When property management businesses neglect robust cash flow forecasting, they o
 
 ### Understanding Your Income Streams
 
-For property management businesses, income typically comes from rent collection, management fees, and sometimes fees for specific services like lease renewals or tenant placement. The first step in forecasting is to meticulously track and project these revenue sources. This means not just looking at the total rent due, but understanding the payment schedules for each property and unit. Analyzing historical data for vacancy rates and average lease terms is crucial. For example, if historical data shows that, on average, 4% of units become vacant each quarter, this should be factored into your income projections for the next 6-12 months. Understanding the **predictability of your recurring revenue** is paramount.
+For property management businesses, income typically comes from rent collection, management fees, and sometimes fees for specific services like lease renewals or tenant placement. The first step in forecasting is to meticulously track and project these revenue sources. This means not just looking at the total rent due, but understanding the payment schedules for each property and unit. Analyzing historical data for vacancy rates and average lease terms is crucial. For example, if historical data shows that, on average, 3% of units become vacant each quarter, this should be factored into your income projections for the next 6-12 months. Understanding the **predictability of your recurring revenue** is paramount.
 
 ### Anticipating and Categorizing Expenses
 
@@ -109,7 +109,7 @@ See how billing, rent tracking and owner payouts fit together on the [property m
 
 ### فهم مصادر دخلك
 
-بالنسبة لشركات إدارة العقارات، يأتي الدخل عادةً من تحصيل الإيجارات، ورسوم الإدارة، وأحياناً رسوم خدمات محددة مثل تجديد عقود الإيجار أو توظيف المستأجرين. الخطوة الأولى في التنبؤ هي تتبع هذه المصادر الإيرادية والتنبؤ بها بدقة. هذا يعني عدم النظر فقط إلى إجمالي الإيجار المستحق، بل فهم جداول الدفع لكل عقار ووحدة. يعد تحليل البيانات التاريخية لمعدلات الشغور ومتوسط ​​فترات الإيجار أمراً بالغ الأهمية. على سبيل المثال، إذا أظهرت البيانات التاريخية أن 4٪ من الوحدات تصبح شاغرة في المتوسط ​​كل ربع سنة، فيجب دمج ذلك في توقعات دخلك للأشهر الـ 6-12 القادمة. إن فهم **قابلية الإيرادات المتكررة للتنبؤ بها** أمر بالغ الأهمية.
+بالنسبة لشركات إدارة العقارات، يأتي الدخل عادةً من تحصيل الإيجارات، ورسوم الإدارة، وأحياناً رسوم خدمات محددة مثل تجديد عقود الإيجار أو توظيف المستأجرين. الخطوة الأولى في التنبؤ هي تتبع هذه المصادر الإيرادية والتنبؤ بها بدقة. هذا يعني عدم النظر فقط إلى إجمالي الإيجار المستحق، بل فهم جداول الدفع لكل عقار ووحدة. يعد تحليل البيانات التاريخية لمعدلات الشغور ومتوسط ​​فترات الإيجار أمراً بالغ الأهمية. على سبيل المثال، إذا أظهرت البيانات التاريخية أن 3٪ من الوحدات تصبح شاغرة في المتوسط ​​كل ربع سنة، فيجب دمج ذلك في توقعات دخلك للأشهر الـ 6-12 القادمة. إن فهم **قابلية الإيرادات المتكررة للتنبؤ بها** أمر بالغ الأهمية.
 
 ### توقع المصروفات وتصنيفها
 
