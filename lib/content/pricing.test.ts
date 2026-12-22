@@ -37,8 +37,11 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
       expect(copy.subtitle).toContain(PLATFORM_FEE)
       expect(copy.cards[0].fee?.value).toBe(PLATFORM_FEE)
     }
-    expect(PM_PRICING_COPY.en.cards[1].price).toBe('SAR 112.50')
-    expect(PM_PRICING_COPY.ar.cards[1].price).toBe('112.50 ريال')
+    // One property management card; the add-on sits inside it, not as a second plan.
+    expect(PM_PRICING_COPY.en.cards).toHaveLength(1)
+    expect(PM_PRICING_COPY.ar.cards).toHaveLength(1)
+    expect(PM_PRICING_COPY.en.cards[0].addOn?.price).toBe('SAR 112.50')
+    expect(PM_PRICING_COPY.ar.cards[0].addOn?.price).toBe('112.50 ريال')
   })
 
   it('has no plans, tiers or old prices left anywhere in the pricing copy or FAQ', () => {

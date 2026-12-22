@@ -85,6 +85,27 @@ export default function PriceCards({
                     </li>
                   ))}
                 </ul>
+
+                {card.addOn && (
+                  <div className="mt-6 pt-5" style={{ borderTop: '1px solid var(--border-hi)' }}>
+                    <p className="text-strong font-semibold" style={{ fontSize: 15 }}>{card.addOn.title}</p>
+                    <p className="mt-1 mb-3" style={{ fontSize: 13.5, color: 'var(--text-muted)' }}>{card.addOn.tagline}</p>
+                    <div className="flex items-end gap-1.5 mb-3 flex-wrap">
+                      <span className="text-strong font-semibold tabular-nums" style={{ fontSize: 20 }}>{card.addOn.price}</span>
+                      <span className="mb-0.5" style={{ fontSize: 13, color: 'var(--text-faint)' }}>{card.addOn.priceNote}</span>
+                    </div>
+                    <ul className="flex flex-col gap-2.5">
+                      {card.addOn.features.map((f) => (
+                        <li key={f} className="flex items-start gap-2.5">
+                          <span className="w-4 h-4 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5" style={{ background: 'var(--accent-dim)' }}>
+                            <Check size={11} color="var(--accent-hi)" strokeWidth={2.5} />
+                          </span>
+                          <span style={{ fontSize: 13, color: 'var(--text-muted)' }}>{f}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
             </div>
           ))}

@@ -41,6 +41,8 @@ export interface PriceCard {
   cta: { label: string; href: string; external?: boolean }
   highlight: boolean
   features: string[]
+  /** An optional extra shown inside the card, under the features (not a separate plan). */
+  addOn?: { title: string; tagline: string; price: string; priceNote: string; features: string[] }
 }
 
 /** Everything a pricing section shows, in one language. */
