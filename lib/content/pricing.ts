@@ -10,9 +10,9 @@
 import type { Locale } from '@/lib/i18n'
 
 /** The platform fee on each booking it applies to, in percent. */
-export const PLATFORM_FEE_PERCENT = 3
+export const PLATFORM_FEE_PERCENT = 1
 
-/** The platform fee as it is written on the site: "3%". */
+/** The platform fee as it is written on the site: "1%". */
 export const PLATFORM_FEE = `${PLATFORM_FEE_PERCENT}%`
 
 /**

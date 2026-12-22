@@ -11,13 +11,13 @@ import type { PlatformSolution } from './solutions'
 export const PRICING_OVERVIEW_COPY = {
   en: {
     title: 'Pricing for every side of the platform',
-    subtitle: 'Accez is one platform with two solutions. Both are free to join, with a 3% platform fee on property management bookings paid through Accez and on bookings made through 3eesh.life.',
+    subtitle: 'Accez is one platform with two solutions. Both are free to join, with a 1% platform fee on property management bookings paid through Accez and on bookings made through 3eesh.life.',
     see: 'See pricing',
     startsFree: 'Start free',
   },
   ar: {
     title: 'أسعار لكل جانب من المنصة',
-    subtitle: 'أكسيز منصة واحدة بحلّين. الانضمام إلى كليهما مجاني، مع رسوم منصة 3% على حجوزات إدارة العقارات المدفوعة عبر أكسيز وعلى الحجوزات التي تتم عبر 3eesh.life.',
+    subtitle: 'أكسيز منصة واحدة بحلّين. الانضمام إلى كليهما مجاني، مع رسوم منصة 1% على حجوزات إدارة العقارات المدفوعة عبر أكسيز وعلى الحجوزات التي تتم عبر 3eesh.life.',
     see: 'عرض الأسعار',
     startsFree: 'ابدأ مجانًا',
   },
