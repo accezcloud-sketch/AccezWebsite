@@ -17,7 +17,6 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
     eyebrow: 'Pricing',
     titleLead: 'Free to join,',
     titleAccent: `${PLATFORM_FEE} processing fee`,
-    subtitle: `No plans to buy and no limits on properties or units. Accez takes a ${PLATFORM_FEE} processing fee on each unit reservation and service booking paid through Accez. Prices include VAT where it applies. Payment provider fees are separate from the ${PLATFORM_FEE}.`,
     cards: [
       {
         name: 'Property management',
@@ -54,7 +53,6 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
     eyebrow: 'الأسعار',
     titleLead: 'الانضمام مجاني،',
     titleAccent: `ورسوم معالجة ${PLATFORM_FEE}`,
-    subtitle: `بلا باقات تشتريها، وبلا حدود على عدد العقارات أو الوحدات. تأخذ أكسيز رسوم معالجة ${PLATFORM_FEE} على كل حجز وحدة وكل حجز خدمة يُدفع عبر أكسيز. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم مزوّد الدفع منفصلة عن رسوم ${PLATFORM_FEE}.`,
     cards: [
       {
         name: 'إدارة العقارات',

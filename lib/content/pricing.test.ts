@@ -34,7 +34,7 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
   it('shows the same fee on every pricing card, in both languages', () => {
     for (const copy of ALL_COPY) {
       expect(copy.titleAccent).toContain(PLATFORM_FEE)
-      expect(copy.subtitle).toContain(PLATFORM_FEE)
+      expect(copy.subtitle).toBeUndefined()
       expect(copy.cards[0].fee?.value).toBe(PLATFORM_FEE)
     }
     // One property management card; the add-on sits inside it, not as a second plan.
@@ -52,7 +52,6 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
   })
 
   it('says payment provider fees are separate from the 1%, never that they are included', () => {
-    for (const copy of ALL_COPY) expect(copy.subtitle).toMatch(/Payment provider fees are separate from the 1%|رسوم مزوّد الدفع منفصلة عن رسوم 1%/)
     expect(COST_FAQS).toHaveLength(2)
     for (const f of COST_FAQS) {
       expect(f.answer).toContain('The 1% processing fee is separate from any payment provider fees that apply. Payment provider fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.')
@@ -62,9 +61,7 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
     for (const wrong of [/charged separately/, /processing (is )?(free|included)/i, /provider fees? (is |are )?(free|included)/i, /bank fee/i, /تُحتسب بشكل منفصل/]) expect(text, String(wrong)).not.toMatch(wrong)
   })
 
-  it('says prices include VAT where it applies, on both pricing pages and in both cost answers', () => {
-    for (const copy of [PM_PRICING_COPY.en, PROVIDER_PRICING_COPY.en]) expect(copy.subtitle).toContain('Prices include VAT where it applies.')
-    for (const copy of [PM_PRICING_COPY.ar, PROVIDER_PRICING_COPY.ar]) expect(copy.subtitle).toContain('الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق.')
+  it('says prices include VAT where it applies, in both cost answers', () => {
     for (const f of COST_FAQS) {
       expect(f.answer).toContain('Prices include VAT where it applies.')
       expect(f.answerAr).toContain('الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق.')
@@ -75,12 +72,13 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
     const pm = solutionByKey('property-managers')!
     const text = JSON.stringify([PM_PRICING_COPY, pricingFaqsFor('property-managers').filter((f) => f.solution), pm.pricingNote, pm.pricingDescription])
     for (const wrong of [/no monthly (fee|plans?)/i, /no subscription/i, /رسوم شهرية/, /باقات شهرية/, /اشتراك/]) expect(text, String(wrong)).not.toMatch(wrong)
-    expect(PM_PRICING_COPY.en.subtitle).toContain('No plans to buy')
   })
 
   it('states which bookings carry the fee, for each solution', () => {
-    for (const s of [PM_PRICING_COPY.en.subtitle, COST_FAQS[0].answer]) expect(s).toContain('paid through Accez')
-    for (const s of [PROVIDER_PRICING_COPY.en.subtitle, COST_FAQS[1].answer]) expect(s).toContain('each booking a customer makes through 3eesh.life')
+    expect(PM_PRICING_COPY.en.cards[0].fee?.suffix).toContain('paid through Accez')
+    expect(COST_FAQS[0].answer).toContain('paid through Accez')
+    expect(PROVIDER_PRICING_COPY.en.cards[0].fee?.suffix).toContain('made through 3eesh.life')
+    expect(COST_FAQS[1].answer).toContain('each booking a customer makes through 3eesh.life')
     expect(JSON.stringify([ALL_COPY, FAQS])).not.toMatch(/every (booking|reservation)/i)
   })
 

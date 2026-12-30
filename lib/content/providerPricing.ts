@@ -14,7 +14,6 @@ export const PROVIDER_PRICING_COPY: Record<Locale, PricingCopy> = {
     eyebrow: '3eesh.life pricing',
     titleLead: 'Free to join,',
     titleAccent: `${PLATFORM_FEE} processing fee`,
-    subtitle: `No monthly fee and no plans. 3eesh.life takes a ${PLATFORM_FEE} processing fee on each booking a customer makes through 3eesh.life, whether they pay online or at your venue. Prices include VAT where it applies. Payment provider fees are separate from the ${PLATFORM_FEE}.`,
     cards: [
       {
         name: '3eesh.life',
@@ -41,7 +40,6 @@ export const PROVIDER_PRICING_COPY: Record<Locale, PricingCopy> = {
     eyebrow: 'أسعار 3eesh.life',
     titleLead: 'الانضمام مجاني،',
     titleAccent: `ورسوم معالجة ${PLATFORM_FEE}`,
-    subtitle: `بلا رسوم شهرية وبلا باقات. تأخذ 3eesh.life رسوم معالجة ${PLATFORM_FEE} على كل حجز يجريه العميل عبر 3eesh.life، سواء دفع عبر الإنترنت أو في مقر نشاطك. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم مزوّد الدفع منفصلة عن رسوم ${PLATFORM_FEE}.`,
     cards: [
       {
         name: '3eesh.life',

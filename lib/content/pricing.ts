@@ -50,7 +50,8 @@ export interface PricingCopy {
   eyebrow: string
   titleLead: string
   titleAccent: string
-  subtitle: string
+  /** Removed by the owner (30 Dec 2026): the cards and the FAQ carry the details. */
+  subtitle?: string
   cards: PriceCard[]
   /** An optional line under the cards, with a link. */
   footnote?: { text: string; linkLabel: string; href: string }
