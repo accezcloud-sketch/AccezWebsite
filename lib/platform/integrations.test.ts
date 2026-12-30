@@ -13,7 +13,7 @@ const APP = path.join(process.cwd(), 'app')
 describe('integrations', () => {
   it('are exactly the confirmed connections, nothing more', () => {
     expect(INTEGRATION_SERVICES.map((i) => i.name.en)).toEqual([
-      'Airbnb', 'Booking.com', 'Expedia', 'RoomCloud', 'iCal calendars', 'Stripe', 'Tap', 'Google Analytics', 'Meta Pixel', 'SMS (Twilio)',
+      'Airbnb', 'Booking.com', 'Expedia', 'RoomCloud', 'iCal calendars', 'Stripe', 'Tap', 'Google Analytics', 'Google Tag Manager', 'Meta Pixel', 'SMS (Twilio)',
     ])
   })
 

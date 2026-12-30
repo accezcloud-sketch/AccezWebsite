@@ -6,48 +6,88 @@ import type { Locale } from '@/lib/i18n'
 interface IntegrationGroup {
   label: string
   labelAr: string
+  desc: string
+  descAr: string
   items: { name: string; brand: BrandKey }[]
 }
 
 type Solution = 'property-managers' | '3eesh-life'
 
 // What each solution connects to (lib/platform/integrations.ts, owner-confirmed;
-// Apple Pay and Google Pay appear on the property management payment screens
-// when the device supports them). Nothing else: no VRBO, no "400+ channels",
-// no messaging app integration. 3eesh.life has no booking channels or channel manager.
-const STRIPE = { name: 'Stripe', brand: 'stripe' as const }
-const TAP = { name: 'Tap Payments', brand: 'tap' as const }
+// Visa, Mastercard, Apple Pay and Google Pay are the ways customers pay through
+// Stripe or Tap, Apple Pay and Google Pay when their device supports them).
+// Nothing else: no VRBO, no "400+ channels", no messaging app integration.
+// 3eesh.life has no booking channels or channel manager.
+const CARDS = [
+  { name: 'Stripe', brand: 'stripe' as const },
+  { name: 'Tap Payments', brand: 'tap' as const },
+  { name: 'Visa', brand: 'visa' as const },
+  { name: 'Mastercard', brand: 'mastercard' as const },
+  { name: 'Apple Pay', brand: 'applepay' as const },
+  { name: 'Google Pay', brand: 'googlepay' as const },
+]
 const ANALYTICS: IntegrationGroup = {
   label: 'Analytics and marketing',
   labelAr: 'التحليلات والتسويق',
-  items: [{ name: 'Google Analytics', brand: 'googleanalytics' }, { name: 'Meta Pixel', brand: 'meta' }],
+  desc: 'Connect your own Google Analytics, Google Tag Manager and Meta Pixel to measure visits and bookings.',
+  descAr: 'اربط حساباتك في Google Analytics وGoogle Tag Manager وMeta Pixel لقياس الزيارات والحجوزات.',
+  items: [
+    { name: 'Google Analytics', brand: 'googleanalytics' },
+    { name: 'Tag Manager', brand: 'googletagmanager' },
+    { name: 'Meta Pixel', brand: 'meta' },
+  ],
 }
-const MESSAGING: IntegrationGroup = { label: 'Communications', labelAr: 'الاتصالات', items: [{ name: 'Twilio SMS', brand: 'sms' }] }
+
+// Wordmarks are wide and short, so they are drawn larger to read at the same weight.
+const WIDE_MARKS = new Set<BrandKey>(['visa', 'applepay', 'googlepay'])
 
 const INTEGRATIONS: Record<Solution, IntegrationGroup[]> = {
   'property-managers': [
     {
-      label: 'Booking channels',
-      labelAr: 'قنوات الحجز',
-      items: [{ name: 'Airbnb', brand: 'airbnb' }, { name: 'Booking.com', brand: 'bookingdotcom' }, { name: 'Expedia', brand: 'expedia' }],
-    },
-    {
-      label: 'Channel manager and calendars',
-      labelAr: 'مدير القنوات والتقاويم',
-      items: [{ name: 'RoomCloud', brand: 'roomcloud' }, { name: 'iCal sync', brand: 'ical' }],
+      label: 'Booking channels and calendars',
+      labelAr: 'قنوات الحجز والتقاويم',
+      desc: 'Sync availability with Airbnb, Booking.com and Expedia through RoomCloud with the channel manager add-on, or import any calendar by iCal link.',
+      descAr: 'زامن التوفر مع Airbnb وBooking.com وExpedia عبر RoomCloud مع إضافة مدير القنوات، أو استورد أي تقويم برابط iCal.',
+      items: [
+        { name: 'Airbnb', brand: 'airbnb' },
+        { name: 'Booking.com', brand: 'bookingdotcom' },
+        { name: 'Expedia', brand: 'expedia' },
+        { name: 'RoomCloud', brand: 'roomcloud' },
+        { name: 'iCal', brand: 'ical' },
+      ],
     },
     {
       label: 'Payments',
       labelAr: 'المدفوعات',
-      items: [STRIPE, TAP, { name: 'Apple Pay', brand: 'applepay' }, { name: 'Google Pay', brand: 'googlepay' }],
+      desc: 'Guests and tenants pay online by card through Stripe or Tap, with Apple Pay and Google Pay when their device supports them.',
+      descAr: 'يدفع الضيوف والمستأجرون بالبطاقة عبر الإنترنت من خلال Stripe أو Tap، ومع Apple Pay وGoogle Pay عندما تدعمها أجهزتهم.',
+      items: CARDS,
     },
     ANALYTICS,
-    MESSAGING,
+    {
+      label: 'Messaging',
+      labelAr: 'الرسائل',
+      desc: 'Text guests and tenants through Twilio.',
+      descAr: 'راسل الضيوف والمستأجرين برسائل نصية عبر Twilio.',
+      items: [{ name: 'Twilio SMS', brand: 'sms' }],
+    },
   ],
   '3eesh-life': [
-    { label: 'Payments', labelAr: 'المدفوعات', items: [STRIPE, TAP] },
+    {
+      label: 'Payments',
+      labelAr: 'المدفوعات',
+      desc: 'Customers pay online by card through Stripe or Tap, with Apple Pay and Google Pay when their device supports them.',
+      descAr: 'يدفع العملاء بالبطاقة عبر الإنترنت من خلال Stripe أو Tap، ومع Apple Pay وGoogle Pay عندما تدعمها أجهزتهم.',
+      items: CARDS,
+    },
     ANALYTICS,
-    MESSAGING,
+    {
+      label: 'Messaging',
+      labelAr: 'الرسائل',
+      desc: 'Text your customers through Twilio.',
+      descAr: 'راسل عملاءك برسائل نصية عبر Twilio.',
+      items: [{ name: 'Twilio SMS', brand: 'sms' }],
+    },
   ],
 }
 
@@ -153,21 +193,30 @@ export default function Trust({ locale: language, solution = 'property-managers'
         {/* Integrations and trust points in one panel. */}
         <div>
           <div className="ui-card max-w-6xl mx-auto rounded-[var(--radius-lg)] p-5 sm:p-8">
-            <p className="text-center text-xs font-medium mb-6 text-faint">{t.integrationsHeading}</p>
-            <div className={`grid grid-cols-1 sm:grid-cols-2 ${groups.length > 3 ? 'lg:grid-cols-5' : 'lg:grid-cols-3'} gap-6 mb-8 sm:mb-10`}>
+            <p className="text-xs font-medium mb-2 text-faint">{t.integrationsHeading}</p>
+            <div className="mb-8 sm:mb-10">
               {groups.map((group) => (
-                <div key={group.label} className="flex flex-col items-center gap-3 text-center">
-                  <p className="text-xs font-medium" style={{ color: 'var(--accent-hi)' }}>
-                    {language === 'ar' ? group.labelAr : group.label}
-                  </p>
-                  <div className="flex flex-wrap justify-center gap-2">
-                    {group.items.map((item) => (
-                      <span key={item.name} className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[13px] font-medium text-strong" style={{ background: 'var(--surface-hi)', border: '1px solid var(--border)' }}>
-                        <BrandIcon brand={item.brand} size={15} />
-                        {item.name}
-                      </span>
-                    ))}
+                <div key={group.label} className="grid grid-cols-1 md:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] gap-4 md:gap-10 py-6 md:py-7 border-b items-center" style={{ borderColor: 'var(--border)' }}>
+                  <div>
+                    <h3 className="text-strong font-semibold leading-snug" style={{ fontSize: 'clamp(17px, 1.6vw, 20px)' }}>
+                      {language === 'ar' ? group.labelAr : group.label}
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-muted">{language === 'ar' ? group.descAr : group.desc}</p>
                   </div>
+                  <ul className="flex flex-wrap gap-3 sm:gap-4">
+                    {group.items.map((item) => (
+                      <li key={item.name} className="flex w-[68px] sm:w-[84px] flex-col items-center gap-2 text-center">
+                        <span
+                          className="flex h-[68px] w-[68px] sm:h-[84px] sm:w-[84px] items-center justify-center rounded-2xl"
+                          style={{ background: '#ffffff', border: '1px solid rgba(15, 23, 42, 0.08)', boxShadow: '0 1px 2px rgba(15, 23, 42, 0.06), 0 4px 12px rgba(15, 23, 42, 0.05)' }}
+                          title={item.name}
+                        >
+                          <BrandIcon brand={item.brand} size={WIDE_MARKS.has(item.brand) ? 54 : 36} />
+                        </span>
+                        <span className="text-[11px] sm:text-xs font-medium leading-tight text-soft">{item.name}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               ))}
             </div>

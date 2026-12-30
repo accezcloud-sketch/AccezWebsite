@@ -18,10 +18,11 @@ export interface FeatureStep {
  * one frame exactly; switching steps never moves or resizes anything. Built
  * as a tab list, so it is announced and operable as one.
  *
- * Below the large breakpoint the same steps are a swipeable row of cards
- * instead (StepCarousel): each card is a screenshot with its own title and
- * text, the next card peeks in from the side, and dots show where you are,
- * so it is clear there is more to see and every screen stays next to its words.
+ * Below the large breakpoint (phones and tablets) the same steps are a
+ * scroll story instead (StepStory): the block stays pinned under the navbar
+ * while the visitor scrolls, the step's title and text sit on top, its screen
+ * below, and each stretch of scrolling moves to the next step. A progress bar
+ * shows where you are; tapping a segment jumps to that step.
  */
 export default function FeatureSteps({ id, steps, locale, flip = false }: {
   /** Stable name for this block (ids are derived from it, identical on server and client). */
@@ -46,7 +47,7 @@ export default function FeatureSteps({ id, steps, locale, flip = false }: {
 
   return (
     <>
-    <StepCarousel base={base} steps={steps} locale={locale} tallest={tallest} />
+    <StepStory steps={steps} locale={locale} tallest={tallest} />
     <div className={`hidden lg:grid grid-cols-1 ${flip ? 'lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]' : 'lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]'} gap-8 lg:gap-14 items-start`}>
       <div role="tablist" aria-orientation="vertical" className={`flex flex-col order-2 ${flip ? 'lg:order-2' : 'lg:order-1'}`}>
         {steps.map((s, i) => {
@@ -89,86 +90,99 @@ export default function FeatureSteps({ id, steps, locale, flip = false }: {
   )
 }
 
-const CAROUSEL_LABELS: Record<Locale, { hint: string; prev: string; next: string; goTo: string }> = {
-  en: { hint: 'Swipe to see more', prev: 'Previous', next: 'Next', goTo: 'Show' },
-  ar: { hint: 'اسحب لرؤية المزيد', prev: 'السابق', next: 'التالي', goTo: 'عرض' },
+const STORY_LABELS: Record<Locale, { hint: string; goTo: string }> = {
+  en: { hint: 'Scroll to see more', goTo: 'Show' },
+  ar: { hint: 'مرّر لرؤية المزيد', goTo: 'عرض' },
 }
 
-/** Phones and tablets: the steps as cards in a row you swipe through. */
-function StepCarousel({ base, steps, locale, tallest }: { base: string; steps: FeatureStep[]; locale: Locale; tallest: number }) {
-  const [active, setActive] = useState(0)
-  const track = useRef<HTMLUListElement>(null)
-  const l = CAROUSEL_LABELS[locale]
+/** How much page scrolling each step gets, as a share of the screen height. */
+const STEP_SCROLL = 0.6
 
-  // The card most in view is the current one (works in both reading directions).
+/**
+ * Phones and tablets: the block pins under the navbar and scrolling moves
+ * through the steps, title and text on top and the screen below. The outer
+ * box is as tall as the pinned panel plus STEP_SCROLL screens per step, so
+ * the page keeps its normal scroll and nothing is hijacked.
+ */
+function StepStory({ steps, locale, tallest }: { steps: FeatureStep[]; locale: Locale; tallest: number }) {
+  const [active, setActive] = useState(0)
+  const outer = useRef<HTMLDivElement>(null)
+  const l = STORY_LABELS[locale]
+  const n = steps.length
+
   useEffect(() => {
-    const root = track.current
-    if (!root) return
-    const cards = Array.from(root.children) as HTMLElement[]
-    const io = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) if (e.isIntersecting) setActive(cards.indexOf(e.target as HTMLElement))
-      },
-      { root, threshold: 0.6 },
-    )
-    cards.forEach((c) => io.observe(c))
-    return () => io.disconnect()
-  }, [steps.length])
+    const el = outer.current
+    if (!el) return
+    let frame = 0
+    const update = () => {
+      frame = 0
+      const travel = window.innerHeight * STEP_SCROLL * n
+      const progress = -el.getBoundingClientRect().top / travel
+      setActive(Math.min(n - 1, Math.max(0, Math.floor(progress * n))))
+    }
+    const onScroll = () => { if (!frame) frame = requestAnimationFrame(update) }
+    update()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+      if (frame) cancelAnimationFrame(frame)
+    }
+  }, [n])
 
   const goTo = (i: number) => {
-    const card = track.current?.children[(i + steps.length) % steps.length] as HTMLElement | undefined
-    card?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' })
+    const el = outer.current
+    if (!el) return
+    const top = el.getBoundingClientRect().top + window.scrollY
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    window.scrollTo({ top: top + window.innerHeight * STEP_SCROLL * (i + 0.5), behavior: reduce ? 'auto' : 'smooth' })
   }
 
-  const arrow = (dir: 1 | -1) => (
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="rtl:-scale-x-100" aria-hidden="true">
-      <path d={dir === 1 ? 'M6 3l5 5-5 5' : 'M10 3L5 8l5 5'} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  )
-
   return (
-    <div className="lg:hidden">
-      <ul
-        ref={track}
-        id={`${base}-carousel`}
-        className="no-scrollbar -mx-4 sm:-mx-8 flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain px-4 sm:px-8 scroll-px-4 sm:scroll-px-8 pb-2"
-        aria-label={l.hint}
-      >
-        {steps.map((s, i) => (
-          <li
-            key={s.shot}
-            className="w-[86%] sm:w-[70%] shrink-0 snap-start"
-            aria-roledescription="slide"
-            aria-label={`${i + 1} / ${steps.length}: ${s.title}`}
-          >
-            <div className="product-shot relative" style={{ aspectRatio: `1440 / ${tallest}` }}>
-              <div className="absolute inset-0"><ShotImage shot={s.shot} locale={locale} sizes="(min-width: 640px) 70vw, 86vw" /></div>
-            </div>
-            <p className="mt-4 font-semibold text-strong leading-snug" style={{ fontSize: 17 }}>{s.title}</p>
-            <p className="mt-1 text-sm text-muted leading-relaxed">{s.text}</p>
-          </li>
-        ))}
-      </ul>
-
-      <div className="mt-5 flex items-center justify-between gap-4">
-        <div className="flex items-center gap-1.5">
+    <div ref={outer} className="lg:hidden relative" style={{ height: `calc(100svh - var(--nav-h) + ${n * STEP_SCROLL * 100}svh)` }}>
+      <div className="sticky flex flex-col justify-start pt-6 sm:pt-10" style={{ top: 'var(--nav-h)', height: 'calc(100svh - var(--nav-h))' }}>
+        <div className="flex items-center gap-1.5 mb-5">
           {steps.map((s, i) => (
             <button
               key={s.shot}
               type="button"
               onClick={() => goTo(i)}
               aria-label={`${l.goTo} ${s.title}`}
-              aria-current={i === active ? 'true' : undefined}
-              className="h-2 rounded-full transition-[width,background-color] duration-200"
-              style={{ width: i === active ? 22 : 8, background: i === active ? 'var(--accent-hi)' : 'var(--border-hi)' }}
+              aria-current={i === active ? 'step' : undefined}
+              className="h-1.5 flex-1 rounded-full transition-colors duration-300 motion-reduce:transition-none"
+              style={{ background: i <= active ? 'var(--accent-hi)' : 'var(--border-hi)' }}
             />
           ))}
-          <span className="ms-3 text-xs text-faint">{l.hint}</span>
+          <span dir="ltr" className="ms-2 text-xs tabular-nums text-faint">{active + 1} / {n}</span>
         </div>
-        <div className="flex items-center gap-2">
-          <button type="button" onClick={() => goTo(active - 1)} aria-label={l.prev} aria-controls={`${base}-carousel`} className="inline-flex h-9 w-9 items-center justify-center rounded-full text-soft hover:text-strong" style={{ border: '1px solid var(--border-hi)' }}>{arrow(-1)}</button>
-          <button type="button" onClick={() => goTo(active + 1)} aria-label={l.next} aria-controls={`${base}-carousel`} className="inline-flex h-9 w-9 items-center justify-center rounded-full text-soft hover:text-strong" style={{ border: '1px solid var(--border-hi)' }}>{arrow(1)}</button>
+
+        <div className="grid" aria-live="polite">
+          {steps.map((s, i) => (
+            <div
+              key={s.shot}
+              aria-hidden={i !== active}
+              className={`[grid-area:1/1] transition-opacity duration-300 motion-reduce:transition-none ${i === active ? 'opacity-100' : 'opacity-0'}`}
+            >
+              <p className="font-semibold text-strong leading-snug" style={{ fontSize: 'clamp(18px, 4.6vw, 22px)' }}>{s.title}</p>
+              <p className="mt-1.5 text-sm sm:text-[15px] text-muted leading-relaxed">{s.text}</p>
+            </div>
+          ))}
         </div>
+
+        <div className="product-shot relative mt-5 w-full sm:max-w-[640px] sm:mx-auto" style={{ aspectRatio: `1440 / ${tallest}` }}>
+          {steps.map((s, i) => (
+            <div
+              key={s.shot}
+              aria-hidden={i !== active}
+              className={`absolute inset-0 transition-opacity duration-300 motion-reduce:transition-none ${i === active ? 'opacity-100' : 'opacity-0'}`}
+            >
+              <ShotImage shot={s.shot} locale={locale} sizes="(min-width: 640px) 640px, 92vw" />
+            </div>
+          ))}
+        </div>
+
+        <p className="mt-4 text-center text-xs text-faint" style={{ visibility: active < n - 1 ? 'visible' : 'hidden' }}>{l.hint}</p>
       </div>
     </div>
   )

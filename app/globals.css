@@ -250,15 +250,20 @@ body {
   background: var(--bg);
 }
 
-/* Prevent absolutely positioned decorations from causing horizontal scroll */
+/* Prevent absolutely positioned decorations from causing horizontal scroll.
+   clip (not hidden) so these are not scroll containers and position: sticky
+   still works inside them (the phone step stories, the blog filters); browsers
+   without clip keep hidden. */
 html,
 body {
   overflow-x: hidden;
+  overflow-x: clip;
   max-width: 100vw;
 }
 
 section {
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Responsive safety nets */

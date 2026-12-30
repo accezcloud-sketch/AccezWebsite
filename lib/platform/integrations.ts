@@ -31,8 +31,8 @@ export const INTEGRATIONS_HUB = {
   name: { en: 'Integrations', ar: 'التكاملات' },
   metaTitle: { en: 'Integrations: booking channels, payments and SMS', ar: 'التكاملات: قنوات الحجز والمدفوعات والرسائل النصية' },
   metaDescription: {
-    en: 'Accez integrations: Airbnb, Booking.com, Expedia, RoomCloud and iCal for property managers; Stripe and Tap payments, Google Analytics, Meta Pixel and SMS.',
-    ar: 'تكاملات أكسيز: Airbnb وBooking.com وExpedia وRoomCloud وiCal لمديري العقارات، ومدفوعات Stripe وTap، وGoogle Analytics وMeta Pixel، والرسائل النصية.',
+    en: 'Accez integrations: Airbnb, Booking.com, Expedia, RoomCloud and iCal for property managers; Stripe, Tap, Google Analytics, Tag Manager, Meta Pixel and SMS.',
+    ar: 'تكاملات أكسيز: Airbnb وBooking.com وExpedia وRoomCloud وiCal لمديري العقارات، وStripe وTap، وGoogle Analytics وTag Manager وMeta Pixel، والرسائل النصية.',
   },
   hero: {
     title: { en: 'Integrations', ar: 'التكاملات' },
@@ -55,6 +55,7 @@ export const INTEGRATION_SERVICES: IntegrationService[] = [
   { name: { en: 'Stripe', ar: 'Stripe' }, group: 'payments', summary: { en: 'Take payments through Stripe', ar: 'استلم المدفوعات عبر Stripe' }, solutions: BOTH },
   { name: { en: 'Tap', ar: 'Tap' }, group: 'payments', summary: { en: 'Take payments through Tap', ar: 'استلم المدفوعات عبر Tap' }, solutions: BOTH },
   { name: { en: 'Google Analytics', ar: 'Google Analytics' }, group: 'analytics', summary: { en: 'Connect your own Google Analytics', ar: 'اربط حساب Google Analytics الخاص بك' }, solutions: BOTH },
+  { name: { en: 'Google Tag Manager', ar: 'Google Tag Manager' }, group: 'analytics', summary: { en: 'Connect your own Google Tag Manager', ar: 'اربط Google Tag Manager الخاص بك' }, solutions: BOTH },
   { name: { en: 'Meta Pixel', ar: 'Meta Pixel' }, group: 'analytics', summary: { en: 'Connect your own Meta Pixel', ar: 'اربط Meta Pixel الخاص بك' }, solutions: BOTH },
   { name: { en: 'SMS (Twilio)', ar: 'الرسائل النصية (Twilio)' }, group: 'messaging', summary: { en: 'Text guests, tenants and customers through Twilio', ar: 'راسل الضيوف والمستأجرين والعملاء عبر Twilio' }, solutions: BOTH },
 ]
