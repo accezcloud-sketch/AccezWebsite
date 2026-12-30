@@ -66,10 +66,15 @@ describe('integrations', () => {
     expect(readFileSync(path.join(process.cwd(), 'vercel.json'), 'utf8')).not.toMatch(/"\/(ar\/)?integrations\//)
   })
 
-  it('use text marks only, never third-party logo files', () => {
+  it('keep third-party logo files in images/brands only, each one in use', () => {
     const images = path.join(process.cwd(), 'public', 'images')
     const files = existsSync(images) ? readdirSync(images, { recursive: true }).map(String) : []
     // Blog covers may mention a channel in their names; they are photos, not logos.
-    expect(files.filter((f) => !f.startsWith('blog') && /(airbnb|booking|expedia|roomcloud|stripe|twilio|meta-pixel|google-analytics)/i.test(f))).toEqual([])
+    // Brand marks the owner asked for live in images/brands and nowhere else.
+    expect(files.filter((f) => !f.startsWith('blog') && !f.startsWith('brands') && /(airbnb|booking|expedia|roomcloud|stripe|twilio|tap|meta-pixel|google-analytics)/i.test(f))).toEqual([])
+    const brandIcon = readFileSync(path.join(process.cwd(), 'components', 'ui', 'BrandIcon.tsx'), 'utf8')
+    const brandDir = path.join(images, 'brands')
+    const brandFiles = existsSync(brandDir) ? readdirSync(brandDir) : []
+    for (const f of brandFiles) expect(brandIcon).toContain(`/images/brands/${f}`)
   })
 })

@@ -17,6 +17,7 @@ import ModuleLinks from './ModuleLinks'
 import AudienceLinks from './AudienceLinks'
 import BookingWebsite from './BookingWebsite'
 import FAQ from '@/components/FAQ'
+import AgentVideo from '@/components/product/AgentVideo'
 import { PORTAL_SIGN_UP } from '@/lib/links'
 import { localeHref, type Locale } from '@/lib/i18n'
 
@@ -167,8 +168,10 @@ export default function PropertyManagementPage({ locale }: { locale: Locale }) {
         />
       </Band>
 
+      <Band shade="alt"><AgentVideo agent="accez" locale={locale} /></Band>
+
       {c.areas.map((area, i) => (
-        <Band key={area.id} shade={i % 2 === 0 ? 'alt' : 'base'}>
+        <Band key={area.id} shade={i % 2 === 0 ? 'base' : 'alt'}>
           <section id={area.id} className="section-y" style={{ background: 'var(--section-bg, var(--bg))' }}>
             <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
               <SectionHeader lead={area.title} subtitle={area.subtitle} />
@@ -179,17 +182,17 @@ export default function PropertyManagementPage({ locale }: { locale: Locale }) {
         </Band>
       ))}
 
-      <Band shade="base">
+      <Band shade="alt">
         <section className="section-y" style={{ background: 'var(--section-bg, var(--bg))' }}>
           <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
             <MoreFeatures label={c.moreLabel} items={c.more.map((x, i) => ({ ...x, icon: MORE_ICONS[i], href: moduleHref(MORE_MODULES[i], locale) }))} />
           </div>
         </section>
       </Band>
-      <Band shade="alt"><BookingWebsite solution="property-managers" locale={locale} /></Band>
-      <AudienceLinks solution="property-managers" locale={locale} shade="base" />
-      <Band shade="alt"><Pricing locale={locale} /></Band>
-      <Band shade="base"><FAQ solution="property-managers" /></Band>
+      <Band shade="base"><BookingWebsite solution="property-managers" locale={locale} /></Band>
+      <AudienceLinks solution="property-managers" locale={locale} shade="alt" />
+      <Band shade="base"><Pricing locale={locale} /></Band>
+      <Band shade="alt"><FAQ solution="property-managers" /></Band>
       <ClosingCta locale={locale} />
       <RelatedPosts about={solutionSubject(solutionByKey('property-managers')!)} audience="property-managers" locale={locale} />
     </>

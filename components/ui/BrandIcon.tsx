@@ -1,11 +1,13 @@
-import { Cloud, CalendarSync, MessageSquareText, Wallet, type LucideIcon } from 'lucide-react'
+import { CalendarSync } from 'lucide-react'
 
 /**
  * Small brand marks for the integrations we connect to, shown beside their
- * names. Paths from Simple Icons (CC0, simpleicons.org). Services with no
- * public mark there (Tap, RoomCloud, iCal, Twilio SMS) get a plain icon.
- * Very dark brand colours are drawn in the text colour so they stay visible
- * in the dark theme.
+ * names. Paths from Simple Icons (CC0, simpleicons.org); Tap's two rings and
+ * Twilio's ring of four dots drawn from their own marks (Tap's GitHub and
+ * developer site icon, Twilio's site icon); RoomCloud's own icon from its
+ * website (public/images/brands/roomcloud.png). iCal is a calendar format,
+ * not a brand, so it gets a calendar icon. Very dark brand colours are drawn
+ * in the text colour so they stay visible in the dark theme.
  */
 const MARKS = {
   airbnb: { title: "Airbnb", hex: '#FF5A5F', path: "M12.001 18.275c-1.353-1.697-2.148-3.184-2.413-4.457-.263-1.027-.16-1.848.291-2.465.477-.71 1.188-1.056 2.121-1.056s1.643.345 2.12 1.063c.446.61.558 1.432.286 2.465-.291 1.298-1.085 2.785-2.412 4.458zm9.601 1.14c-.185 1.246-1.034 2.28-2.2 2.783-2.253.98-4.483-.583-6.392-2.704 3.157-3.951 3.74-7.028 2.385-9.018-.795-1.14-1.933-1.695-3.394-1.695-2.944 0-4.563 2.49-3.927 5.382.37 1.565 1.352 3.343 2.917 5.332-.98 1.085-1.91 1.856-2.732 2.333-.636.344-1.245.558-1.828.609-2.679.399-4.778-2.2-3.825-4.88.132-.345.395-.98.845-1.961l.025-.053c1.464-3.178 3.242-6.79 5.285-10.795l.053-.132.58-1.116c.45-.822.635-1.19 1.351-1.643.346-.21.77-.315 1.246-.315.954 0 1.698.558 2.016 1.007.158.239.345.557.582.953l.558 1.089.08.159c2.041 4.004 3.821 7.608 5.279 10.794l.026.025.533 1.22.318.764c.243.613.294 1.222.213 1.858zm1.22-2.39c-.186-.583-.505-1.271-.9-2.094v-.03c-1.889-4.006-3.642-7.608-5.307-10.844l-.111-.163C15.317 1.461 14.468 0 12.001 0c-2.44 0-3.476 1.695-4.535 3.898l-.081.16c-1.669 3.236-3.421 6.843-5.303 10.847v.053l-.559 1.22c-.21.504-.317.768-.345.847C-.172 20.74 2.611 24 5.98 24c.027 0 .132 0 .265-.027h.372c1.75-.213 3.554-1.325 5.384-3.317 1.829 1.989 3.635 3.104 5.382 3.317h.372c.133.027.239.027.265.027 3.37.003 6.152-3.261 4.802-6.975z" },
@@ -20,20 +22,34 @@ const MARKS = {
 
 export type BrandKey = keyof typeof MARKS | 'tap' | 'roomcloud' | 'ical' | 'sms'
 
-const PLAIN: Record<'tap' | 'roomcloud' | 'ical' | 'sms', LucideIcon> = {
-  tap: Wallet,
-  roomcloud: Cloud,
-  ical: CalendarSync,
-  sms: MessageSquareText,
-}
-
 const DARK = new Set(['#000000', '#191E3B', '#003A9A'])
 
 /** A brand's mark, decorative (its name is always written beside it). */
 export default function BrandIcon({ brand, size = 16 }: { brand: BrandKey; size?: number }) {
-  if (brand in PLAIN) {
-    const Icon = PLAIN[brand as keyof typeof PLAIN]
-    return <Icon size={size} strokeWidth={1.8} color="var(--accent-hi)" aria-hidden="true" className="shrink-0" />
+  if (brand === 'ical') return <CalendarSync size={size} strokeWidth={1.8} color="var(--accent-hi)" aria-hidden="true" className="shrink-0" />
+  if (brand === 'roomcloud') {
+    return <img src="/images/brands/roomcloud.png" alt="" width={size} height={size} className="shrink-0 rounded-[3px]" style={{ width: size, height: size }} />
+  }
+  if (brand === 'tap') {
+    // Tap Payments: two concentric rings.
+    return (
+      <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" className="shrink-0" fill="none" stroke="currentColor" strokeWidth="2.3">
+        <circle cx="12" cy="12" r="10.3" />
+        <circle cx="12" cy="12" r="6.2" />
+      </svg>
+    )
+  }
+  if (brand === 'sms') {
+    // Twilio: a ring with four dots.
+    return (
+      <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" className="shrink-0" fill="#F22F46">
+        <path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm0 20.8a8.8 8.8 0 1 1 0-17.6 8.8 8.8 0 0 1 0 17.6z" />
+        <circle cx="9.2" cy="9.2" r="2.35" />
+        <circle cx="14.8" cy="9.2" r="2.35" />
+        <circle cx="9.2" cy="14.8" r="2.35" />
+        <circle cx="14.8" cy="14.8" r="2.35" />
+      </svg>
+    )
   }
   const m = MARKS[brand as keyof typeof MARKS]
   return (
