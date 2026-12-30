@@ -32,7 +32,7 @@ describe('FAQ data', () => {
     const sp = pricingFaqsFor('3eesh-life').map((f) => f.answer).join('\n')
     expect(pm).not.toMatch(/Growth|marketplace booking/)
     expect(sp).not.toMatch(/Basic|Professional|Enterprise/)
-    expect(sp).toContain('platform fee')
+    expect(sp).toContain('processing fee')
   })
 
   it('makes none of the claims the product does not support', () => {

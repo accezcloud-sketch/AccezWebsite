@@ -1,6 +1,6 @@
 /**
  * Pricing shared by both solutions (team decision, 18 Dec 2026, spec v2 of
- * 19 Dec 2026): free to join, no plans, and one platform fee on bookings made
+ * 19 Dec 2026): free to join, no plans, and one processing fee on bookings made
  * through 3eesh.life or paid through Accez. Property management also offers
  * an optional channel manager add-on. Prices include VAT where it applies.
  *
@@ -9,10 +9,10 @@
  */
 import type { Locale } from '@/lib/i18n'
 
-/** The platform fee on each booking it applies to, in percent. */
+/** The processing fee on each booking it applies to, in percent. */
 export const PLATFORM_FEE_PERCENT = 1
 
-/** The platform fee as it is written on the site: "1%". */
+/** The processing fee as it is written on the site: "1%". */
 export const PLATFORM_FEE = `${PLATFORM_FEE_PERCENT}%`
 
 /**
@@ -36,7 +36,7 @@ export interface PriceCard {
   price: string
   /** Shown after the price: "to join", or "/mo (USD 30)". */
   priceNote?: string
-  /** The platform fee badge, when the card has one. */
+  /** The processing fee badge, when the card has one. */
   fee?: { value: string; suffix: string }
   cta: { label: string; href: string; external?: boolean }
   highlight: boolean

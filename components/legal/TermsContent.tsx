@@ -23,7 +23,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         <p>
           These Terms are a binding agreement. They cover money, liability and the handling of
           other people&apos;s personal data, so the sections on{' '}
-          <a href="#fees">platform fees</a>, <a href="#refunds">refunds and chargebacks</a>,{' '}
+          <a href="#fees">processing fees</a>, <a href="#refunds">refunds and chargebacks</a>,{' '}
           <a href="#payouts">payouts</a> and <a href="#liability">limitation of liability</a>{' '}
           deserve particular attention. If you are accepting on behalf of a company, you confirm
           you are authorised to bind it.
@@ -153,18 +153,18 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           {audience === 'pm'
             ? 'with no plans to buy; the only monthly charge is the optional channel manager add-on.'
             : 'and there is no monthly fee.'}{' '}
-          We charge a 1% platform fee on the bookings set out in section{' '}
+          We charge a 1% processing fee on the bookings set out in section{' '}
           <SectionNo to="fees" />, which is also where you will find how it is calculated and
           collected.
         </p>
         <Only for="sp">
           <LegalCallout title="Who you pay and who pays you">
             <p>
-              Every amount payable for 3eesh.life under these Terms, including the 1% platform fee,
+              Every amount payable for 3eesh.life under these Terms, including the 1% processing fee,
               is charged by and payable to{' '}
               <strong>Cloud Valley LLC</strong>. Payments your customers make through 3eesh.life
               are collected through our payment processor, and we transfer your share to your
-              connected account after the platform fee and the processing fees are deducted, as set out in the sections on payments, platform fees and payouts.
+              connected account after the processing fee and the payment provider fees are deducted, as set out in the sections on payments, processing fees and payouts.
             </p>
           </LegalCallout>
         </Only>
@@ -202,7 +202,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           The processor that handles your transactions is shown in your account, and its own
           agreement and fees apply to the transactions it handles. We may appoint an additional or
           different payment processor. If we do, we will identify it in your account before it is
-          used for your transactions. Changing processor does not change the platform fees we
+          used for your transactions. Changing processor does not change the processing fees we
           charge.
         </p>
         <p>
@@ -238,11 +238,11 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </LegalCallout>
       </S>
 
-      <S id="fees" title="Platform fees">
+      <S id="fees" title="Processing fees">
         <p>
           {audience === 'sp'
-            ? 'We charge a platform fee of 1% on every booking a customer makes through 3eesh.life, whether they book on the 3eesh.life marketplace or on your own 3eesh.life booking page, and whether they pay online or at the venue.'
-            : 'We charge a platform fee of 1% on every unit reservation and every service booking paid through Accez.'}{' '}
+            ? 'We charge a processing fee of 1% on every booking a customer makes through 3eesh.life, whether they book on the 3eesh.life marketplace or on your own 3eesh.life booking page, and whether they pay online or at the venue.'
+            : 'We charge a processing fee of 1% on every unit reservation and every service booking paid through Accez.'}{' '}
           Where a booking is paid online through the platform, the fee is deducted from your payout
           at the time the payment is processed, before funds reach you.
         </p>
@@ -257,7 +257,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
                 '1% of the amount paid through Accez.',
               ],
             ]}
-            caption="The 1% platform fee is the same for every account and is shown in the platform."
+            caption="The 1% processing fee is the same for every account and is shown in the platform."
           />
         </Only>
         <Only for="sp">
@@ -270,11 +270,11 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
                 '1% of the booking value, whether the customer pays online or at the venue.',
               ],
             ]}
-            caption="The 1% platform fee is the same for every business and is shown in your 3eesh.life dashboard."
+            caption="The 1% processing fee is the same for every business and is shown in your 3eesh.life dashboard."
           />
           <p>
             <strong>Bookings paid at the venue.</strong> Where a customer books through 3eesh.life and
-            pays you at the venue rather than through the platform, the 1% platform fee is still due
+            pays you at the venue rather than through the platform, the 1% processing fee is still due
             and we bill it to you later, on the booking price shown in 3eesh.life after any discount.
             Bookings you mark as cancelled or as a no-show, where you keep nothing, are not billed. For this you must keep a credit card or bank account on file
             with us, or sign an agreement with us to be invoiced. The card or bank account is held
@@ -305,16 +305,16 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </ul>
         <p>
           {audience === 'sp'
-            ? 'For example, a SAR 500 booking paid online carries a platform fee of SAR 5, deducted from your payout. The same SAR 500 booking paid at the venue carries a platform fee of SAR 5, billed to you later. If SAR 200 of a SAR 500 booking is refunded to the customer, the fee drops to SAR 3.'
-            : 'For example, a SAR 500 booking paid online carries a platform fee of SAR 5, deducted from your payout. If SAR 200 of it is refunded to the customer, the fee drops to SAR 3.'}
+            ? 'For example, a SAR 500 booking paid online carries a processing fee of SAR 5, deducted from your payout. The same SAR 500 booking paid at the venue carries a processing fee of SAR 5, billed to you later. If SAR 200 of a SAR 500 booking is refunded to the customer, the fee drops to SAR 3.'
+            : 'For example, a SAR 500 booking paid online carries a processing fee of SAR 5, deducted from your payout. If SAR 200 of it is refunded to the customer, the fee drops to SAR 3.'}
         </p>
         <p>
-          <strong>Payment processing fees.</strong> The 1% platform fee is separate from any
-          payment processing fees that apply. Processing fees depend on the provider (Stripe or
-          Tap), the payment method and the merchant agreement. They are not part of our platform
-          fee, and our platform fee does not include them.
+          <strong>Payment provider fees.</strong> The 1% processing fee is separate from any
+          payment provider fees that apply. Payment provider fees depend on the provider (Stripe or
+          Tap), the payment method and the merchant agreement. They are not part of our processing
+          fee, and our processing fee does not include them.
         </p>
-        <LegalCallout tone="warning" title="Payment processing fees are set by the processor, not by us">
+        <LegalCallout tone="warning" title="Payment provider fees are set by the processor, not by us">
           <p>
             Each payment processor charges its own fees on the transactions it handles. They are
             deducted by the processor, borne by the party receiving the funds, and we add nothing on
@@ -344,7 +344,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             caption="Stripe’s published rates as at 26 August 2026. They apply only to payments Stripe processes, not to payments Tap processes. Stripe sets them and may change them; its published page prevails over this table. The three are cumulative where all apply. Stripe does not offer accounts established in Saudi Arabia, so the international card fee applies to most Saudi-issued cards it processes."
           />
           <p>
-            When a payment is refunded, the processing fee follows the processor&apos;s own rules,
+            When a payment is refunded, the payment provider fee follows the processor&apos;s own rules,
             and we cannot promise it is returned (for Stripe, see{' '}
             <a href="https://docs.stripe.com/refunds" target="_blank" rel="noopener noreferrer">docs.stripe.com/refunds</a>
             ). If we change payment processor, the fees that apply may change and the processor then
@@ -352,7 +352,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           </p>
         </LegalCallout>
         <p>
-          We may change platform fees on reasonable notice. Where a change is scheduled in advance
+          We may change processing fees on reasonable notice. Where a change is scheduled in advance
           for your account, the platform will show the new rate and the date it takes effect.
         </p>
       </S>
@@ -360,7 +360,7 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
       <S id="payouts" title="Payouts">
         <p>
           Funds owed to you accumulate in your connected account with the payment processor after
-          platform fees and processing fees are deducted. <strong>Payouts are initiated on request</strong> through
+          processing fees and payment provider fees are deducted. <strong>Payouts are initiated on request</strong> through
           the platform rather than on an automatic schedule, so you control when funds move to your
           bank account.
         </p>
@@ -380,8 +380,8 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
         </p>
         <p>
           {audience === 'pm'
-            ? 'Our prices, the 1% platform fee and the channel manager add-on, include VAT where it applies.'
-            : 'Our prices, including the 1% platform fee, include VAT where it applies.'}{' '}
+            ? 'Our prices, the 1% processing fee and the channel manager add-on, include VAT where it applies.'
+            : 'Our prices, including the 1% processing fee, include VAT where it applies.'}{' '}
           We do not provide tax or legal advice.
         </p>
       </S>
@@ -401,23 +401,23 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
           </ul>
         </Only>
         <p>
-          <strong>Our platform fee on refunds, cancellations and no-shows.</strong> The platform fee
+          <strong>Our processing fee on refunds, cancellations and no-shows.</strong> The processing fee
           follows the money you keep:
         </p>
         <ul>
-          <li>if the customer receives a full refund, the platform fee on that booking is reversed in full;</li>
-          <li>if the customer receives a partial refund, the platform fee is reduced in proportion;</li>
+          <li>if the customer receives a full refund, the processing fee on that booking is reversed in full;</li>
+          <li>if the customer receives a partial refund, the processing fee is reduced in proportion;</li>
           <li>
             if a booking is cancelled or the customer does not show up and you keep nothing, there
-            is no platform fee; and
+            is no processing fee; and
           </li>
           <li>
-            if you keep a deposit, or a cancellation or no-show charge, the platform fee is 1% of
+            if you keep a deposit, or a cancellation or no-show charge, the processing fee is 1% of
             the amount you keep.
           </li>
         </ul>
         <p>
-          A refund of the full amount you approve counts as a full refund, even where the payment processor keeps its own fee. Payment processing fees on a refunded payment follow the payment processor&apos;s own
+          A refund of the full amount you approve counts as a full refund, even where the payment processor keeps its own fee. Payment provider fees on a refunded payment follow the payment processor&apos;s own
           rules, and we cannot promise they are returned.
         </p>
         <p>
@@ -518,11 +518,11 @@ export default function TermsContent({ audience }: { audience: AudienceView }) {
             details obtained through the platform for unrelated marketing;
           </li>
           <Only for="pm" as="li">
-            attempt to circumvent platform fees by moving a reservation or payment taken through the
+            attempt to circumvent processing fees by moving a reservation or payment taken through the
             platform off-platform in order to avoid them;
           </Only>
           <Only for="sp" as="li">
-            attempt to circumvent platform fees by taking a booking introduced through the platform
+            attempt to circumvent processing fees by taking a booking introduced through the platform
             off-platform in order to avoid them;
           </Only>
           <li>

@@ -19,7 +19,7 @@ const BLOG = readdirSync(path.join(ROOT, 'content', 'blog')).filter((f) => f.end
 const COST_FAQS = FAQS.filter((f) => /^How much does .* cost\?$/.test(f.question))
 
 describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
-  it('charges one platform fee on every booking, and prices the add-on at USD 30 in riyals', () => {
+  it('charges one processing fee on every booking, and prices the add-on at USD 30 in riyals', () => {
     expect(PLATFORM_FEE_PERCENT).toBe(1)
     expect(PLATFORM_FEE).toBe('1%')
     expect(CHANNEL_MANAGER_ADD_ON).toEqual({ monthlyUsd: 30, monthlySar: 112.5 })
@@ -46,20 +46,20 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
 
   it('has no plans, tiers or old prices left anywhere in the pricing copy or FAQ', () => {
     const text = JSON.stringify([ALL_COPY, FAQS])
-    for (const old of [/Growth/, /النمو/, /\bBasic\b(?! analytics)/, /Professional/, /Enterprise/, /(?<!التحليلات )الأساسية/, /الاحترافية/, /المؤسسات/, /185/, /3\.5 ?%/, /\b5 ?%/, /(?<![\d.])3 ?%/, /SAR 6\b/, /6 ريالات/, /first (marketplace )?booking/i, /أول حجز/, /no (platform )?fee on direct/i]) {
+    for (const old of [/Growth/, /النمو/, /\bBasic\b(?! analytics)/, /Professional/, /Enterprise/, /(?<!التحليلات )الأساسية/, /الاحترافية/, /المؤسسات/, /185/, /3\.5 ?%/, /\b5 ?%/, /(?<![\d.])3 ?%/, /SAR 6\b/, /6 ريالات/, /first (marketplace )?booking/i, /أول حجز/, /no ((platform|processing) )?fee on direct/i]) {
       expect(text, String(old)).not.toMatch(old)
     }
   })
 
-  it('says payment processing fees are separate from the 1%, never that processing is included', () => {
-    for (const copy of ALL_COPY) expect(copy.subtitle).toMatch(/Payment processing fees are separate from the 1%|رسوم معالجة المدفوعات منفصلة عن رسوم 1%/)
+  it('says payment provider fees are separate from the 1%, never that they are included', () => {
+    for (const copy of ALL_COPY) expect(copy.subtitle).toMatch(/Payment provider fees are separate from the 1%|رسوم مزوّد الدفع منفصلة عن رسوم 1%/)
     expect(COST_FAQS).toHaveLength(2)
     for (const f of COST_FAQS) {
-      expect(f.answer).toContain('The 1% platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.')
-      expect(f.answerAr).toContain('منفصلة عن أي رسوم لمعالجة المدفوعات قد تنطبق')
+      expect(f.answer).toContain('The 1% processing fee is separate from any payment provider fees that apply. Payment provider fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.')
+      expect(f.answerAr).toContain('ورسوم المعالجة 1% منفصلة عن أي رسوم لمزوّد الدفع قد تنطبق')
     }
     const text = JSON.stringify([ALL_COPY, FAQS])
-    for (const wrong of [/charged separately/, /processing (is )?(free|included)/i, /bank fee/i, /تُحتسب بشكل منفصل/]) expect(text, String(wrong)).not.toMatch(wrong)
+    for (const wrong of [/charged separately/, /processing (is )?(free|included)/i, /provider fees? (is |are )?(free|included)/i, /bank fee/i, /تُحتسب بشكل منفصل/]) expect(text, String(wrong)).not.toMatch(wrong)
   })
 
   it('says prices include VAT where it applies, on both pricing pages and in both cost answers', () => {
@@ -85,11 +85,11 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
   })
 
   it('gives the worked examples from the spec: PM online and refund, 3eesh.life all three', () => {
-    const worked = (solution: string) => pricingFaqsFor(solution).find((f) => f.question.startsWith('How is the 1% platform fee worked out'))!
+    const worked = (solution: string) => pricingFaqsFor(solution).find((f) => f.question.startsWith('How is the 1% processing fee worked out'))!
     const pm = worked('property-managers')
     const sp = worked('3eesh-life')
     for (const f of [pm, sp]) {
-      expect(f.answer).toContain('a SAR 500 booking paid online carries a SAR 5 platform fee, deducted from your payout')
+      expect(f.answer).toContain('a SAR 500 booking paid online carries a SAR 5 processing fee, deducted from your payout')
       expect(f.answer).toContain('refund SAR 200 of that booking to the customer, the fee drops to SAR 3')
       expect(f.answerAr).toMatch(/500 ريال[\s\S]*5 ريالات[\s\S]*200 ريال[\s\S]*3 ريالات/)
     }
@@ -102,12 +102,12 @@ describe('pricing (team decision, 18 Dec 2026; spec v2, 19 Dec 2026)', () => {
 
   it('quotes the same fee and add-on price in the FAQ, in both languages', () => {
     const pm = FAQS.find((f) => f.question === 'How much does Accez property management cost?')!
-    expect(pm.answer).toContain('1% platform fee')
+    expect(pm.answer).toContain('1% processing fee')
     expect(pm.answer).toContain('SAR 112.50 a month (USD 30)')
     expect(pm.answerAr).toContain('112.50 ريال شهريًا')
     const sp = FAQS.find((f) => f.question === 'How much does 3eesh.life cost?')!
-    expect(sp.answer).toContain('1% platform fee on each booking a customer makes through 3eesh.life')
-    expect(sp.answerAr).toContain('رسوم منصة 1%')
+    expect(sp.answer).toContain('1% processing fee on each booking a customer makes through 3eesh.life')
+    expect(sp.answerAr).toContain('رسوم معالجة 1%')
   })
 
   it('shows no discount, launch, trial or VAT breakdown', () => {
@@ -128,8 +128,8 @@ describe('owner ruling, 20 Dec 2026: no tips, OTA or self added booking rules fo
   // and the fee, or about bookings the business adds itself (phone, walk in).
   const FEE_RULES = [
     /\btips\b/i, /إكرامي/, /بقشيش/,
-    /(Airbnb|Booking\.com|Expedia)[^.]*(carr(y|ies) (no|none)|no Accez platform fee|\bnone\b)/i,
-    /(none|no (Accez )?platform fee) on (reservations|bookings) (from|that come in from) (Airbnb|Booking\.com|Expedia)/i,
+    /(Airbnb|Booking\.com|Expedia)[^.]*(carr(y|ies) (no|none)|no Accez (platform|processing) fee|\bnone\b)/i,
+    /(none|no (Accez )?(platform|processing) fee) on (reservations|bookings) (from|that come in from) (Airbnb|Booking\.com|Expedia)/i,
     /(لا|بلا|ولا) (تُحتسب )?(رسوم|شيئًا)[^.]*(Airbnb|Booking\.com|Expedia)/,
     /(Airbnb|Booking\.com|Expedia)[^.]*(فلا تحمل|لا رسوم)/,
     /(bookings?|reservations?) (you|the business|the salon|your staff)[^.]{0,30}(add|adds|enter)\b/i,
@@ -154,14 +154,50 @@ describe('owner ruling, 20 Dec 2026: no tips, OTA or self added booking rules fo
     expectClean('llms.txt', read('app', 'llms.txt', 'route.ts'))
     for (const file of BLOG) {
       const text = read('content', 'blog', file)
-      if (/platform fee|رسوم منصة/.test(text)) expectClean(file, text.replace(/(local|practical|energy-saving|screening|barbershop|Hajj and Umrah) tips/gi, ''))
+      if (/processing fee|رسوم معالجة/.test(text)) expectClean(file, text.replace(/(local|practical|energy-saving|screening|barbershop|Hajj and Umrah) tips/gi, ''))
     }
   })
 
   it('still says the 1% applies at the venue and is billed later', () => {
-    const sp = FAQS.find((f) => f.question === 'Do I pay the platform fee on bookings paid at my venue?')!
+    const sp = FAQS.find((f) => f.question === 'Do I pay the processing fee on bookings paid at my venue?')!
     expect(sp.answer).toContain('whether they pay online or at your venue')
     expect(sp.answer).toContain('billed to you later, so you keep a card or bank account on file, or sign an agreement to be invoiced')
-    expect(read('components', 'legal', 'TermsContent.tsx')).toContain('the 1% platform fee is still due')
+    expect(read('components', 'legal', 'TermsContent.tsx')).toContain('the 1% processing fee is still due')
+  })
+})
+
+describe('owner ruling, 30 Dec 2026: the 1% is the processing fee; Stripe and Tap charge payment provider fees', () => {
+  // Our 1% is called the processing fee (Arabic رسوم المعالجة), never the
+  // platform fee or "1% per booking". The fees Stripe or Tap charge are payment
+  // provider fees (رسوم مزوّد الدفع), so the two never share a name.
+  const OLD_NAMES = [/platform fee/i, /رسوم منصة/, /رسوم المنصة/, /رسم المنصة/, /رسوم منصت/, /\d% per (\S+ )?booking/i, /1% لكل حجز/]
+  const PROVIDER_AS_PROCESSING = [/(payment|card) processing fee/i, /رسوم (ل)?معالجة (المدفوعات|الدفع)/, /رسوم معالجة دفع/]
+  const listFiles = (dir: string, re: RegExp) => readdirSync(path.join(ROOT, dir)).filter((f) => re.test(f) && !/\.test\./.test(f)).map((f) => path.join(dir, f))
+  const SURFACES = [
+    ...listFiles('lib/content', /\.ts$/),
+    ...listFiles('lib/platform', /\.ts$/),
+    ...listFiles('components/legal', /\.tsx$/),
+    ...listFiles('content/blog', /\.md$/),
+    'app/llms.txt/route.ts',
+    'components/pricing/pricingRoute.tsx',
+  ]
+
+  it('never calls the 1% a platform fee, or a fee per booking, on any surface', () => {
+    for (const file of SURFACES) {
+      const text = read(file)
+      for (const rule of [...OLD_NAMES, ...PROVIDER_AS_PROCESSING]) expect(text, `${file}: ${rule}`).not.toMatch(rule)
+    }
+  })
+
+  it('heads both pricing pages with the processing fee', () => {
+    for (const copy of [PM_PRICING_COPY.en, PROVIDER_PRICING_COPY.en]) expect(copy.titleAccent).toBe('1% processing fee')
+    for (const copy of [PM_PRICING_COPY.ar, PROVIDER_PRICING_COPY.ar]) expect(copy.titleAccent).toBe('ورسوم معالجة 1%')
+    expect(solutionByKey('property-managers')!.pricingNote).toEqual({ en: 'Free to join, 1% processing fee', ar: 'انضمام مجاني، ورسوم معالجة 1%' })
+    expect(solutionByKey('3eesh-life')!.pricingNote).toEqual({ en: '1% processing fee, no monthly fee', ar: 'رسوم معالجة 1%، بلا رسوم شهرية' })
+  })
+
+  it('names Stripe and Tap fees payment provider fees in the Terms, in both languages', () => {
+    expect(read('components', 'legal', 'TermsContent.tsx')).toContain('The 1% processing fee is separate from any\n          payment provider fees that apply.')
+    expect(read('components', 'legal', 'TermsContentAr.tsx')).toContain('رسوم المعالجة البالغة ١٪ منفصلة عن أي رسوم لمزوّد الدفع')
   })
 })

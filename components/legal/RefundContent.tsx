@@ -12,7 +12,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
     <LegalLayout
       locale="en"
       title="Refund & Cancellation Policy"
-      subtitle={audience === 'pm' ? 'How cancellations and refunds work for reservations and for charges Accez bills you, and who bears which fees.' : 'How cancellations and refunds work for 3eesh.life bookings and platform fees, and who bears which fees.'}
+      subtitle={audience === 'pm' ? 'How cancellations and refunds work for reservations and for charges Accez bills you, and who bears which fees.' : 'How cancellations and refunds work for 3eesh.life bookings and processing fees, and who bears which fees.'}
       lastUpdated={LAST_UPDATED}
       effectiveDate={EFFECTIVE}
       doc="refund-policy"
@@ -42,7 +42,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
                 <>Non-refundable for the month already paid; the add-on stays active to the end of that month (section <SectionNo to="billing" />)</>,
               ],
               [
-                <strong key="f">The Accez 1% platform fee</strong>,
+                <strong key="f">The Accez 1% processing fee</strong>,
                 'Accez',
                 <>Follows the money you keep: reversed in full on a full refund, reduced in proportion on a partial refund (section <SectionNo to="fees-on-refund" />)</>,
               ],
@@ -59,7 +59,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
             head={['What was paid for', 'Who sets the terms', 'Details']}
             rows={[
               [
-                <strong key="c">A 3eesh.life platform fee</strong>,
+                <strong key="c">A 3eesh.life processing fee</strong>,
                 '3eesh.life',
                 <>Follows the money you keep: reversed in full on a full refund, reduced in proportion on a partial refund (section <SectionNo to="fees-on-refund" />)</>,
               ],
@@ -85,7 +85,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           </p>
         </LegalCallout>
         <p>
-          Payment processing fees on a refund follow the payment processor&apos;s own rules. Where
+          Payment provider fees on a refund follow the payment processor&apos;s own rules. Where
           the processor does not return its fee, the amount that reaches the guest is the amount you
           approve less that fee (see section <SectionNo to="fees-on-refund" />).
         </p>
@@ -105,8 +105,8 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         <ul>
           <Only for="pm" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value;</Only>
           <Only for="sp" as="li">refund calculations apply to the amount <strong>actually collected</strong>, not the full booking value;</Only>
-          <Only for="pm" as="li">the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 1% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />).</Only>
-          <Only for="sp" as="li">where the booking is cancelled or the customer does not show up, the platform fee on the deposit follows the money you keep: if you keep the deposit, the fee is 1% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />); and</Only>
+          <Only for="pm" as="li">the processing fee on the deposit follows the money you keep: if you keep the deposit, the fee is 1% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />).</Only>
+          <Only for="sp" as="li">where the booking is cancelled or the customer does not show up, the processing fee on the deposit follows the money you keep: if you keep the deposit, the fee is 1% of the amount you keep, and if you refund it in full or in part, the fee is reversed or reduced in proportion (section <SectionNo to="fees-on-refund" />); and</Only>
           <Only for="sp" as="li">any balance a customer paid you directly, outside the platform, is a matter between you and that customer. We do not hold that money and cannot refund it.</Only>
         </ul>
         <Only for="pm">
@@ -121,7 +121,7 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         </Only>
       </S>
 
-      <S id="billing" title={audience === 'pm' ? 'Channel manager add-on fees' : '3eesh.life platform fees'}>
+      <S id="billing" title={audience === 'pm' ? 'Channel manager add-on fees' : '3eesh.life processing fees'}>
         <Only for="pm">
           <p>
             The channel manager add-on is billed monthly in advance, and add-on fees are{' '}
@@ -141,12 +141,12 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
         </Only>
         <Only for="sp">
           <p>
-            Joining 3eesh.life is free and there is no monthly fee. We charge a 1% platform fee on
+            Joining 3eesh.life is free and there is no monthly fee. We charge a 1% processing fee on
             bookings, as set out in our <DocLink to="terms">Terms of Service</DocLink>. When a
-            booking is refunded, cancelled or a no-show, the platform fee follows the money you keep,
+            booking is refunded, cancelled or a no-show, the processing fee follows the money you keep,
             as set out in section <SectionNo to="fees-on-refund" />.
           </p>
-          <p>In addition, we will refund a platform fee where:</p>
+          <p>In addition, we will refund a processing fee where:</p>
           <ul>
             <li>we charged it in error, or charged an amount you did not agree to; or</li>
             <li>a refund is required by applicable Saudi law.</li>
@@ -164,35 +164,35 @@ export default function RefundContent({ audience }: { audience: AudienceView }) 
           actually comes back, so it is set out here explicitly.
         </p>
 
-        <h3>{brand} platform fee (1%)</h3>
-        <p>The platform fee follows the money you keep:</p>
+        <h3>{brand} processing fee (1%)</h3>
+        <p>The processing fee follows the money you keep:</p>
         <ul>
-          <li>if the customer receives a full refund, the platform fee on that booking is reversed in full;</li>
-          <li>if the customer receives a partial refund, the platform fee is reduced in proportion;</li>
+          <li>if the customer receives a full refund, the processing fee on that booking is reversed in full;</li>
+          <li>if the customer receives a partial refund, the processing fee is reduced in proportion;</li>
           <li>
             if a booking is cancelled or the customer does not show up and you keep nothing, there
-            is no platform fee; and
+            is no processing fee; and
           </li>
           <li>
-            if you keep a deposit, or a cancellation or no-show charge, the platform fee is 1% of
+            if you keep a deposit, or a cancellation or no-show charge, the processing fee is 1% of
             the amount you keep.
           </li>
         </ul>
         <p>
-          A refund of the full amount you approve counts as a full refund, even where the payment processor keeps its own fee. For example, a SAR 500 booking carries a platform fee of SAR 5. If SAR 200 is refunded to
+          A refund of the full amount you approve counts as a full refund, even where the payment processor keeps its own fee. For example, a SAR 500 booking carries a processing fee of SAR 5. If SAR 200 is refunded to
           the customer, the fee drops to SAR 3.
         </p>
 
-        <h3>Payment processing fees</h3>
+        <h3>Payment provider fees</h3>
         <p>
-          Payment processing fees on a refunded payment follow the payment processor&apos;s own
+          Payment provider fees on a refunded payment follow the payment processor&apos;s own
           rules (Stripe or Tap). The processor sets them, not us, and we cannot promise they are
           returned.
         </p>
         <Only for="pm">
-          <LegalCallout tone="warning" title="Processing fees on reservation refunds">
+          <LegalCallout tone="warning" title="Payment provider fees on reservation refunds">
             <p>
-              For unit reservation refunds, any processing fee the payment processor keeps is{' '}
+              For unit reservation refunds, any payment provider fee the processor keeps is{' '}
               <strong>deducted from the refund</strong>, so even on a full refund the guest can receive
               slightly less than they paid. The refund record shows the deduction, so you can see
               exactly what was withheld and why.

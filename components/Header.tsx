@@ -69,13 +69,13 @@ export default function Header() {
 
   // Solutions: one entry per solution, each opening that solution's page.
   const productSections: NavSection[] = [
-    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.name[language], href: href(s.href), logo: s.logo, logoAspect: s.logoAspect })) },
+    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.menuName[language], href: href(s.href), logo: s.logo, logoAspect: s.logoAspect })) },
   ]
 
   // Pricing: one entry per audience, straight to that solution's pricing.
   const pricingSections: NavSection[] = [
     {
-      links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.audience[language], href: href(s.pricingHref), logo: s.logo, logoAspect: s.logoAspect })),
+      links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.menuName[language], href: href(s.pricingHref), logo: s.logo, logoAspect: s.logoAspect })),
     },
   ]
 
@@ -95,7 +95,7 @@ export default function Header() {
 
   // Sign up: each solution has its own sign-up page, so the menu names the role.
   const signInSections: NavSection[] = [
-    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.role[language], href: s.signUpUrl, external: true, logo: s.logo, logoAspect: s.logoAspect })) },
+    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.menuRole[language], href: s.signUpUrl, external: true, logo: s.logo, logoAspect: s.logoAspect })) },
   ]
 
   // Before scrolling, on a photo, the header is white text on the photo.
@@ -216,7 +216,7 @@ export default function Header() {
                     {PLATFORM_SOLUTIONS.map((s) => (
                       <a key={s.key} href={s.signUpUrl} target="_blank" rel="noopener noreferrer" onClick={closeMobile} className="inline-flex items-center gap-2 text-soft hover:text-strong font-medium transition-colors duration-200 py-2">
                         <SolutionLogo solution={s} height={16} />
-                        {s.role[language]}
+                        {s.menuRole[language]}
                       </a>
                     ))}
                   </div>

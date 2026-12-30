@@ -49,7 +49,7 @@ Use this table during demos and trials. Ask the vendor to show each item on scre
 | Properties and units | Buildings, floors and units are easy to set up and import | How do I import 200 units from a spreadsheet? |
 | Leases and rent | Contracts, rent schedules, paid and due amounts | How do I see which rent is paid and which is due this month? |
 | Reservations and channels | Which booking channels sync, and what syncs (availability, prices, bookings) | Which channels do you connect to today, and what exactly is synced? |
-| Payments | Which payment gateways work in Saudi Arabia | Which gateways do you integrate with, and who sets the processing fees? |
+| Payments | Which payment gateways work in Saudi Arabia | Which gateways do you integrate with, and who sets the payment provider fees? |
 | Maintenance | Work orders from request to completion | How does a request become a work order, and who sees its status? |
 | Owners | Statements and payouts per owner | Can you show an owner statement for one month? |
 | Staff and permissions | Roles that limit who sees what | Can a maintenance supervisor see work orders without seeing owner finances? |
@@ -92,7 +92,7 @@ Article 29 of the law also sets conditions for transferring personal data outsid
 
 ### Payments
 
-Check which payment gateways the system connects to and whether they work for your business in Saudi Arabia. Ask who sets the processing fees (usually your agreement with the gateway), whether the software adds its own fee per transaction, how refunds are handled, and how online payments show up against invoices and reservations. Remember that for new residential leases, rent goes through Ejar's channels, so online payment in your software is most relevant to short-term stays, add-on services and other charges.
+Check which payment gateways the system connects to and whether they work for your business in Saudi Arabia. Ask who sets the payment provider fees (usually your agreement with the gateway), whether the software adds its own fee per transaction, how refunds are handled, and how online payments show up against invoices and reservations. Remember that for new residential leases, rent goes through Ejar's channels, so online payment in your software is most relevant to short-term stays, add-on services and other charges.
 
 ### VAT and e-invoicing
 
@@ -134,7 +134,7 @@ Accez is one platform with two independent solutions: Accez property management,
 | Sends email templates and SMS, with conversations in one inbox | Send automatic payment reminders |
 | Handles work orders, owners and payouts, staff roles, and sales and projects for unit sales | Provide electronic signing of leases |
 
-If your list from Step 1 is mostly in the left column, Accez is worth trying: it is free to join, with no plans or limits, and takes a 1% platform fee on unit reservations and service bookings paid through Accez. Prices include VAT where it applies, and payment processing fees are separate from the 1%. If you depend on items in the right column, plan how you will cover them with other tools. For a wider comparison, read [Accez compared with Saudi property management platforms](/blog/accez-cloud-vs-saudi-property-management-platforms/), and if you run short-term rentals, our explainer on [channel managers versus property management systems](/blog/channel-manager-vs-property-management-system/) clarifies which kind of tool you need.
+If your list from Step 1 is mostly in the left column, Accez is worth trying: it is free to join, with no plans or limits, and takes a 1% processing fee on unit reservations and service bookings paid through Accez. Prices include VAT where it applies, and payment provider fees are separate from the 1%. If you depend on items in the right column, plan how you will cover them with other tools. For a wider comparison, read [Accez compared with Saudi property management platforms](/blog/accez-cloud-vs-saudi-property-management-platforms/), and if you run short-term rentals, our explainer on [channel managers versus property management systems](/blog/channel-manager-vs-property-management-system/) clarifies which kind of tool you need.
 
 ## Frequently Asked Questions
 
@@ -196,7 +196,7 @@ See how the Accez property management solution works on the [property managers p
 | العقارات والوحدات | سهولة إعداد المباني والطوابق والوحدات واستيرادها | كيف أستورد 200 وحدة من جدول بيانات؟ |
 | العقود والإيجار | العقود وجداول الإيجار والمبالغ المدفوعة والمستحقة | كيف أرى الإيجار المدفوع والمستحق هذا الشهر؟ |
 | الحجوزات والقنوات | القنوات المتزامنة وما الذي يتزامن (التوفر، والأسعار، والحجوزات) | ما القنوات التي ترتبطون بها اليوم، وما الذي يتزامن بالضبط؟ |
-| المدفوعات | بوابات الدفع العاملة في المملكة | ما البوابات التي تتكاملون معها، ومن يحدد رسوم المعالجة؟ |
+| المدفوعات | بوابات الدفع العاملة في المملكة | ما البوابات التي تتكاملون معها، ومن يحدد رسوم مزوّد الدفع؟ |
 | الصيانة | أوامر العمل من الطلب حتى الإنجاز | كيف يتحول الطلب إلى أمر عمل، ومن يرى حالته؟ |
 | الملاك | الكشوف والمستحقات لكل مالك | هل يمكنك عرض كشف مالك لشهر واحد؟ |
 | الموظفون والصلاحيات | أدوار تحدد من يرى ماذا | هل يستطيع مشرف الصيانة رؤية أوامر العمل دون رؤية الحسابات المالية للملاك؟ |
@@ -239,7 +239,7 @@ See how the Accez property management solution works on the [property managers p
 
 ### المدفوعات
 
-تحقق من بوابات الدفع التي يرتبط بها النظام ومن عملها لنشاطك في المملكة. واسأل من يحدد رسوم المعالجة (عادة اتفاقك مع البوابة)، وهل يضيف البرنامج رسومًا خاصة به على كل عملية، وكيف تُعالج المبالغ المستردة، وكيف تظهر المدفوعات الإلكترونية مقابل الفواتير والحجوزات. وتذكّر أن إيجار العقود السكنية الجديدة يمر عبر قنوات إيجار، فالدفع الإلكتروني داخل البرنامج يهم أكثر في الإقامات قصيرة الأجل والخدمات الإضافية والرسوم الأخرى.
+تحقق من بوابات الدفع التي يرتبط بها النظام ومن عملها لنشاطك في المملكة. واسأل من يحدد رسوم مزوّد الدفع (عادة اتفاقك مع البوابة)، وهل يضيف البرنامج رسومًا خاصة به على كل عملية، وكيف تُعالج المبالغ المستردة، وكيف تظهر المدفوعات الإلكترونية مقابل الفواتير والحجوزات. وتذكّر أن إيجار العقود السكنية الجديدة يمر عبر قنوات إيجار، فالدفع الإلكتروني داخل البرنامج يهم أكثر في الإقامات قصيرة الأجل والخدمات الإضافية والرسوم الأخرى.
 
 ### ضريبة القيمة المضافة والفوترة الإلكترونية
 
@@ -281,7 +281,7 @@ See how the Accez property management solution works on the [property managers p
 | يرسل قوالب البريد الإلكتروني ورسائل SMS، مع المحادثات في صندوق وارد واحد | لا يرسل تذكيرات دفع تلقائية |
 | يدير أوامر العمل، والملاك ومستحقاتهم، وأدوار الموظفين، والمبيعات والمشاريع لبيع الوحدات | لا يوفر التوقيع الإلكتروني للعقود |
 
-إذا كانت معظم قائمتك من الخطوة الأولى في العمود الأيمن، فأكسيز يستحق التجربة: الانضمام مجاني، بلا باقات ولا حدود، ويأخذ رسوم منصة 1% على حجوزات الوحدات وحجوزات الخدمات التي تُدفع عبر أكسيز. والأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق، ورسوم معالجة المدفوعات منفصلة عن رسوم 1%. وإذا كنت تعتمد على بنود في العمود الأيسر، فخطط لتغطيتها بأدوات أخرى. ولمقارنة أوسع، اقرأ [مقارنة أكسيز بمنصات إدارة العقارات السعودية](/ar/blog/accez-cloud-vs-saudi-property-management-platforms/)، وإذا كنت تدير إيجارات قصيرة الأجل فإن شرحنا للفرق بين [مدير القنوات ونظام إدارة العقارات](/ar/blog/channel-manager-vs-property-management-system/) يوضح نوع الأداة التي تحتاجها.
+إذا كانت معظم قائمتك من الخطوة الأولى في العمود الأيمن، فأكسيز يستحق التجربة: الانضمام مجاني، بلا باقات ولا حدود، ويأخذ رسوم معالجة 1% على حجوزات الوحدات وحجوزات الخدمات التي تُدفع عبر أكسيز. والأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق، ورسوم مزوّد الدفع منفصلة عن رسوم 1%. وإذا كنت تعتمد على بنود في العمود الأيسر، فخطط لتغطيتها بأدوات أخرى. ولمقارنة أوسع، اقرأ [مقارنة أكسيز بمنصات إدارة العقارات السعودية](/ar/blog/accez-cloud-vs-saudi-property-management-platforms/)، وإذا كنت تدير إيجارات قصيرة الأجل فإن شرحنا للفرق بين [مدير القنوات ونظام إدارة العقارات](/ar/blog/channel-manager-vs-property-management-system/) يوضح نوع الأداة التي تحتاجها.
 
 ## الأسئلة الشائعة
 

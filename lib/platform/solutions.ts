@@ -37,8 +37,12 @@ export interface PlatformSolution {
   name: Bilingual
   /** Who it is for, used as the menu label, e.g. "For property managers". */
   audience: Bilingual
-  /** The person's role, e.g. "Property manager" (sign-in menu). */
+  /** The person's role, e.g. "Property manager". */
   role: Bilingual
+  /** The solution's name in the Solutions and Pricing menus and the homepage doors: what it is for, not a brand. */
+  menuName: Bilingual
+  /** The person's role in the Sign up menu, e.g. "Service provider". */
+  menuRole: Bilingual
   /** What they do once signed in. */
   roleSummary: Bilingual
   /** One-sentence description. */
@@ -79,6 +83,8 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     name: { en: 'Property management solution', ar: 'حل إدارة العقارات' },
     audience: { en: 'For property managers', ar: 'لمديري العقارات' },
     role: { en: 'Property manager', ar: 'مدير العقارات' },
+    menuName: { en: 'Property management solution', ar: 'حل إدارة العقارات' },
+    menuRole: { en: 'Property manager', ar: 'مدير العقارات' },
     roleSummary: { en: 'Manage properties, bookings and owners', ar: 'إدارة العقارات والحجوزات والملاك' },
     summary: {
       en: 'Reservations and channels, leases and rent, work orders, owners and payouts, and sales in one system.',
@@ -92,10 +98,10 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     },
     pricingHref: '/pricing/property-managers',
     pricingDescription: {
-      en: 'Accez property management pricing: free to join, no plans and no unit limits, 1% per booking paid through Accez, and an optional channel manager add-on.',
-      ar: 'أسعار أكسيز لإدارة العقارات: الانضمام مجاني، بلا باقات وبلا حدود على عدد الوحدات، ورسوم 1% لكل حجز مدفوع عبر أكسيز، وإضافة اختيارية لمدير القنوات.',
+      en: 'Accez property management pricing: free to join, no plans and no unit limits, a 1% processing fee on bookings paid through Accez, and an optional channel manager add-on.',
+      ar: 'أسعار أكسيز لإدارة العقارات: الانضمام مجاني، بلا باقات وبلا حدود على عدد الوحدات، ورسوم معالجة 1% على الحجوزات المدفوعة عبر أكسيز، وإضافة اختيارية لمدير القنوات.',
     },
-    pricingNote: { en: 'Free to join, 1% per booking paid through Accez', ar: 'انضمام مجاني، و1% لكل حجز مدفوع عبر أكسيز' },
+    pricingNote: { en: 'Free to join, 1% processing fee', ar: 'انضمام مجاني، ورسوم معالجة 1%' },
     signUpUrl: PORTAL_SIGN_UP,
     loginUrl: PORTAL_LOGIN,
     logo: '/images/accez-logo.png',
@@ -108,6 +114,8 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     name: { en: '3eesh.life', ar: '3eesh.life' },
     audience: { en: 'For 3eesh.life', ar: 'لـ3eesh.life' },
     role: { en: '3eesh.life', ar: '3eesh.life' },
+    menuName: { en: 'Service provider solution', ar: 'حل مقدّمي الخدمات' },
+    menuRole: { en: 'Service provider', ar: 'مقدّم خدمات' },
     roleSummary: { en: 'Bookings for service businesses', ar: 'حجوزات الأنشطة الخدمية' },
     summary: {
       en: 'List your business on the 3eesh.life marketplace, publish your services and prices, and take bookings from your own clients and new customers.',
@@ -121,10 +129,10 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     },
     pricingHref: '/pricing/3eesh-life',
     pricingDescription: {
-      en: '3eesh.life pricing: free to join, no monthly fee and no plans. A 1% platform fee on bookings made through 3eesh.life; payment processing fees are separate.',
-      ar: 'أسعار 3eesh.life: الانضمام مجاني، بلا رسوم شهرية وبلا باقات. رسوم منصة 1% على الحجوزات التي تتم عبر 3eesh.life، ورسوم معالجة المدفوعات منفصلة.',
+      en: '3eesh.life pricing: free to join, no monthly fee and no plans. A 1% processing fee on bookings made through 3eesh.life; payment provider fees are separate.',
+      ar: 'أسعار 3eesh.life: الانضمام مجاني، بلا رسوم شهرية وبلا باقات. رسوم معالجة 1% على الحجوزات التي تتم عبر 3eesh.life، ورسوم مزوّد الدفع منفصلة.',
     },
-    pricingNote: { en: '1% per 3eesh.life booking, no monthly fee', ar: '1% لكل حجز عبر 3eesh.life، بلا رسوم شهرية' },
+    pricingNote: { en: '1% processing fee, no monthly fee', ar: 'رسوم معالجة 1%، بلا رسوم شهرية' },
     signUpUrl: PROVIDER_SIGN_UP,
     loginUrl: PROVIDER_LOGIN,
     logo: '/images/3eesh-logo.svg',

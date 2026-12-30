@@ -1,7 +1,7 @@
 /**
  * Accez property management pricing copy, in both languages. Plain data for
  * the property management pricing section. Team decision, 18 Dec 2026: free
- * to join, no plans and no limits on properties or units, a platform fee on
+ * to join, no plans and no limits on properties or units, a processing fee on
  * each unit reservation and service booking paid through Accez, and an
  * optional channel manager add-on (pricing spec v2, 19 Dec 2026; owner
  * ruling 20 Dec 2026: say nothing about OTA reservations and the fee).
@@ -16,8 +16,8 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
   en: {
     eyebrow: 'Pricing',
     titleLead: 'Free to join,',
-    titleAccent: `${PLATFORM_FEE} per booking`,
-    subtitle: `No plans to buy and no limits on properties or units. Accez takes a ${PLATFORM_FEE} platform fee on each unit reservation and service booking paid through Accez. Prices include VAT where it applies. Payment processing fees are separate from the ${PLATFORM_FEE}.`,
+    titleAccent: `${PLATFORM_FEE} processing fee`,
+    subtitle: `No plans to buy and no limits on properties or units. Accez takes a ${PLATFORM_FEE} processing fee on each unit reservation and service booking paid through Accez. Prices include VAT where it applies. Payment provider fees are separate from the ${PLATFORM_FEE}.`,
     cards: [
       {
         name: 'Property management',
@@ -34,7 +34,7 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
           'Billing, payments and owner payouts',
           'Sales and projects',
           'Team and messaging',
-          `Payments through Stripe or Tap, with processing fees separate from the ${PLATFORM_FEE}`,
+          `Payments through Stripe or Tap, with payment provider fees separate from the ${PLATFORM_FEE}`,
         ],
         addOn: {
           title: 'Optional channel manager add-on',
@@ -53,8 +53,8 @@ export const PM_PRICING_COPY: Record<Locale, PricingCopy> = {
   ar: {
     eyebrow: 'الأسعار',
     titleLead: 'الانضمام مجاني،',
-    titleAccent: `و${PLATFORM_FEE} لكل حجز`,
-    subtitle: `بلا باقات تشتريها، وبلا حدود على عدد العقارات أو الوحدات. تأخذ أكسيز رسوم منصة ${PLATFORM_FEE} على كل حجز وحدة وكل حجز خدمة يُدفع عبر أكسيز. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم معالجة المدفوعات منفصلة عن رسوم ${PLATFORM_FEE}.`,
+    titleAccent: `ورسوم معالجة ${PLATFORM_FEE}`,
+    subtitle: `بلا باقات تشتريها، وبلا حدود على عدد العقارات أو الوحدات. تأخذ أكسيز رسوم معالجة ${PLATFORM_FEE} على كل حجز وحدة وكل حجز خدمة يُدفع عبر أكسيز. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم مزوّد الدفع منفصلة عن رسوم ${PLATFORM_FEE}.`,
     cards: [
       {
         name: 'إدارة العقارات',

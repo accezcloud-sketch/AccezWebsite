@@ -35,7 +35,7 @@ export function pricingRoute(locale: Locale) {
           </div>
           <Band shade="alt"><PricingFaq locale={locale} solution={solution.key} /></Band>
           <RelatedPosts
-            about={`${solution.pageTitle.en} pricing: how much it costs, price, platform fees, add-ons and billing.`}
+            about={`${solution.pageTitle.en} pricing: how much it costs, price, processing fees, add-ons and billing.`}
             audience={solution.key as PostAudience}
             locale={locale}
           />

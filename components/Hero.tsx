@@ -21,11 +21,6 @@ const CONTENT = {
   },
 } as const
 
-/** What each door is called on the homepage (3eesh.life is named by what it is for). */
-const DOOR_NAME: Record<string, Record<Locale, string>> = {
-  '3eesh-life': { en: 'Service provider solution', ar: 'حل مقدّمي الخدمات' },
-}
-
 /** One door per solution (lib/platform/solutions.ts), equal weight. */
 function SolutionDoors({ language }: { language: Locale }) {
   return (
@@ -39,7 +34,7 @@ function SolutionDoors({ language }: { language: Locale }) {
               className="solution-door group flex h-full items-center rounded-[var(--radius-md)] px-5 py-4 text-start"
             >
               <span className="flex w-full items-center justify-between gap-3 font-semibold text-strong" style={{ fontSize: 16 }}>
-                <span className="inline-flex items-center gap-2"><SolutionLogo solution={s} height={20} />{DOOR_NAME[s.key]?.[language] ?? s.name[language]}</span>
+                <span className="inline-flex items-center gap-2"><SolutionLogo solution={s} height={20} />{s.menuName[language]}</span>
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="shrink-0 rtl:-scale-x-100 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true">
                   <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>

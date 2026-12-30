@@ -9,7 +9,7 @@ import { ar } from './ar'
 describe('contact and integration claims', () => {
   it('lists no WhatsApp integration', () => {
     const trust = readFileSync(path.resolve(import.meta.dirname, '../components/Trust.tsx'), 'utf8')
-    const items = trust.slice(trust.indexOf('const INTEGRATIONS'), trust.indexOf('interface TrustPoint'))
+    const items = trust.slice(trust.indexOf('interface IntegrationGroup'), trust.indexOf('interface TrustPoint'))
     expect(items).not.toMatch(/whatsapp/i)
     expect(items).toContain('Twilio SMS')
   })

@@ -1,7 +1,7 @@
 /**
  * 3eesh.life pricing copy, in both languages. Plain data, shared by the
  * 3eesh.life page and its pricing page. Team decision, 18 Dec 2026: free to
- * join, no monthly fee, no plans, and a platform fee on each booking a
+ * join, no monthly fee, no plans, and a processing fee on each booking a
  * customer makes through 3eesh.life, whether they pay online or at the venue
  * (pricing spec v2, 19 Dec 2026).
  */
@@ -13,8 +13,8 @@ export const PROVIDER_PRICING_COPY: Record<Locale, PricingCopy> = {
   en: {
     eyebrow: '3eesh.life pricing',
     titleLead: 'Free to join,',
-    titleAccent: `${PLATFORM_FEE} per booking`,
-    subtitle: `No monthly fee and no plans. 3eesh.life takes a ${PLATFORM_FEE} platform fee on each booking a customer makes through 3eesh.life, whether they pay online or at your venue. Prices include VAT where it applies. Payment processing fees are separate from the ${PLATFORM_FEE}.`,
+    titleAccent: `${PLATFORM_FEE} processing fee`,
+    subtitle: `No monthly fee and no plans. 3eesh.life takes a ${PLATFORM_FEE} processing fee on each booking a customer makes through 3eesh.life, whether they pay online or at your venue. Prices include VAT where it applies. Payment provider fees are separate from the ${PLATFORM_FEE}.`,
     cards: [
       {
         name: '3eesh.life',
@@ -32,7 +32,7 @@ export const PROVIDER_PRICING_COPY: Record<Locale, PricingCopy> = {
           'Promo codes, deals, gift cards and loyalty points',
           'Ratings and reviews',
           'Basic analytics',
-          `Payments through Stripe or Tap, with processing fees separate from the ${PLATFORM_FEE}`,
+          `Payments through Stripe or Tap, with payment provider fees separate from the ${PLATFORM_FEE}`,
         ],
       },
     ],
@@ -40,8 +40,8 @@ export const PROVIDER_PRICING_COPY: Record<Locale, PricingCopy> = {
   ar: {
     eyebrow: 'أسعار 3eesh.life',
     titleLead: 'الانضمام مجاني،',
-    titleAccent: `و${PLATFORM_FEE} لكل حجز`,
-    subtitle: `بلا رسوم شهرية وبلا باقات. تأخذ 3eesh.life رسوم منصة ${PLATFORM_FEE} على كل حجز يجريه العميل عبر 3eesh.life، سواء دفع عبر الإنترنت أو في مقر نشاطك. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم معالجة المدفوعات منفصلة عن رسوم ${PLATFORM_FEE}.`,
+    titleAccent: `ورسوم معالجة ${PLATFORM_FEE}`,
+    subtitle: `بلا رسوم شهرية وبلا باقات. تأخذ 3eesh.life رسوم معالجة ${PLATFORM_FEE} على كل حجز يجريه العميل عبر 3eesh.life، سواء دفع عبر الإنترنت أو في مقر نشاطك. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم مزوّد الدفع منفصلة عن رسوم ${PLATFORM_FEE}.`,
     cards: [
       {
         name: '3eesh.life',

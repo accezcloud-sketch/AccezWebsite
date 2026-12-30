@@ -10,6 +10,7 @@ import ProductShot from '@/components/product/ProductShot'
 import FeatureSteps, { type FeatureStep } from '@/components/product/FeatureSteps'
 import BookingWebsite from '@/components/solutions/BookingWebsite'
 import FAQ from '@/components/FAQ'
+import Trust from '@/components/Trust'
 import ProviderPricing from '@/components/ProviderPricing'
 import AudienceLinks from '@/components/solutions/AudienceLinks'
 import RelatedPosts from '@/components/blog/RelatedPosts'
@@ -134,10 +135,11 @@ export default function ServiceProviderPage({ locale }: { locale: Locale }) {
       ))}
 
       <Band shade="alt"><BookingWebsite solution="3eesh-life" locale={locale} /></Band>
+      <Band shade="base"><Trust locale={locale} solution="3eesh-life" /></Band>
 
-      <AudienceLinks solution="3eesh-life" locale={locale} shade="base" />
+      <AudienceLinks solution="3eesh-life" locale={locale} shade="alt" />
 
-      <Band shade="alt">
+      <Band shade="base">
         <section className="section-y" style={{ background: 'var(--section-bg, var(--bg-alt))' }}>
           <div className="max-w-5xl mx-auto px-4">
             <SectionHeader lead={t.stepsTitle} />
@@ -154,8 +156,8 @@ export default function ServiceProviderPage({ locale }: { locale: Locale }) {
         </section>
       </Band>
 
-      <Band shade="base"><ProviderPricing locale={locale} /></Band>
-      <Band shade="alt"><FAQ solution="3eesh-life" /></Band>
+      <Band shade="alt"><ProviderPricing locale={locale} /></Band>
+      <Band shade="base"><FAQ solution="3eesh-life" /></Band>
 
       <PhotoCta
         title={t.ctaTitle}

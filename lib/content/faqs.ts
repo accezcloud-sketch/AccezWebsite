@@ -47,29 +47,29 @@ export const FAQS: FaqItem[] = [
     question: 'How much does Accez property management cost?',
     questionAr: 'كم تكلفة أكسيز لإدارة العقارات؟',
     answer:
-      `Accez property management is free to join, with no plans to buy and no limits on properties or units. It takes a ${FEE} platform fee on each unit reservation and service booking paid through Accez. The optional channel manager add-on costs ${ADD_ON_EN}. Prices include VAT where it applies. The ${FEE} platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.`,
+      `Accez property management is free to join, with no plans to buy and no limits on properties or units. It takes a ${FEE} processing fee on each unit reservation and service booking paid through Accez. The optional channel manager add-on costs ${ADD_ON_EN}. Prices include VAT where it applies. The ${FEE} processing fee is separate from any payment provider fees that apply. Payment provider fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.`,
     answerAr:
-      `الانضمام إلى أكسيز لإدارة العقارات مجاني، بلا باقات تشتريها وبلا حدود على عدد العقارات أو الوحدات. وتأخذ أكسيز رسوم منصة ${FEE} على كل حجز وحدة وكل حجز خدمة يُدفع عبر أكسيز. وتكلفة إضافة مدير القنوات الاختيارية ${ADD_ON_AR}. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم المنصة ${FEE} منفصلة عن أي رسوم لمعالجة المدفوعات قد تنطبق، وتعتمد رسوم المعالجة على مزوّد الدفع (Stripe أو Tap) وطريقة الدفع واتفاقية التاجر.`,
+      `الانضمام إلى أكسيز لإدارة العقارات مجاني، بلا باقات تشتريها وبلا حدود على عدد العقارات أو الوحدات. وتأخذ أكسيز رسوم معالجة ${FEE} على كل حجز وحدة وكل حجز خدمة يُدفع عبر أكسيز. وتكلفة إضافة مدير القنوات الاختيارية ${ADD_ON_AR}. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم المعالجة ${FEE} منفصلة عن أي رسوم لمزوّد الدفع قد تنطبق، وتعتمد رسوم مزوّد الدفع على المزوّد (Stripe أو Tap) وطريقة الدفع واتفاقية التاجر.`,
   },
   {
     category: 'pricingBilling',
     solution: 'property-managers',
-    question: `How is the ${FEE} platform fee worked out on Accez property management?`,
-    questionAr: `كيف تُحتسب رسوم المنصة ${FEE} في أكسيز لإدارة العقارات؟`,
+    question: `How is the ${FEE} processing fee worked out on Accez property management?`,
+    questionAr: `كيف تُحتسب رسوم المعالجة ${FEE} في أكسيز لإدارة العقارات؟`,
     answer:
-      `It is ${FEE} of the amount paid through Accez for the unit reservation or service booking. For example, a SAR 500 booking paid online carries a SAR 5 platform fee, deducted from your payout. If you then refund SAR 200 of that booking to the customer, the fee drops to SAR 3.`,
+      `It is ${FEE} of the amount paid through Accez for the unit reservation or service booking. For example, a SAR 500 booking paid online carries a SAR 5 processing fee, deducted from your payout. If you then refund SAR 200 of that booking to the customer, the fee drops to SAR 3.`,
     answerAr:
-      `هي ${FEE} من المبلغ المدفوع عبر أكسيز لحجز الوحدة أو حجز الخدمة. مثلًا، حجز بقيمة 500 ريال مدفوع عبر الإنترنت تُحتسب عليه رسوم منصة 5 ريالات، تُقتطع من مستحقاتك. وإذا رددت بعد ذلك 200 ريال من قيمة الحجز للعميل، تنخفض الرسوم إلى 3 ريالات.`,
+      `هي ${FEE} من المبلغ المدفوع عبر أكسيز لحجز الوحدة أو حجز الخدمة. مثلًا، حجز بقيمة 500 ريال مدفوع عبر الإنترنت تُحتسب عليه رسوم معالجة 5 ريالات، تُقتطع من مستحقاتك. وإذا رددت بعد ذلك 200 ريال من قيمة الحجز للعميل، تنخفض الرسوم إلى 3 ريالات.`,
   },
   {
     category: 'pricingBilling',
     solution: 'property-managers',
-    question: 'What happens to the Accez property management platform fee on refunds, cancellations and no shows?',
-    questionAr: 'ماذا يحدث لرسوم منصة أكسيز لإدارة العقارات عند الاسترداد أو الإلغاء أو عدم الحضور؟',
+    question: 'What happens to the Accez property management processing fee on refunds, cancellations and no shows?',
+    questionAr: 'ماذا يحدث لرسوم المعالجة في أكسيز لإدارة العقارات عند الاسترداد أو الإلغاء أو عدم الحضور؟',
     answer:
-      `The platform fee follows the money you keep. If you refund a customer in full, the platform fee on that booking is reversed in full; a partial refund reduces it in proportion. A cancellation or no show where you keep nothing carries no platform fee. If you keep a deposit or a cancellation or no show charge, the fee is ${FEE} of the amount you keep. Processing fees on refunds follow the payment provider's own rules.`,
+      `The processing fee follows the money you keep. If you refund a customer in full, the processing fee on that booking is reversed in full; a partial refund reduces it in proportion. A cancellation or no show where you keep nothing carries no processing fee. If you keep a deposit or a cancellation or no show charge, the fee is ${FEE} of the amount you keep. Payment provider fees on refunds follow the payment provider's own rules.`,
     answerAr:
-      `تتبع رسوم المنصة المبلغ الذي تحتفظ به. فإذا رددت للعميل المبلغ كاملًا أُلغيت رسوم المنصة على ذلك الحجز بالكامل، والاسترداد الجزئي يخفضها بالنسبة نفسها. ولا رسوم منصة على الإلغاء أو عدم الحضور إذا لم تحتفظ بأي مبلغ. وإذا احتفظت بعربون أو برسوم إلغاء أو عدم حضور، فالرسوم ${FEE} من المبلغ الذي تحتفظ به. أما رسوم المعالجة على المبالغ المستردة فتخضع لقواعد مزوّد الدفع نفسه.`,
+      `تتبع رسوم المعالجة المبلغ الذي تحتفظ به. فإذا رددت للعميل المبلغ كاملًا أُلغيت رسوم المعالجة على ذلك الحجز بالكامل، والاسترداد الجزئي يخفضها بالنسبة نفسها. ولا رسوم معالجة على الإلغاء أو عدم الحضور إذا لم تحتفظ بأي مبلغ. وإذا احتفظت بعربون أو برسوم إلغاء أو عدم حضور، فالرسوم ${FEE} من المبلغ الذي تحتفظ به. أما رسوم مزوّد الدفع على المبالغ المستردة فتخضع لقواعد المزوّد نفسه.`,
   },
   {
     category: 'pricingBilling',
@@ -77,15 +77,15 @@ export const FAQS: FaqItem[] = [
     question: 'How much does 3eesh.life cost?',
     questionAr: 'كم تكلفة 3eesh.life؟',
     answer:
-      `3eesh.life is free to join, with no monthly fee and no plans. It takes a ${FEE} platform fee on each booking a customer makes through 3eesh.life (the marketplace or your own 3eesh.life booking page), whether they pay online or at your venue. Prices include VAT where it applies. The ${FEE} platform fee is separate from any payment processing fees that apply. Processing fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.`,
+      `3eesh.life is free to join, with no monthly fee and no plans. It takes a ${FEE} processing fee on each booking a customer makes through 3eesh.life (the marketplace or your own 3eesh.life booking page), whether they pay online or at your venue. Prices include VAT where it applies. The ${FEE} processing fee is separate from any payment provider fees that apply. Payment provider fees depend on the provider (Stripe or Tap), the payment method and the merchant agreement.`,
     answerAr:
-      `الانضمام إلى 3eesh.life مجاني، بلا رسوم شهرية وبلا باقات. وتأخذ 3eesh.life رسوم منصة ${FEE} على كل حجز يجريه العميل عبر 3eesh.life (السوق أو صفحة الحجز الخاصة بك على 3eesh.life)، سواء دفع عبر الإنترنت أو في مقر نشاطك. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم المنصة ${FEE} منفصلة عن أي رسوم لمعالجة المدفوعات قد تنطبق، وتعتمد رسوم المعالجة على مزوّد الدفع (Stripe أو Tap) وطريقة الدفع واتفاقية التاجر.`,
+      `الانضمام إلى 3eesh.life مجاني، بلا رسوم شهرية وبلا باقات. وتأخذ 3eesh.life رسوم معالجة ${FEE} على كل حجز يجريه العميل عبر 3eesh.life (السوق أو صفحة الحجز الخاصة بك على 3eesh.life)، سواء دفع عبر الإنترنت أو في مقر نشاطك. الأسعار تشمل ضريبة القيمة المضافة حيثما تنطبق. ورسوم المعالجة ${FEE} منفصلة عن أي رسوم لمزوّد الدفع قد تنطبق، وتعتمد رسوم مزوّد الدفع على المزوّد (Stripe أو Tap) وطريقة الدفع واتفاقية التاجر.`,
   },
   {
     category: 'pricingBilling',
     solution: '3eesh-life',
-    question: 'Do I pay the platform fee on bookings paid at my venue?',
-    questionAr: 'هل أدفع رسوم المنصة على الحجوزات المدفوعة في مقر نشاطي؟',
+    question: 'Do I pay the processing fee on bookings paid at my venue?',
+    questionAr: 'هل أدفع رسوم المعالجة على الحجوزات المدفوعة في مقر نشاطي؟',
     answer:
       `Yes. The ${FEE} applies to each booking a customer makes through 3eesh.life, whether they pay online or at your venue. For a booking paid at your venue, the fee is billed to you later, so you keep a card or bank account on file, or sign an agreement to be invoiced.`,
     answerAr:
@@ -94,22 +94,22 @@ export const FAQS: FaqItem[] = [
   {
     category: 'pricingBilling',
     solution: '3eesh-life',
-    question: `How is the ${FEE} platform fee worked out on 3eesh.life?`,
-    questionAr: `كيف تُحتسب رسوم المنصة ${FEE} في 3eesh.life؟`,
+    question: `How is the ${FEE} processing fee worked out on 3eesh.life?`,
+    questionAr: `كيف تُحتسب رسوم المعالجة ${FEE} في 3eesh.life؟`,
     answer:
-      `It is ${FEE} of what the customer pays for the booking. For example, a SAR 500 booking paid online carries a SAR 5 platform fee, deducted from your payout. The same SAR 500 booking paid at your venue carries the same SAR 5, billed to you later. If you then refund SAR 200 of that booking to the customer, the fee drops to SAR 3.`,
+      `It is ${FEE} of what the customer pays for the booking. For example, a SAR 500 booking paid online carries a SAR 5 processing fee, deducted from your payout. The same SAR 500 booking paid at your venue carries the same SAR 5, billed to you later. If you then refund SAR 200 of that booking to the customer, the fee drops to SAR 3.`,
     answerAr:
-      `هي ${FEE} مما يدفعه العميل مقابل الحجز. مثلًا، حجز بقيمة 500 ريال مدفوع عبر الإنترنت تُحتسب عليه رسوم منصة 5 ريالات، تُقتطع من مستحقاتك. والحجز نفسه بقيمة 500 ريال إذا دُفع في مقر نشاطك تُحتسب عليه الرسوم نفسها، 5 ريالات، تُفوتر عليك لاحقًا. وإذا رددت بعد ذلك 200 ريال من قيمة الحجز للعميل، تنخفض الرسوم إلى 3 ريالات.`,
+      `هي ${FEE} مما يدفعه العميل مقابل الحجز. مثلًا، حجز بقيمة 500 ريال مدفوع عبر الإنترنت تُحتسب عليه رسوم معالجة 5 ريالات، تُقتطع من مستحقاتك. والحجز نفسه بقيمة 500 ريال إذا دُفع في مقر نشاطك تُحتسب عليه الرسوم نفسها، 5 ريالات، تُفوتر عليك لاحقًا. وإذا رددت بعد ذلك 200 ريال من قيمة الحجز للعميل، تنخفض الرسوم إلى 3 ريالات.`,
   },
   {
     category: 'pricingBilling',
     solution: '3eesh-life',
-    question: 'What happens to the 3eesh.life platform fee on refunds, cancellations and no shows?',
-    questionAr: 'ماذا يحدث لرسوم منصة 3eesh.life عند الاسترداد أو الإلغاء أو عدم الحضور؟',
+    question: 'What happens to the 3eesh.life processing fee on refunds, cancellations and no shows?',
+    questionAr: 'ماذا يحدث لرسوم المعالجة في 3eesh.life عند الاسترداد أو الإلغاء أو عدم الحضور؟',
     answer:
-      `The platform fee follows the money you keep. If you refund a customer in full, the platform fee on that booking is reversed in full; a partial refund reduces it in proportion. A cancellation or no show where you keep nothing carries no platform fee. If you keep a deposit or a cancellation or no show charge, the fee is ${FEE} of the amount you keep. Processing fees on refunds follow the payment provider's own rules.`,
+      `The processing fee follows the money you keep. If you refund a customer in full, the processing fee on that booking is reversed in full; a partial refund reduces it in proportion. A cancellation or no show where you keep nothing carries no processing fee. If you keep a deposit or a cancellation or no show charge, the fee is ${FEE} of the amount you keep. Payment provider fees on refunds follow the payment provider's own rules.`,
     answerAr:
-      `تتبع رسوم المنصة المبلغ الذي تحتفظ به. فإذا رددت للعميل المبلغ كاملًا أُلغيت رسوم المنصة على ذلك الحجز بالكامل، والاسترداد الجزئي يخفضها بالنسبة نفسها. ولا رسوم منصة على الإلغاء أو عدم الحضور إذا لم تحتفظ بأي مبلغ. وإذا احتفظت بعربون أو برسوم إلغاء أو عدم حضور، فالرسوم ${FEE} من المبلغ الذي تحتفظ به. أما رسوم المعالجة على المبالغ المستردة فتخضع لقواعد مزوّد الدفع نفسه.`,
+      `تتبع رسوم المعالجة المبلغ الذي تحتفظ به. فإذا رددت للعميل المبلغ كاملًا أُلغيت رسوم المعالجة على ذلك الحجز بالكامل، والاسترداد الجزئي يخفضها بالنسبة نفسها. ولا رسوم معالجة على الإلغاء أو عدم الحضور إذا لم تحتفظ بأي مبلغ. وإذا احتفظت بعربون أو برسوم إلغاء أو عدم حضور، فالرسوم ${FEE} من المبلغ الذي تحتفظ به. أما رسوم مزوّد الدفع على المبالغ المستردة فتخضع لقواعد المزوّد نفسه.`,
   },
   {
     category: 'channelsIntegrations',

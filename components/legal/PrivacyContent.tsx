@@ -92,7 +92,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
         </p>
         <Only for="sp">
           <p>
-            <strong>Card or bank account on file for platform fees.</strong> To bill the platform
+            <strong>Card or bank account on file for processing fees.</strong> To bill the processing
             fee on bookings your customers pay for at the venue rather than through the platform,
             you keep a card or bank account on file. Its details are held and processed by our
             payment provider (Stripe or Tap), through which we charge these fees. We keep only the
@@ -198,7 +198,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
               ['Creating and administering your account', 'Performance of a contract with you'],
               ['Publishing your listing on the 3eesh.life marketplace so customers can find and book you', 'Performance of a contract'],
               ['Running the 3eesh.life partner portal: services, calendar, availability, staff and bookings', 'Performance of a contract'],
-              ['Processing payments, payouts, platform fees, refunds and disputes', 'Performance of a contract; legal obligation'],
+              ['Processing payments, payouts, processing fees, refunds and disputes', 'Performance of a contract; legal obligation'],
               ['Sending service messages: booking confirmations and alerts', 'Performance of a contract'],
               ['Support and troubleshooting', 'Performance of a contract; legitimate interest'],
               ['Security, fraud detection and abuse prevention', 'Legitimate interest; legal obligation'],
@@ -281,7 +281,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
           <LegalTable
             head={['Category', 'What they receive']}
             rows={[
-              ['Payment processing', 'Name, email, phone, transaction and verification data, and the card or bank account you keep on file for platform fees'],
+              ['Payment processing', 'Name, email, phone, transaction and verification data, and the card or bank account you keep on file for processing fees'],
               ['SMS messaging', 'Phone number and message content'],
               ['Email delivery', 'Recipient address and message content'],
               ['File and media storage', 'Uploaded images and documents'],

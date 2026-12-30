@@ -84,7 +84,7 @@ export function websiteSchema() {
 
 /**
  * The product, for the homepage in either language. The offers are property
- * management's (free to join with a platform fee per booking, and the
+ * management's (free to join with a processing fee per booking, and the
  * channel manager add-on; numbers from lib/content/pricing.ts), so they
  * point at that pricing page.
  */
@@ -107,8 +107,8 @@ export function softwareApplicationSchema(locale: Locale, description: string) {
         '@type': 'Offer',
         name: locale === 'ar' ? 'أكسيز لإدارة العقارات' : 'Accez property management',
         description: locale === 'ar'
-          ? `الانضمام مجاني، مع رسوم منصة ${PLATFORM_FEE} على كل حجز وحدة وكل حجز خدمة يُدفع عبر أكسيز. الأسعار شاملة ضريبة القيمة المضافة حيثما تنطبق.`
-          : `Free to join, with a ${PLATFORM_FEE} platform fee on each unit reservation and service booking paid through Accez. Prices include VAT where it applies.`,
+          ? `الانضمام مجاني، مع رسوم معالجة ${PLATFORM_FEE} على كل حجز وحدة وكل حجز خدمة يُدفع عبر أكسيز. الأسعار شاملة ضريبة القيمة المضافة حيثما تنطبق.`
+          : `Free to join, with a ${PLATFORM_FEE} processing fee on each unit reservation and service booking paid through Accez. Prices include VAT where it applies.`,
         price: 0,
         priceCurrency: 'SAR',
         availability: 'https://schema.org/InStock',
@@ -157,8 +157,8 @@ export function providerMarketplaceSchema(locale: Locale, description: string) {
     offers: {
       '@type': 'Offer',
       description: locale === 'ar'
-        ? `الانضمام مجاني، مع رسوم منصة ${PLATFORM_FEE} على كل حجز يجريه العميل عبر 3eesh.life. الأسعار شاملة ضريبة القيمة المضافة حيثما تنطبق.`
-        : `Free to join, with a ${PLATFORM_FEE} platform fee on each booking a customer makes through 3eesh.life. Prices include VAT where it applies.`,
+        ? `الانضمام مجاني، مع رسوم معالجة ${PLATFORM_FEE} على كل حجز يجريه العميل عبر 3eesh.life. الأسعار شاملة ضريبة القيمة المضافة حيثما تنطبق.`
+        : `Free to join, with a ${PLATFORM_FEE} processing fee on each booking a customer makes through 3eesh.life. Prices include VAT where it applies.`,
       price: 0,
       priceCurrency: 'SAR',
       availability: 'https://schema.org/InStock',
