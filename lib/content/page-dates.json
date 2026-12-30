@@ -7,11 +7,11 @@
   "pricing/3eesh-life": "2026-12-30",
   "pricing/property-managers": "2026-12-30",
   "privacy": "2026-12-19",
-  "privacy/3eesh-life": "2026-12-20",
-  "privacy/property-managers": "2026-12-20",
+  "privacy/3eesh-life": "2026-12-30",
+  "privacy/property-managers": "2026-12-30",
   "refund-policy": "2026-12-19",
-  "refund-policy/3eesh-life": "2026-12-22",
-  "refund-policy/property-managers": "2026-12-22",
+  "refund-policy/3eesh-life": "2026-12-30",
+  "refund-policy/property-managers": "2026-12-30",
   "resources/saudi-regulations": "2026-11-07",
   "solutions/3eesh-life": "2026-12-30",
   "solutions/property-managers": "2026-12-30",
@@ -24,6 +24,6 @@
   "solutions/property-managers/team-and-messaging": "2026-12-30",
   "support": "2026-11-05",
   "terms": "2026-12-19",
-  "terms/3eesh-life": "2026-12-22",
-  "terms/property-managers": "2026-12-22"
+  "terms/3eesh-life": "2026-12-30",
+  "terms/property-managers": "2026-12-30"
 }
