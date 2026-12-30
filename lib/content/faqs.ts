@@ -23,7 +23,7 @@ export type FaqCategory =
 
 export interface FaqItem {
   category: FaqCategory
-  /** Set when the answer is about one solution only, so that solution's pricing page shows it and the other's does not. */
+  /** Set when the answer is about one solution only: that solution's pages (homepage, solution page, pricing page) show it and the other's do not. Unset: about both, shown on /faq only. */
   solution?: 'property-managers' | '3eesh-life'
   question: string
   questionAr: string
@@ -113,6 +113,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     category: 'channelsIntegrations',
+    solution: 'property-managers',
     question: 'Which booking platforms does Accez.cloud integrate with?',
     questionAr: 'ما هي منصات الحجز التي يتكامل معها Accez.cloud؟',
     answer:
@@ -122,6 +123,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     category: 'serviceMarketplace',
+    solution: '3eesh-life',
     question: 'Who can join 3eesh.life?',
     questionAr: 'من يمكنه الانضمام إلى 3eesh.life؟',
     answer:
@@ -131,6 +133,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     category: 'serviceMarketplace',
+    solution: '3eesh-life',
     question: 'How do I register my business on 3eesh.life?',
     questionAr: 'كيف أسجل نشاطي على 3eesh.life؟',
     answer:
@@ -140,6 +143,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     category: 'serviceMarketplace',
+    solution: '3eesh-life',
     question: 'How do customers find and book me?',
     questionAr: 'كيف يجدني العملاء ويحجزون خدماتي؟',
     answer:
@@ -149,6 +153,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     category: 'securityData',
+    solution: 'property-managers',
     question: 'Is my property and tenant data secure?',
     questionAr: 'هل بيانات عقاري والمستأجرين آمنة؟',
     answer:
@@ -184,6 +189,11 @@ export function faqsInCategory(category: FaqCategory): FaqItem[] {
 /** The pricing and billing questions for one solution's pricing page: its own, plus those about both. */
 export function pricingFaqsFor(solution: string): FaqItem[] {
   return faqsInCategory('pricingBilling').filter((f) => !f.solution || f.solution === solution)
+}
+
+/** The questions shown on one solution's pages: only those about that solution. */
+export function faqsFor(solution: string): FaqItem[] {
+  return FAQS.filter((f) => f.solution === solution)
 }
 
 /** A question and its answer in one language. */

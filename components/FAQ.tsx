@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { useLanguage } from '@/contexts/LanguageContext'
 import { localeHref } from '@/lib/i18n'
-import { CATEGORY_KEYS, FAQS, type FaqCategory } from '@/lib/content/faqs'
+import { CATEGORY_KEYS, FAQS, faqsFor, type FaqCategory } from '@/lib/content/faqs'
 
 const CATEGORY_TRANSLATION_KEY: Record<FaqCategory, string> = {
   gettingStarted: 'catGettingStarted',
@@ -14,10 +14,12 @@ const CATEGORY_TRANSLATION_KEY: Record<FaqCategory, string> = {
 }
 
 /**
- * Frequently asked questions. A section (`h2`) on the homepage; the page's
- * subject (`h1`) on /faq.
+ * Frequently asked questions. The page's subject (`h1`) on /faq, with every
+ * question. A section (`h2`) elsewhere, given a solution: the homepage and the
+ * property management page show only property management questions, the
+ * 3eesh.life page only 3eesh.life questions.
  */
-export default function FAQ({ headingLevel = 'h2' }: { headingLevel?: 'h1' | 'h2' }) {
+export default function FAQ({ headingLevel = 'h2', solution }: { headingLevel?: 'h1' | 'h2'; solution?: 'property-managers' | '3eesh-life' }) {
   const Heading = headingLevel
   const { t, language, isRTL } = useLanguage()
   const tf = t.faq as Record<string, string>
@@ -25,10 +27,11 @@ export default function FAQ({ headingLevel = 'h2' }: { headingLevel?: 'h1' | 'h2
   const [activeCategory, setActiveCategory] = useState<FaqCategory | 'all'>('all')
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
+  const faqs = solution ? faqsFor(solution) : FAQS
   const filteredFaqs =
     activeCategory === 'all'
-      ? FAQS
-      : FAQS.filter((f) => f.category === activeCategory)
+      ? faqs
+      : faqs.filter((f) => f.category === activeCategory)
 
   // FAQPage structured data was removed here, for two independent reasons:
   //
@@ -46,7 +49,7 @@ export default function FAQ({ headingLevel = 'h2' }: { headingLevel?: 'h1' | 'h2
 
   const allCategories: Array<{ key: FaqCategory | 'all'; label: string }> = [
     { key: 'all', label: tf.catAll },
-    ...CATEGORY_KEYS.map((key) => ({
+    ...CATEGORY_KEYS.filter((key) => faqs.some((f) => f.category === key)).map((key) => ({
       key,
       label: tf[CATEGORY_TRANSLATION_KEY[key]],
     })),

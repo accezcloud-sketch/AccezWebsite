@@ -7,16 +7,16 @@ import { SOLUTION_SHOWCASE } from './solutionShowcase'
 
 const COPY = {
   en: {
-    eyebrow: 'Two solutions',
-    title: 'One platform, two ways to work',
-    subtitle: 'Each has its own dashboard, pricing and sign-in.',
+    eyebrow: 'Property management',
+    title: 'One system for your whole operation',
+    subtitle: 'Its own dashboard, pricing and sign-in.',
     explore: 'Explore the solution',
     pricing: 'See pricing',
   },
   ar: {
-    eyebrow: 'حلّان',
-    title: 'منصة واحدة، وطريقتان للعمل',
-    subtitle: 'لكل حل لوحة تحكم وأسعار وتسجيل دخول خاص به.',
+    eyebrow: 'إدارة العقارات',
+    title: 'نظام واحد لكل عملياتك',
+    subtitle: 'له لوحة تحكم وأسعار وتسجيل دخول خاص به.',
     explore: 'استكشف الحل',
     pricing: 'عرض الأسعار',
   },
@@ -29,9 +29,9 @@ const Check = () => (
 )
 
 /**
- * The homepage's tour of the solutions: one row per solution, a few words on
- * one side and a real screen on the other, alternating. Each row leads to the
- * solution's own page and pricing.
+ * The homepage's tour of property management (the solutions in
+ * SOLUTION_SHOWCASE): a few words on one side and a real screen on the
+ * other, leading to the solution's own page and pricing.
  */
 export default function SolutionsShowcase({ locale }: { locale: Locale }) {
   const c = COPY[locale]
@@ -45,7 +45,7 @@ export default function SolutionsShowcase({ locale }: { locale: Locale }) {
         </div>
 
         <div className="flex flex-col gap-20 lg:gap-28">
-          {PLATFORM_SOLUTIONS.map((solution, i) => {
+          {PLATFORM_SOLUTIONS.filter((s) => SOLUTION_SHOWCASE[s.key]).map((solution, i) => {
             const show = SOLUTION_SHOWCASE[solution.key]
             return (
               <article key={solution.key} className={`grid grid-cols-1 ${i % 2 ? 'lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]' : 'lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]'} gap-10 lg:gap-14 items-center`}>

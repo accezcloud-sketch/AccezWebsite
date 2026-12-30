@@ -22,8 +22,10 @@ export type SocialNetwork = 'x' | 'facebook' | 'instagram' | 'linkedin' | 'youtu
 export interface SolutionBrand {
   /** The footer's line under the logo. */
   tagline: Bilingual
-  /** The copyright holder line: the product and the company it belongs to (as the Terms say). */
+  /** The copyright holder in the footer's bottom line, e.g. "3eesh.life". */
   operator: Bilingual
+  /** The line under it naming the company the product belongs to (as the Terms say). */
+  companyInfo: Bilingual
   /** Its own accounts; a network left out falls back to the Accez account. */
   socials: Partial<Record<SocialNetwork, string>>
 }
@@ -57,6 +59,8 @@ export interface PlatformSolution {
   loginUrl: string
   /** The solution's own logo, shown small beside its name in a few places. */
   logo?: string
+  /** The logo's width divided by its height, so it is drawn at its own shape. */
+  logoAspect?: number
   /**
    * A solution with its own brand: on its pages (any address with its key in
    * it) the header shows its logo instead of the Accez mark, and the footer is
@@ -94,6 +98,8 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     pricingNote: { en: 'Free to join, 1% per booking paid through Accez', ar: 'انضمام مجاني، و1% لكل حجز مدفوع عبر أكسيز' },
     signUpUrl: PORTAL_SIGN_UP,
     loginUrl: PORTAL_LOGIN,
+    logo: '/images/accez-logo.png',
+    logoAspect: 112 / 116,
     legalAudience: 'pm',
     primaryAction: { label: { en: 'Book a demo', ar: 'اطلب عرضًا توضيحيًا' }, href: '/#contact' },
   },
@@ -122,12 +128,14 @@ export const PLATFORM_SOLUTIONS: PlatformSolution[] = [
     signUpUrl: PROVIDER_SIGN_UP,
     loginUrl: PROVIDER_LOGIN,
     logo: '/images/3eesh-logo.svg',
+    logoAspect: 862 / 487,
     brand: {
       tagline: {
         en: '3eesh.life: bookings and a marketplace listing for service businesses in Saudi Arabia.',
         ar: '3eesh.life: حجوزات وصفحة في السوق للأنشطة الخدمية في السعودية.',
       },
-      operator: { en: '3eesh.life by Cloud Valley LLC', ar: '3eesh.life من شركة كلاود فالي' },
+      operator: { en: '3eesh.life', ar: '3eesh.life' },
+      companyInfo: { en: '3eesh.life is a Cloud Valley LLC company', ar: '3eesh.life منتج تابع لشركة كلاود فالي' },
       socials: {
         x: 'https://x.com/3eeshlife',
         instagram: 'https://www.instagram.com/3eesh.life',

@@ -9,6 +9,8 @@ export interface NavLink {
   intent?: 'sign-in'
   /** A small logo shown before the label (a solution's own brand). */
   logo?: string
+  /** The logo's width divided by its height. */
+  logoAspect?: number
   /** The page being viewed: highlighted, and announced as the current page. */
   current?: boolean
 }

@@ -51,9 +51,9 @@ describe('solution pages', () => {
     for (const s of PLATFORM_SOLUTIONS) expect(SOLUTION_PRICING[s.key], s.key).toBeDefined()
   })
 
-  it('every solution has a homepage showcase', async () => {
+  it('the homepage showcases property management only', async () => {
     const { SOLUTION_SHOWCASE } = await import('@/components/home/solutionShowcase')
-    for (const s of PLATFORM_SOLUTIONS) expect(SOLUTION_SHOWCASE[s.key], s.key).toBeDefined()
+    expect(Object.keys(SOLUTION_SHOWCASE)).toEqual(['property-managers'])
   })
 })
 
@@ -102,14 +102,14 @@ describe('brandedSolutionForPath', () => {
       for (const l of ['en', 'ar'] as const) {
         expect(s.brand!.tagline[l], s.key).toBeTruthy()
         expect(s.brand!.operator[l], s.key).toBeTruthy()
-        expect(`${s.brand!.tagline[l]} ${s.brand!.operator[l]}`, s.key).not.toMatch(/[–—]| - /)
+        expect(`${s.brand!.tagline[l]} ${s.brand!.operator[l]} ${s.brand!.companyInfo[l]}`, s.key).not.toMatch(/[–—]| - /)
       }
       for (const url of Object.values(s.brand!.socials)) expect(url, s.key).toMatch(/^https:\/\//)
     }
   })
 
   // Team, 8 Dec 2026: 3eesh.life is for service businesses, never presented as
-  // for one kind of business; its footer reads "3eesh.life by Cloud Valley LLC".
+  // for one kind of business; its footer names Cloud Valley LLC the same way the Accez footer does.
   it('presents 3eesh.life for service businesses, by Cloud Valley LLC', () => {
     const s = PLATFORM_SOLUTIONS.find((x) => x.key === '3eesh-life')!
     const trades = /salon|barber|spa\b|spas|trainer|coach|wellness|fitness|beauty|صالون|حلاق|سبا|منتجع|مدرب|لياقة|تجميل/i
@@ -117,7 +117,8 @@ describe('brandedSolutionForPath', () => {
       for (const text of [s.roleSummary[l], s.summary[l], s.pageTitle[l], s.pageDescription[l], s.pricingDescription[l], s.brand!.tagline[l]]) expect(text).not.toMatch(trades)
     }
     for (const c of customerTypesOf('3eesh-life')) for (const l of ['en', 'ar'] as const) expect(`${c.name[l]} ${c.summary[l]}`).not.toMatch(trades)
-    expect(s.brand!.operator.en).toBe('3eesh.life by Cloud Valley LLC')
-    expect(s.brand!.operator.ar).toContain('كلاود فالي')
+    expect(s.brand!.operator.en).toBe('3eesh.life')
+    expect(s.brand!.companyInfo.en).toBe('3eesh.life is a Cloud Valley LLC company')
+    expect(s.brand!.companyInfo.ar).toContain('كلاود فالي')
   })
 })

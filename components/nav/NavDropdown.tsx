@@ -125,7 +125,7 @@ export default function NavDropdown({ name, label, sections, align = 'start', tr
                       className={`nav-item block rounded-xl px-3 py-2.5${link.current ? ' is-current' : ''}`}
                     >
                       <span className="flex items-center gap-2 text-sm font-semibold text-strong">
-                        {link.logo && <img src={link.logo} alt="" width={30} height={17} className="shrink-0 rounded-[3px]" style={{ height: 17, width: 30 }} />}
+                        {link.logo && <img src={link.logo} alt="" width={Math.round(17 * (link.logoAspect ?? 1))} height={17} className="shrink-0 rounded-[3px]" style={{ height: 17, width: Math.round(17 * (link.logoAspect ?? 1)) }} />}
                         {link.label}
                       </span>
                       {link.description && <span className="block text-xs mt-0.5 text-faint">{link.description}</span>}

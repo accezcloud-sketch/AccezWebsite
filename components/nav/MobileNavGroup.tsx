@@ -46,7 +46,7 @@ export default function MobileNavGroup({ name, label, sections, onNavigate }: { 
                     className={`block text-sm py-2 transition-colors hover:text-strong ${link.current ? 'text-strong font-semibold' : 'text-muted'}`}
                   >
                     <span className="inline-flex items-center gap-2">
-                      {link.logo && <img src={link.logo} alt="" width={28} height={16} className="shrink-0 rounded-[3px]" style={{ height: 16, width: 28 }} />}
+                      {link.logo && <img src={link.logo} alt="" width={Math.round(16 * (link.logoAspect ?? 1))} height={16} className="shrink-0 rounded-[3px]" style={{ height: 16, width: Math.round(16 * (link.logoAspect ?? 1)) }} />}
                       {link.label}
                     </span>
                   </a>

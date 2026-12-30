@@ -1,4 +1,3 @@
-import { TicketPercent, Award, Link2, Gift, Tag, Star, Scissors, MessageSquareText } from 'lucide-react'
 import type { Locale } from '@/lib/i18n'
 import { PROVIDER_SIGN_UP } from '@/lib/links'
 import CenteredHero from '@/components/hero/CenteredHero'
@@ -9,7 +8,8 @@ import Band from '@/components/ui/Band'
 import SectionHeader from '@/components/SectionHeader'
 import ProductShot from '@/components/product/ProductShot'
 import FeatureSteps, { type FeatureStep } from '@/components/product/FeatureSteps'
-import MoreFeatures from '@/components/product/MoreFeatures'
+import BookingWebsite from '@/components/solutions/BookingWebsite'
+import FAQ from '@/components/FAQ'
 import ProviderPricing from '@/components/ProviderPricing'
 import AudienceLinks from '@/components/solutions/AudienceLinks'
 import RelatedPosts from '@/components/blog/RelatedPosts'
@@ -50,17 +50,6 @@ const CONTENT = {
         ],
       },
     ] satisfies Area[],
-    moreLabel: 'And more',
-    more: [
-      { title: 'Promo codes', text: 'Discount codes for your clients' },
-      { title: 'Loyalty points', text: 'Points for your clients' },
-      { title: 'Booking page', text: 'Your own link that clients use to book you' },
-      { title: 'Gift cards', text: 'Offer gift cards to your clients' },
-      { title: 'Deals', text: 'Offer deals on your services' },
-      { title: 'Reviews', text: 'Ratings and reviews from your clients' },
-      { title: 'Services', text: 'Each with its own duration and price' },
-      { title: 'SMS messaging', text: 'Text your customers through Twilio' },
-    ],
     stepsTitle: 'Live in three steps',
     steps: [
       { title: 'Create your account', text: 'Open your business account on 3eesh.life' },
@@ -96,17 +85,6 @@ const CONTENT = {
         ],
       },
     ] satisfies Area[],
-    moreLabel: 'والمزيد',
-    more: [
-      { title: 'أكواد الخصم', text: 'أكواد خصم لعملائك' },
-      { title: 'نقاط الولاء', text: 'نقاط لعملائك' },
-      { title: 'صفحة الحجز', text: 'رابطك الخاص الذي يحجز منه عملاؤك' },
-      { title: 'بطاقات الهدايا', text: 'قدّم بطاقات الهدايا لعملائك' },
-      { title: 'العروض', text: 'قدّم عروضًا على خدماتك' },
-      { title: 'التقييمات', text: 'تقييمات ومراجعات من عملائك' },
-      { title: 'الخدمات', text: 'لكل خدمة مدتها وسعرها' },
-      { title: 'الرسائل النصية', text: 'راسل عملاءك عبر Twilio' },
-    ],
     stepsTitle: 'ابدأ في ثلاث خطوات',
     steps: [
       { title: 'أنشئ حسابك', text: 'افتح حساب نشاطك على 3eesh.life' },
@@ -117,8 +95,6 @@ const CONTENT = {
     ctaSubtitle: 'افتح حسابك على 3eesh.life وأضف خدماتك.',
   },
 } as const
-
-const MORE_ICONS = [TicketPercent, Award, Link2, Gift, Tag, Star, Scissors, MessageSquareText]
 
 /**
  * /solutions/3eesh-life/: 3eesh.life, shown with
@@ -157,13 +133,7 @@ export default function ServiceProviderPage({ locale }: { locale: Locale }) {
         </Band>
       ))}
 
-      <Band shade="alt">
-        <section className="section-y" style={{ background: 'var(--section-bg, var(--bg))' }}>
-          <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
-            <MoreFeatures label={t.moreLabel} items={t.more.map((x, i) => ({ ...x, icon: MORE_ICONS[i] }))} />
-          </div>
-        </section>
-      </Band>
+      <Band shade="alt"><BookingWebsite solution="3eesh-life" locale={locale} /></Band>
 
       <AudienceLinks solution="3eesh-life" locale={locale} shade="base" />
 
@@ -185,6 +155,7 @@ export default function ServiceProviderPage({ locale }: { locale: Locale }) {
       </Band>
 
       <Band shade="base"><ProviderPricing locale={locale} /></Band>
+      <Band shade="alt"><FAQ solution="3eesh-life" /></Band>
 
       <PhotoCta
         title={t.ctaTitle}

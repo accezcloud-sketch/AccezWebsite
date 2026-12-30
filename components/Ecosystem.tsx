@@ -2,10 +2,10 @@ import Image from 'next/image'
 import {
   BedDouble,
   Building2,
-  CalendarCheck,
+  Hotel,
   HardHat,
   TreePalm,
-  UserRound,
+  Wallet,
   type LucideIcon,
 } from 'lucide-react'
 import type { CSSProperties } from 'react'
@@ -19,41 +19,41 @@ interface Party {
   blurbAr: string
 }
 
-// Wording follows each customer type's own page in lib/platform/audiences.ts.
+// Property management customers only (the homepage is about property management).
+// Wording follows the customer types in lib/platform/audiences.ts.
 const PARTIES: Party[] = [
   { icon: Building2, title: 'Residential and compounds', titleAr: 'المباني السكنية والمجمعات', blurb: 'Leases and rent', blurbAr: 'العقود والإيجارات' },
   { icon: TreePalm, title: 'Vacation rentals', titleAr: 'الإيجارات قصيرة الأجل', blurb: 'Channel sync', blurbAr: 'مزامنة القنوات' },
   { icon: BedDouble, title: 'Serviced apartments', titleAr: 'الشقق المخدومة', blurb: 'Stays and add-ons', blurbAr: 'الإقامات والإضافات' },
   { icon: HardHat, title: 'Developers and sales teams', titleAr: 'المطورون وفرق المبيعات', blurb: 'Projects and sale units', blurbAr: 'المشاريع ووحدات البيع' },
-  { icon: CalendarCheck, title: 'Service businesses', titleAr: 'الأنشطة الخدمية', blurb: 'Bookings and clients', blurbAr: 'الحجوزات والعملاء' },
-  { icon: UserRound, title: 'Independent professionals', titleAr: 'المهنيون المستقلون', blurb: 'One-to-one sessions', blurbAr: 'جلسات فردية' },
+  { icon: Hotel, title: 'Hotels', titleAr: 'الفنادق', blurb: 'Room types and rates', blurbAr: 'أنواع الغرف والأسعار' },
+  { icon: Wallet, title: 'Owner portfolios', titleAr: 'محافظ الملاك', blurb: 'Statements and payouts', blurbAr: 'الكشوف ومستحقات الملاك' },
 ]
 
 const CONTENT = {
   en: {
     eyebrow: 'Who Accez is for',
-    titleLead: 'One platform,',
-    titleAccent: 'two solutions',
+    titleLead: 'One system,',
+    titleAccent: 'every kind of property',
     subtitle:
-      'Property management, and bookings for service businesses. Two separate solutions, each with its own app, pricing and sign-in.',
+      'Rentals, serviced apartments, hotels, compounds and sales, run from one property management system.',
     hub: 'Accez',
-    hubSub: 'Two solutions',
+    hubSub: 'Property management',
   },
   ar: {
     eyebrow: 'لمن أكسيز',
-    titleLead: 'منصة واحدة،',
-    titleAccent: 'وحلّان',
+    titleLead: 'نظام واحد،',
+    titleAccent: 'لكل أنواع العقارات',
     subtitle:
-      'إدارة العقارات، والحجوزات للأنشطة الخدمية. حلّان منفصلان، لكل منهما تطبيقه وأسعاره وتسجيل دخوله.',
+      'الإيجارات والشقق المخدومة والفنادق والمجمعات والمبيعات، تُدار من نظام واحد لإدارة العقارات.',
     hub: 'أكسيز',
-    hubSub: 'حلّان',
+    hubSub: 'إدارة العقارات',
   },
 } as const
 
 // Six cards evenly spaced (60 degrees apart) on one ring, starting at the top.
 // The ring turns slowly clockwise and each card turns back the same amount,
-// so the text always stays upright. There are no lines to the centre: the
-// two solutions are separate.
+// so the text always stays upright.
 const ANGLES = [-90, -30, 30, 90, 150, 210]
 
 export default function Ecosystem({ locale: language }: { locale: Locale }) {

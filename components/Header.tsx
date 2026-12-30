@@ -69,13 +69,13 @@ export default function Header() {
 
   // Solutions: one entry per solution, each opening that solution's page.
   const productSections: NavSection[] = [
-    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.name[language], href: href(s.href), logo: s.logo })) },
+    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.name[language], href: href(s.href), logo: s.logo, logoAspect: s.logoAspect })) },
   ]
 
   // Pricing: one entry per audience, straight to that solution's pricing.
   const pricingSections: NavSection[] = [
     {
-      links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.audience[language], href: href(s.pricingHref), logo: s.logo })),
+      links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.audience[language], href: href(s.pricingHref), logo: s.logo, logoAspect: s.logoAspect })),
     },
   ]
 
@@ -95,7 +95,7 @@ export default function Header() {
 
   // Sign up: each solution has its own sign-up page, so the menu names the role.
   const signInSections: NavSection[] = [
-    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.role[language], href: s.signUpUrl, external: true, logo: s.logo })) },
+    { links: PLATFORM_SOLUTIONS.map((s) => ({ label: s.role[language], href: s.signUpUrl, external: true, logo: s.logo, logoAspect: s.logoAspect })) },
   ]
 
   // Before scrolling, on a photo, the header is white text on the photo.

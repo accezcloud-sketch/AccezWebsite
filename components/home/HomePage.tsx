@@ -6,7 +6,6 @@ import FAQ from '@/components/FAQ'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
 import BlogStrip from '@/components/blog/BlogStrip'
-import PricingOverview from '@/components/pricing/PricingOverview'
 import SolutionsShowcase from '@/components/home/SolutionsShowcase'
 import Band from '@/components/ui/Band'
 import type { Locale } from '@/lib/i18n'
@@ -14,8 +13,9 @@ import type { Locale } from '@/lib/i18n'
 /**
  * The homepage, shared by / and /ar/.
  *
- * The platform first, then a short tour of each solution that leads to its own
- * page, then what all solutions share: integrations, pricing, questions.
+ * About property management only (3eesh.life has its own pages; the hero
+ * still offers a door to it): who it is for, a short tour, integrations,
+ * property management questions, the blog and the contact form.
  */
 export default function HomePage({ locale }: { locale: Locale }) {
   return (
@@ -25,10 +25,9 @@ export default function HomePage({ locale }: { locale: Locale }) {
       <Band shade="alt"><Ecosystem locale={locale} /></Band>
       <Band shade="base"><SolutionsShowcase locale={locale} /></Band>
       <Band shade="alt"><Trust locale={locale} /></Band>
-      <Band shade="base"><PricingOverview locale={locale} /></Band>
-      <Band shade="alt"><FAQ /></Band>
-      <Band shade="base"><BlogStrip locale={locale} /></Band>
-      <Band shade="alt"><Contact /></Band>
+      <Band shade="base"><FAQ solution="property-managers" /></Band>
+      <Band shade="alt"><BlogStrip locale={locale} audience="property-managers" /></Band>
+      <Band shade="base"><Contact /></Band>
       <Footer locale={locale} />
     </main>
   )

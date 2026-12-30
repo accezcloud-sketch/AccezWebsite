@@ -48,3 +48,16 @@ describe('FAQ data', () => {
     for (const f of FAQS) for (const s of [f.question, f.answer, f.questionAr, f.answerAr]) expect(s).not.toMatch(/[–—]| - /)
   })
 })
+
+describe('FAQ per solution', () => {
+  it('shows each solution only its own questions, and every question somewhere', async () => {
+    const { FAQS, faqsFor } = await import('./faqs')
+    const pm = faqsFor('property-managers')
+    const sp = faqsFor('3eesh-life')
+    expect(pm.length).toBeGreaterThan(0)
+    expect(sp.length).toBeGreaterThan(0)
+    expect(pm.map((f) => `${f.question} ${f.answer}`).join('\n')).not.toMatch(/3eesh/i)
+    for (const f of sp) expect(f.solution).toBe('3eesh-life')
+    expect(FAQS.length).toBeGreaterThanOrEqual(pm.length + sp.length)
+  })
+})

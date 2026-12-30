@@ -278,8 +278,8 @@ export const getPostsForPage = (page: PagePostsQuery): BlogPostMeta[] => default
  * Newest posts whose topic leads to the given product page. For the general
  * `modules` overview this is simply the newest posts of any topic.
  */
-export function getPostsForProduct(product: ProductPageKey, limit = 3): BlogPostMeta[] {
-  const posts = getAllPosts()
+export function getPostsForProduct(product: ProductPageKey, limit = 3, audience?: PostAudience): BlogPostMeta[] {
+  const posts = getAllPosts().filter((p) => !audience || p.audience === audience)
   const matching = product === 'modules' ? posts : posts.filter((p) => matchProductPage(p) === product)
   return matching.slice(0, limit)
 }
