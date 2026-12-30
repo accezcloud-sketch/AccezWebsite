@@ -11,7 +11,7 @@ excerptAr: "غياب العملاء يكلف الصالونات والمحلات
 date: "2026-11-12"
 author: "Accez Team"
 authorAr: "فريق أكسيز"
-coverImage: "/images/blog/how-to-reduce-no-shows-at-your-salon-or-barbershop.webp"
+coverImage: "/images/blog/how-to-reduce-no-shows-at-your-salon-or-barbershop-cover.webp"
 coverImageAlt: "Black and silver click pen beside black and silver laptop computer"
 coverImageCredit: "Photo by Steve A Johnson on Unsplash"
 coverImageCreditUrl: "https://unsplash.com/photos/black-and-silver-click-pen-beside-black-and-silver-laptop-computer-bTulpIPKxGg"
