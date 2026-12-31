@@ -54,6 +54,7 @@ export const INTEGRATION_SERVICES: IntegrationService[] = [
   { name: { en: 'iCal calendars', ar: 'تقاويم iCal' }, group: 'channels', summary: { en: 'Import a calendar by iCal link or .ics file', ar: 'استورد تقويمًا برابط iCal أو بملف .ics' }, solutions: PM },
   { name: { en: 'Stripe', ar: 'Stripe' }, group: 'payments', summary: { en: 'Take payments through Stripe', ar: 'استلم المدفوعات عبر Stripe' }, solutions: BOTH },
   { name: { en: 'Tap', ar: 'Tap' }, group: 'payments', summary: { en: 'Take payments through Tap', ar: 'استلم المدفوعات عبر Tap' }, solutions: BOTH },
+  { name: { en: 'Tabby', ar: 'Tabby' }, group: 'payments', summary: { en: 'Let customers pay in instalments with Tabby', ar: 'دع عملاءك يدفعون بالتقسيط عبر Tabby' }, solutions: BOTH },
   { name: { en: 'Google Analytics', ar: 'Google Analytics' }, group: 'analytics', summary: { en: 'Connect your own Google Analytics', ar: 'اربط حساب Google Analytics الخاص بك' }, solutions: BOTH },
   { name: { en: 'Google Tag Manager', ar: 'Google Tag Manager' }, group: 'analytics', summary: { en: 'Connect your own Google Tag Manager', ar: 'اربط Google Tag Manager الخاص بك' }, solutions: BOTH },
   { name: { en: 'Meta Pixel', ar: 'Meta Pixel' }, group: 'analytics', summary: { en: 'Connect your own Meta Pixel', ar: 'اربط Meta Pixel الخاص بك' }, solutions: BOTH },

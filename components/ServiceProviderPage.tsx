@@ -13,7 +13,6 @@ import FAQ from '@/components/FAQ'
 import AgentVideo from '@/components/product/AgentVideo'
 import Trust from '@/components/Trust'
 import ProviderPricing from '@/components/ProviderPricing'
-import AudienceLinks from '@/components/solutions/AudienceLinks'
 import RelatedPosts from '@/components/blog/RelatedPosts'
 import { solutionByKey, solutionSubject } from '@/lib/platform/solutions'
 import SolutionLogo from '@/components/ui/SolutionLogo'
@@ -52,12 +51,6 @@ const CONTENT = {
         ],
       },
     ] satisfies Area[],
-    stepsTitle: 'Live in three steps',
-    steps: [
-      { title: 'Create your account', text: 'Open your business account on 3eesh.life' },
-      { title: 'Add your services', text: 'Prices, durations, hours and team' },
-      { title: 'Take bookings', text: 'Every booking lands in your dashboard' },
-    ],
     ctaTitle: 'Ready to take bookings?',
     ctaSubtitle: 'Open your 3eesh.life account and add your services.',
   },
@@ -87,12 +80,6 @@ const CONTENT = {
         ],
       },
     ] satisfies Area[],
-    stepsTitle: 'ابدأ في ثلاث خطوات',
-    steps: [
-      { title: 'أنشئ حسابك', text: 'افتح حساب نشاطك على 3eesh.life' },
-      { title: 'أضف خدماتك', text: 'الأسعار والمدد والساعات والفريق' },
-      { title: 'استقبل الحجوزات', text: 'يصل كل حجز إلى لوحة التحكم' },
-    ],
     ctaTitle: 'مستعد لاستقبال الحجوزات؟',
     ctaSubtitle: 'افتح حسابك على 3eesh.life وأضف خدماتك.',
   },
@@ -139,25 +126,6 @@ export default function ServiceProviderPage({ locale }: { locale: Locale }) {
 
       <Band shade="base"><BookingWebsite solution="3eesh-life" locale={locale} /></Band>
       <Band shade="alt"><Trust locale={locale} solution="3eesh-life" /></Band>
-
-      <AudienceLinks solution="3eesh-life" locale={locale} shade="base" />
-
-      <Band shade="alt">
-        <section className="section-y" style={{ background: 'var(--section-bg, var(--bg-alt))' }}>
-          <div className="max-w-5xl mx-auto px-4">
-            <SectionHeader lead={t.stepsTitle} />
-            <ol className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {t.steps.map((step, i) => (
-                <li key={step.title} className="flex flex-col gap-2 md:border-s md:ps-6" style={{ borderColor: 'var(--border)' }}>
-                  <span className="text-sm font-medium tabular-nums" style={{ color: 'var(--accent-hi)' }}>{String(i + 1).padStart(2, '0')}</span>
-                  <span className="text-strong font-semibold" style={{ fontSize: 17 }}>{step.title}</span>
-                  <span className="text-muted text-[15px] leading-relaxed">{step.text}</span>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
-      </Band>
 
       <Band shade="base"><ProviderPricing locale={locale} /></Band>
       <Band shade="alt"><FAQ solution="3eesh-life" /></Band>

@@ -14,8 +14,9 @@ interface IntegrationGroup {
 type Solution = 'property-managers' | '3eesh-life'
 
 // What each solution connects to (lib/platform/integrations.ts, owner-confirmed;
-// Visa, Mastercard, Apple Pay and Google Pay are the ways customers pay through
-// Stripe or Tap, Apple Pay and Google Pay when their device supports them).
+// Visa, Mastercard, Apple Pay and Tabby are the ways customers pay through
+// Stripe or Tap, Apple Pay when their device supports it; owner-confirmed
+// 31 Dec 2026: no Google Pay, Tabby added).
 // Nothing else: no VRBO, no "400+ channels", no messaging app integration.
 // 3eesh.life has no booking channels or channel manager.
 const CARDS = [
@@ -24,7 +25,7 @@ const CARDS = [
   { name: 'Visa', brand: 'visa' as const },
   { name: 'Mastercard', brand: 'mastercard' as const },
   { name: 'Apple Pay', brand: 'applepay' as const },
-  { name: 'Google Pay', brand: 'googlepay' as const },
+  { name: 'Tabby', brand: 'tabby' as const },
 ]
 const ANALYTICS: IntegrationGroup = {
   label: 'Analytics and marketing',
@@ -40,7 +41,7 @@ const ANALYTICS: IntegrationGroup = {
 
 // Wordmarks are wide and short, and RoomCloud's cloud is small in its square,
 // so they are drawn larger to read at the same weight as the other marks.
-const MARK_SIZE: Partial<Record<BrandKey, number>> = { visa: 54, applepay: 54, googlepay: 54, roomcloud: 48 }
+const MARK_SIZE: Partial<Record<BrandKey, number>> = { visa: 54, applepay: 54, roomcloud: 48, tabby: 40 }
 
 const INTEGRATIONS: Record<Solution, IntegrationGroup[]> = {
   'property-managers': [
@@ -60,8 +61,8 @@ const INTEGRATIONS: Record<Solution, IntegrationGroup[]> = {
     {
       label: 'Payments',
       labelAr: 'المدفوعات',
-      desc: 'Guests and tenants pay online by card through Stripe or Tap, with Apple Pay and Google Pay when their device supports them.',
-      descAr: 'يدفع الضيوف والمستأجرون بالبطاقة عبر الإنترنت من خلال Stripe أو Tap، ومع Apple Pay وGoogle Pay عندما تدعمها أجهزتهم.',
+      desc: 'Guests and tenants pay online by card through Stripe or Tap, with Apple Pay when their device supports it, or in instalments with Tabby.',
+      descAr: 'يدفع الضيوف والمستأجرون بالبطاقة عبر الإنترنت من خلال Stripe أو Tap، ومع Apple Pay عندما تدعمه أجهزتهم، أو بالتقسيط عبر Tabby.',
       items: CARDS,
     },
     ANALYTICS,
@@ -77,8 +78,8 @@ const INTEGRATIONS: Record<Solution, IntegrationGroup[]> = {
     {
       label: 'Payments',
       labelAr: 'المدفوعات',
-      desc: 'Customers pay online by card through Stripe or Tap, with Apple Pay and Google Pay when their device supports them.',
-      descAr: 'يدفع العملاء بالبطاقة عبر الإنترنت من خلال Stripe أو Tap، ومع Apple Pay وGoogle Pay عندما تدعمها أجهزتهم.',
+      desc: 'Customers pay online by card through Stripe or Tap, with Apple Pay when their device supports it, or in instalments with Tabby.',
+      descAr: 'يدفع العملاء بالبطاقة عبر الإنترنت من خلال Stripe أو Tap، ومع Apple Pay عندما تدعمه أجهزتهم، أو بالتقسيط عبر Tabby.',
       items: CARDS,
     },
     ANALYTICS,
