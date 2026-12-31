@@ -106,42 +106,85 @@ const STEP_SCROLL = 0.6
  */
 function StepStory({ steps, locale, tallest }: { steps: FeatureStep[]; locale: Locale; tallest: number }) {
   const [active, setActive] = useState(0)
+  // Measured on the client: the panel's steady height (as tall as its longest
+  // step makes it), the window height and the navbar height. Until then the
+  // story falls back to a full-screen panel.
+  const [box, setBox] = useState<{ panel: number; vh: number; nav: number } | null>(null)
+  const boxRef = useRef<{ panel: number; vh: number; nav: number } | null>(null)
   const outer = useRef<HTMLDivElement>(null)
+  const panel = useRef<HTMLDivElement>(null)
   const l = STORY_LABELS[locale]
   const n = steps.length
 
+  // Where the panel pins: centred in the space under the navbar, never under it.
+  const pinTop = (b: { panel: number; vh: number; nav: number }) => Math.max(b.nav + 12, b.nav + (b.vh - b.nav - b.panel) / 2)
+
   useEffect(() => {
     const el = outer.current
-    if (!el) return
+    const p = panel.current
+    if (!el || !p) return
+    const root = document.documentElement
+    const navPx = () => {
+      const v = getComputedStyle(root).getPropertyValue('--nav-h').trim()
+      return v.endsWith('rem') ? parseFloat(v) * parseFloat(getComputedStyle(root).fontSize) : parseFloat(v) || 64
+    }
+    // The open step's text grows while the previous one shrinks, so the
+    // panel's own height wobbles; its steady height counts the longest text.
+    const measure = () => {
+      const slots = Array.from(p.querySelectorAll<HTMLElement>('[data-step-text]'))
+      const open = slots.reduce((sum, s) => sum + s.offsetHeight, 0)
+      const longest = Math.max(0, ...slots.map((s) => (s.firstElementChild as HTMLElement | null)?.scrollHeight ?? 0))
+      const steady = Math.ceil(p.offsetHeight - open + longest)
+      const next = { panel: steady, vh: window.innerHeight, nav: navPx() }
+      const old = boxRef.current
+      if (old && old.panel === next.panel && old.vh === next.vh && old.nav === next.nav) return
+      boxRef.current = next
+      setBox(next)
+    }
     let frame = 0
     const update = () => {
       frame = 0
-      const travel = window.innerHeight * STEP_SCROLL * n
-      const progress = -el.getBoundingClientRect().top / travel
+      const b = boxRef.current ?? { panel: p.offsetHeight, vh: window.innerHeight, nav: navPx() }
+      const travel = b.vh * STEP_SCROLL * n
+      const progress = (pinTop(b) - el.getBoundingClientRect().top) / travel
       setActive(Math.min(n - 1, Math.max(0, Math.floor(progress * n))))
     }
     const onScroll = () => { if (!frame) frame = requestAnimationFrame(update) }
+    const onResize = () => { measure(); onScroll() }
+    measure()
     update()
+    const ro = new ResizeObserver(measure)
+    ro.observe(p)
     window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', onScroll)
+    window.addEventListener('resize', onResize)
     return () => {
+      ro.disconnect()
       window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', onScroll)
+      window.removeEventListener('resize', onResize)
       if (frame) cancelAnimationFrame(frame)
     }
   }, [n])
 
   const goTo = (i: number) => {
     const el = outer.current
-    if (!el) return
+    if (!el || !box) return
     const top = el.getBoundingClientRect().top + window.scrollY
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    window.scrollTo({ top: top + window.innerHeight * STEP_SCROLL * (i + 0.5), behavior: reduce ? 'auto' : 'smooth' })
+    window.scrollTo({ top: top - pinTop(box) + box.vh * STEP_SCROLL * (i + 0.5), behavior: reduce ? 'auto' : 'smooth' })
   }
 
+  // The outer box is the panel plus STEP_SCROLL screens per step, so the
+  // panel starts right under the section title and the next section follows
+  // right after the last step: no empty screen before or after.
+  const outerHeight = box ? `${box.panel + box.vh * STEP_SCROLL * n}px` : `calc(100svh - var(--nav-h) + ${n * STEP_SCROLL * 100}svh)`
+
   return (
-    <div ref={outer} className="lg:hidden relative" style={{ height: `calc(100svh - var(--nav-h) + ${n * STEP_SCROLL * 100}svh)` }}>
-      <div className="sticky flex flex-col justify-center py-5" style={{ top: 'var(--nav-h)', height: 'calc(100svh - var(--nav-h))' }}>
+    <div ref={outer} className="lg:hidden relative" style={{ height: outerHeight }}>
+      <div
+        className="sticky"
+        style={{ top: box ? `${pinTop(box)}px` : 'var(--nav-h)', minHeight: box ? `${box.panel}px` : undefined }}
+      >
+      <div ref={panel}>
         <div className="product-shot relative w-full sm:max-w-[640px] sm:mx-auto" style={{ aspectRatio: `1440 / ${tallest}` }}>
           {steps.map((s, i) => (
             <div
@@ -154,9 +197,8 @@ function StepStory({ steps, locale, tallest }: { steps: FeatureStep[]; locale: L
           ))}
         </div>
 
-        {/* Every step listed under the screen, the current one open: the panel
-            is full height while pinned, so the list fills it with the words
-            for each screen. Tapping a step scrolls to it. */}
+        {/* Every step listed under the screen, the current one open, so the
+            words for each screen sit right below it. Tapping a step scrolls to it. */}
         <ol className="mt-6 w-full sm:max-w-[640px] sm:mx-auto" aria-live="polite">
           {steps.map((s, i) => {
             const on = i === active
@@ -170,10 +212,8 @@ function StepStory({ steps, locale, tallest }: { steps: FeatureStep[]; locale: L
                   className={`feature-step w-full text-start py-3 ps-4 pe-2 ${on ? 'is-active' : ''}`}
                 >
                   <span className="block font-semibold leading-snug" style={{ fontSize: 'clamp(16px, 4.2vw, 19px)' }}>{s.title}</span>
-                  <span className={`grid transition-[grid-template-rows] duration-300 motion-reduce:transition-none ${on ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
-                    <span className="overflow-hidden">
-                      <span className="block pt-1 text-sm sm:text-[15px] leading-relaxed">{s.text}</span>
-                    </span>
+                  <span data-step-text className={`grid overflow-hidden transition-[grid-template-rows] duration-300 motion-reduce:transition-none ${on ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
+                    <span className="block min-h-0 pt-1 text-sm sm:text-[15px] leading-relaxed">{s.text}</span>
                   </span>
                 </button>
               </li>
@@ -181,8 +221,10 @@ function StepStory({ steps, locale, tallest }: { steps: FeatureStep[]; locale: L
           })}
         </ol>
 
-        <p className="mt-4 text-center text-xs text-faint" style={{ visibility: active < n - 1 ? 'visible' : 'hidden' }}>{l.hint}</p>
+        <p className="mt-3 text-center text-xs text-faint" style={{ visibility: active < n - 1 ? 'visible' : 'hidden' }}>{l.hint}</p>
+      </div>
       </div>
     </div>
   )
 }
+
