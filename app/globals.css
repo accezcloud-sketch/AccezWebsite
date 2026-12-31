@@ -38,6 +38,13 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
 
+  /* Integration logo tiles: on the section's own colour in dark mode, with
+     very dark brand marks drawn light so they stay visible. */
+  --brand-tile-bg:     var(--surface-hi);
+  --brand-tile-border: var(--border);
+  --brand-tile-shadow: none;
+  --brand-ink:         var(--text-strong);
+
   /* Canvas and surfaces */
   --bg:          #09131C;
   --bg-alt:      #0F1F2B;
@@ -101,6 +108,11 @@
    text so it stays readable. */
 :root[data-theme="light"] {
   color-scheme: light;
+
+  --brand-tile-bg:     #FFFFFF;
+  --brand-tile-border: rgba(15, 23, 42, 0.08);
+  --brand-tile-shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 4px 12px rgba(15, 23, 42, 0.05);
+  --brand-ink:         initial; /* invalid on purpose: marks keep their own colour */
 
   --bg:          #F6F8FB;
   --bg-alt:      #EEF2F7;
@@ -677,3 +689,7 @@ html { scroll-padding-top: calc(var(--nav-h) + 16px); }
   body:has(.lang-offer) .consent-banner { bottom: 104px; }
 }
 
+/* Content that exists in one theme only (e.g. a logo drawn for a dark or a light background). */
+.only-light { display: none; }
+:root[data-theme="light"] .only-light { display: block; }
+:root[data-theme="light"] .only-dark { display: none; }

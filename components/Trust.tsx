@@ -38,8 +38,9 @@ const ANALYTICS: IntegrationGroup = {
   ],
 }
 
-// Wordmarks are wide and short, so they are drawn larger to read at the same weight.
-const WIDE_MARKS = new Set<BrandKey>(['visa', 'applepay', 'googlepay'])
+// Wordmarks are wide and short, and RoomCloud's cloud is small in its square,
+// so they are drawn larger to read at the same weight as the other marks.
+const MARK_SIZE: Partial<Record<BrandKey, number>> = { visa: 54, applepay: 54, googlepay: 54, roomcloud: 48 }
 
 const INTEGRATIONS: Record<Solution, IntegrationGroup[]> = {
   'property-managers': [
@@ -208,10 +209,10 @@ export default function Trust({ locale: language, solution = 'property-managers'
                       <li key={item.name} className="flex w-[68px] sm:w-[84px] flex-col items-center gap-2 text-center">
                         <span
                           className="flex h-[68px] w-[68px] sm:h-[84px] sm:w-[84px] items-center justify-center rounded-2xl"
-                          style={{ background: '#ffffff', border: '1px solid rgba(15, 23, 42, 0.08)', boxShadow: '0 1px 2px rgba(15, 23, 42, 0.06), 0 4px 12px rgba(15, 23, 42, 0.05)' }}
+                          style={{ background: 'var(--brand-tile-bg)', border: '1px solid var(--brand-tile-border)', boxShadow: 'var(--brand-tile-shadow)' }}
                           title={item.name}
                         >
-                          <BrandIcon brand={item.brand} size={WIDE_MARKS.has(item.brand) ? 54 : 36} />
+                          <BrandIcon brand={item.brand} size={MARK_SIZE[item.brand] ?? 36} />
                         </span>
                         <span className="text-[11px] sm:text-xs font-medium leading-tight text-soft">{item.name}</span>
                       </li>
