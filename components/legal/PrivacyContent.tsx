@@ -1,7 +1,7 @@
 import LegalLayout, { LegalCallout, LegalTable, legalDocumentParts } from '@/components/LegalLayout'
 import { PRIVACY_SECTIONS, type AudienceView } from '@/lib/legal/audience'
 
-const LAST_UPDATED = '20 December 2026'
+const LAST_UPDATED = '31 December 2026'
 const EFFECTIVE = '25 August 2026'
 
 export default function PrivacyContent({ audience }: { audience: AudienceView }) {
@@ -23,7 +23,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
         <p>
           We collect what we need to run the platform.
           We do not sell personal data. Card details never reach our servers. Our payment
-          provider (Stripe or Tap) handles them. Much of the data in the platform belongs to the business that uploaded it, not to
+          provider (Stripe or Tap) handles them, or Tabby when a customer chooses to pay in instalments. Much of the data in the platform belongs to the business that uploaded it, not to
           us, and in those cases you should contact that business first. You can reach us any time
           at <a href="/support/">our support form</a>.
         </p>
@@ -99,10 +99,16 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
             provider&apos;s reference to it, never a card number.
           </p>
         </Only>
+        <p>
+          <strong>Paying in instalments with Tabby.</strong> When a customer chooses to pay in
+          instalments, the payment is completed with Tabby. Tabby receives the customer&apos;s name,
+          email, phone number and the order details, and handles that payment and the instalments
+          under its own terms and privacy policy.
+        </p>
         <LegalCallout title="We never see or store card numbers">
           <p>
-            Card details are entered into fields hosted by our payment provider (Stripe or Tap) and
-            go straight to it. Card
+            Card details are entered into fields hosted by our payment provider (Stripe or Tap), or by
+            Tabby for instalment payments, and go straight to it. Card
             numbers, expiry dates and security codes do not pass through or rest on {brand} servers.
           </p>
         </LegalCallout>
@@ -265,6 +271,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
             head={['Category', 'What they receive']}
             rows={[
               ['Payment processing', 'Name, email, phone, transaction and verification data'],
+              ['Instalment payments (Tabby)', 'Name, email, phone and order details of customers who choose to pay in instalments'],
               ['SMS messaging', 'Phone number and message content'],
               ['Email delivery', 'Recipient address and message content'],
               ['File and media storage', 'Uploaded images and documents'],
@@ -282,6 +289,7 @@ export default function PrivacyContent({ audience }: { audience: AudienceView })
             head={['Category', 'What they receive']}
             rows={[
               ['Payment processing', 'Name, email, phone, transaction and verification data, and the card or bank account you keep on file for processing fees'],
+              ['Instalment payments (Tabby)', 'Name, email, phone and order details of customers who choose to pay in instalments'],
               ['SMS messaging', 'Phone number and message content'],
               ['Email delivery', 'Recipient address and message content'],
               ['File and media storage', 'Uploaded images and documents'],
