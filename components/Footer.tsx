@@ -208,7 +208,7 @@ export default function Footer({ locale, solution }: { locale: Locale; solution?
                         className="text-faint text-sm transition-colors duration-150 hover:text-soft inline-flex items-center gap-1 group min-h-10 lg:min-h-0"
                       >
                         <span
-                          className="opacity-0 group-hover:opacity-100 transition-opacity text-accent-hi -ms-3 group-hover:ms-0 duration-200"
+                          className="inline-block w-2 opacity-0 group-hover:opacity-100 transition-opacity text-accent-hi -ms-3 group-hover:ms-0 duration-200"
                           aria-hidden="true"
                         >
                           ›

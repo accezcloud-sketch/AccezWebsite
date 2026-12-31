@@ -25,7 +25,7 @@ export default function MoreFeatures({ items, label }: { items: MoreFeature[]; l
           return (
             <li key={title} className="flex flex-col gap-2 lg:border-s lg:ps-6" style={{ borderColor: 'var(--border)' }}>
               {href ? (
-                <Link href={href} prefetch={false} className="flex items-center gap-2.5 font-semibold text-strong underline-offset-4 hover:underline">{heading}</Link>
+                <Link href={href} prefetch={false} className="flex items-center gap-2.5 min-h-10 lg:min-h-0 font-semibold text-strong underline-offset-4 hover:underline">{heading}</Link>
               ) : (
                 <span className="flex items-center gap-2.5 font-semibold text-strong">{heading}</span>
               )}

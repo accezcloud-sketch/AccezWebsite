@@ -152,7 +152,7 @@ export default function Ecosystem({ locale: language }: { locale: Locale }) {
           >
             <Image src="/images/accez-logo.png" alt="Accez" width={112} height={116} className="rounded-lg mb-1.5 w-7 md:w-9 h-auto" />
             <span className="hero-display text-strong text-sm md:text-lg leading-none">{t.hub}</span>
-            <span className="text-[10px] md:text-[11px] mt-1 leading-tight" style={{ color: 'var(--text-faint)' }}>
+            <span className="text-[11px] mt-1 leading-tight" style={{ color: 'var(--text-faint)' }}>
               {t.hubSub}
             </span>
           </div>
@@ -171,7 +171,7 @@ export default function Ecosystem({ locale: language }: { locale: Locale }) {
                         <Icon size={17} color="var(--accent-hi)" strokeWidth={1.75} />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-strong font-semibold leading-tight text-[11px] md:text-[13px] md:line-clamp-2">
+                        <p className="text-strong font-semibold leading-tight text-xs md:text-[13px] md:line-clamp-2">
                           {language === 'ar' ? party.titleAr : party.title}
                         </p>
                         <p className="hidden md:block leading-tight mt-0.5 truncate" style={{ fontSize: 11.5, color: 'var(--text-faint)' }}>
