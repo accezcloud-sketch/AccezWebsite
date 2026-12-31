@@ -199,13 +199,13 @@ export default function Footer({ locale, solution }: { locale: Locale; solution?
                 >
                   {heading}
                 </h4>
-                <ul className="flex flex-col gap-2.5">
+                <ul className="flex flex-col lg:gap-2.5">
                   {links.map(({ label, href, external }) => (
                     <li key={`${heading}-${label}`}>
                       <a
                         href={external ? href : localeHref(href, language)}
                         {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                        className="text-faint text-sm transition-colors duration-150 hover:text-soft inline-flex items-center gap-1 group"
+                        className="text-faint text-sm transition-colors duration-150 hover:text-soft inline-flex items-center gap-1 group min-h-10 lg:min-h-0"
                       >
                         <span
                           className="opacity-0 group-hover:opacity-100 transition-opacity text-accent-hi -ms-3 group-hover:ms-0 duration-200"

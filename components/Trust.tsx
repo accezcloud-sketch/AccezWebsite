@@ -214,7 +214,7 @@ export default function Trust({ locale: language, solution = 'property-managers'
                         >
                           <BrandIcon brand={item.brand} size={MARK_SIZE[item.brand] ?? 36} />
                         </span>
-                        <span className="text-[11px] sm:text-xs font-medium leading-tight text-soft">{item.name}</span>
+                        <span className="text-xs font-medium leading-tight text-soft">{item.name}</span>
                       </li>
                     ))}
                   </ul>

@@ -8,7 +8,7 @@ export default function CookieSettingsButton({ label }: { label: string }) {
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event(CONSENT_OPEN_EVENT))}
-      className="transition-colors duration-150 hover:text-muted underline-offset-2 hover:underline"
+      className="inline-flex items-center min-h-10 transition-colors duration-150 hover:text-muted underline-offset-2 hover:underline"
     >
       {label}
     </button>

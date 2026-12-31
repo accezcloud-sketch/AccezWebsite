@@ -41,7 +41,7 @@ export default function PostStrip({ id, heading, posts, locale }: PostStripProps
             <h2 id={id} className="hero-display text-2xl text-strong">
               {heading}
             </h2>
-            <Link href={localeHref('/blog', locale)} prefetch={false} className="text-sm font-medium" style={{ color: 'var(--accent-hi)' }}>
+            <Link href={localeHref('/blog', locale)} prefetch={false} className="inline-flex items-center min-h-11 shrink-0 text-sm font-medium" style={{ color: 'var(--accent-hi)' }}>
               {t.viewAll}
             </Link>
           </div>

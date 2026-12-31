@@ -12,7 +12,7 @@ export default function FooterLanguageSwitch({ language }: { language: Locale })
       <Globe size={14} strokeWidth={1.5} className="text-faint" aria-hidden="true" />
       <button
         onClick={() => setLanguage('en')}
-        className={`transition-colors duration-150 ${
+        className={`inline-flex items-center min-h-10 px-1 transition-colors duration-150 ${
           language === 'en' ? 'text-soft' : 'hover:text-muted'
         }`}
       >
@@ -21,7 +21,7 @@ export default function FooterLanguageSwitch({ language }: { language: Locale })
       <span className="text-faint">·</span>
       <button
         onClick={() => setLanguage('ar')}
-        className={`transition-colors duration-150 ${
+        className={`inline-flex items-center min-h-10 px-1 transition-colors duration-150 ${
           language === 'ar' ? 'text-soft' : 'hover:text-muted'
         }`}
         dir="rtl"

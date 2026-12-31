@@ -73,7 +73,7 @@ export default function SolutionsShowcase({ locale }: { locale: Locale }) {
                         <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                     </Link>
-                    <Link href={localeHref(solution.pricingHref, locale)} prefetch={false} className="font-semibold text-soft hover:text-strong underline underline-offset-4 decoration-1" style={{ fontSize: 15 }}>
+                    <Link href={localeHref(solution.pricingHref, locale)} prefetch={false} className="inline-flex items-center min-h-11 font-semibold text-soft hover:text-strong underline underline-offset-4 decoration-1" style={{ fontSize: 15 }}>
                       {c.pricing}
                     </Link>
                   </div>

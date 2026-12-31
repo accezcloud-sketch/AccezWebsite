@@ -24,7 +24,7 @@ export default function Breadcrumbs({ items, locale, className = '' }: { items: 
               </span>
             )}
             {item.href ? (
-              <Link href={localeHref(item.href, locale)} prefetch={false} className="hover:underline">
+              <Link href={localeHref(item.href, locale)} prefetch={false} className="inline-flex items-center min-h-8 hover:underline">
                 {item.label}
               </Link>
             ) : (
