@@ -610,6 +610,7 @@ html { scroll-padding-top: calc(var(--nav-h) + 16px); }
 /* One step: a rule on the reading-start side that is solid when chosen. */
 .feature-step { border-inline-start: 2px solid var(--border); color: var(--text-faint); transition: color .2s ease, border-color .2s ease; }
 .feature-step + .feature-step { border-top: 1px solid var(--border); }
+.feature-steps-side > li + li > .feature-step { border-top: 1px solid var(--border); }
 .feature-step:hover { color: var(--text-muted); }
 .feature-step.is-active { border-inline-start-color: var(--text-strong); color: var(--text-muted); }
 .feature-step.is-active > span:first-child { color: var(--text-strong); }
@@ -693,3 +694,9 @@ html { scroll-padding-top: calc(var(--nav-h) + 16px); }
 .only-light { display: none; }
 :root[data-theme="light"] .only-light { display: block; }
 :root[data-theme="light"] .only-dark { display: none; }
+
+/* The assistant video plays like a moving picture: never show the browser's
+   own play button over it (iOS shows one when autoplay is held back). */
+.agent-video::-webkit-media-controls,
+.agent-video::-webkit-media-controls-start-playback-button,
+.agent-video::-webkit-media-controls-overlay-play-button { display: none !important; -webkit-appearance: none; }

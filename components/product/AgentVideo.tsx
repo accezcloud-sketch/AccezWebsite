@@ -26,14 +26,14 @@ const COPY: Record<Agent, Record<Locale, Copy>> = {
       lead: 'Ask. Check.',
       accent: 'Confirm.',
       subtitle: 'Just type what you need, from repairs to weekend prices. Accez Agent prepares the change, and nothing changes until you confirm.',
-      label: 'Accez Agent: a 30 second video',
+      label: 'Accez Agent in action',
     },
     ar: {
       eyebrow: 'الآن كلها في محادثة واحدة',
       lead: 'اسأل. راجع.',
       accent: 'أكّد.',
       subtitle: 'اكتب ما تحتاجه، من الصيانة إلى أسعار نهاية الأسبوع. يجهّز لك مساعد أكسيز التغيير، ولا يتغير شيء قبل أن تؤكّد.',
-      label: 'مساعد أكسيز: فيديو مدته 30 ثانية',
+      label: 'مساعد أكسيز أثناء العمل',
     },
   },
   eesh: {
@@ -42,23 +42,24 @@ const COPY: Record<Agent, Record<Locale, Copy>> = {
       lead: 'Ask. Check.',
       accent: 'Confirm.',
       subtitle: 'Just type what you need, from one booking to your next offer. The assistant prepares the change, and nothing changes until you confirm.',
-      label: '3eesh.life assistant: a 30 second video',
+      label: 'The 3eesh.life assistant in action',
     },
     ar: {
       eyebrow: 'الآن كلها في محادثة واحدة',
       lead: 'اسأل. راجع.',
       accent: 'أكّد.',
       subtitle: 'اكتب ما تحتاجه، من حجز واحد إلى عرضك القادم. يجهّز لك المساعد التغيير، ولا يتغير شيء قبل أن تؤكّد.',
-      label: 'مساعد 3eesh.life: فيديو مدته 30 ثانية',
+      label: 'مساعد 3eesh.life أثناء العمل',
     },
   },
 }
 
 /**
- * A section with the assistant video in the visitor's language. It plays
- * muted while it is on screen and pauses when scrolled away (not at all for
- * visitors who ask for reduced motion); the controls let anyone play, pause
- * or turn the sound on. Nothing is downloaded until it is near the screen.
+ * A section with the assistant video in the visitor's language, shown like a
+ * moving picture: no controls, no time bar, no sound. It plays muted on a
+ * loop while it is on screen and pauses when scrolled away; visitors who ask
+ * for reduced motion see its still frame instead. Nothing is downloaded
+ * until it is near the screen.
  */
 export default function AgentVideo({ agent, locale }: { agent: Agent; locale: Locale }) {
   const c = COPY[agent][locale]
@@ -88,13 +89,17 @@ export default function AgentVideo({ agent, locale }: { agent: Agent; locale: Lo
           <video
             ref={ref}
             key={base}
-            className="block w-full h-full object-cover"
+            className="agent-video block w-full h-full object-cover pointer-events-none"
             poster={`${base}.webp`}
             muted
             loop
             playsInline
-            controls
+            disablePictureInPicture
+            disableRemotePlayback
+            controlsList="nodownload nofullscreen noremoteplayback"
             preload="none"
+            tabIndex={-1}
+            onContextMenu={(e) => e.preventDefault()}
             aria-label={c.label}
           >
             <source src={`${base}.mp4`} type="video/mp4" />
