@@ -1,4 +1,3 @@
-import { FileSignature, Wallet, FolderKanban, HandCoins, MessageSquareText, Inbox, UsersRound, Wrench } from 'lucide-react'
 import Band from '@/components/ui/Band'
 import CenteredHero from '@/components/hero/CenteredHero'
 import HeroActions from '@/components/hero/HeroActions'
@@ -7,12 +6,10 @@ import { RIYADH_CENTRE } from '@/components/hero/photos'
 import SectionHeader from '@/components/SectionHeader'
 import ProductShot from '@/components/product/ProductShot'
 import FeatureSteps, { type FeatureStep } from '@/components/product/FeatureSteps'
-import MoreFeatures from '@/components/product/MoreFeatures'
 import Pricing from '@/components/Pricing'
 import RelatedPosts from '@/components/blog/RelatedPosts'
 import { solutionByKey, solutionSubject } from '@/lib/platform/solutions'
 import { MODULES_COPY } from '@/lib/content/modulesCopy'
-import { subpageBySlug, subpageHref } from '@/lib/platform/subpages'
 import ModuleLinks from './ModuleLinks'
 import AudienceLinks from './AudienceLinks'
 import BookingWebsite from './BookingWebsite'
@@ -62,17 +59,6 @@ const COPY = {
         ],
       },
     ] satisfies Area[],
-    moreLabel: 'And more',
-    more: [
-      { title: 'Leases', text: 'Long-term contracts with your tenants' },
-      { title: 'Rent payments', text: 'See what is paid and what is due' },
-      { title: 'Projects', text: 'Group sale units by development' },
-      { title: 'Owners and payouts', text: 'Statements and payouts for each owner' },
-      { title: 'SMS messaging', text: 'Text guests and tenants' },
-      { title: 'One inbox', text: 'Every conversation in one place' },
-      { title: 'Staff and roles', text: 'Give each person the access they need' },
-      { title: 'Work orders', text: 'Track maintenance from request to done' },
-    ],
   },
   ar: {
     title: 'أدر كل عقار',
@@ -106,24 +92,8 @@ const COPY = {
         ],
       },
     ] satisfies Area[],
-    moreLabel: 'والمزيد',
-    more: [
-      { title: 'عقود الإيجار', text: 'عقود طويلة الأمد مع مستأجريك' },
-      { title: 'دفعات الإيجار', text: 'اعرف ما دُفع وما هو مستحق' },
-      { title: 'المشاريع', text: 'جمّع وحدات البيع حسب المشروع' },
-      { title: 'الملاك والمدفوعات', text: 'كشوف ومدفوعات لكل مالك' },
-      { title: 'الرسائل النصية', text: 'راسل النزلاء والمستأجرين' },
-      { title: 'صندوق وارد واحد', text: 'كل المحادثات في مكان واحد' },
-      { title: 'الموظفون والأدوار', text: 'امنح كل شخص الصلاحية التي يحتاجها' },
-      { title: 'أوامر العمل', text: 'تابع الصيانة من الطلب حتى الإنجاز' },
-    ],
   },
 } as const
-
-const MORE_ICONS = [FileSignature, Wallet, FolderKanban, HandCoins, MessageSquareText, Inbox, UsersRound, Wrench]
-/** The module page that covers each of the "And more" items (lib/platform/modules.ts). */
-const MORE_MODULES = ['leases-and-rent', 'leases-and-rent', 'sales-and-projects', 'billing-and-payments', 'team-and-messaging', 'team-and-messaging', 'team-and-messaging', 'maintenance-work-orders']
-const moduleHref = (slug: string, locale: Locale) => localeHref(subpageHref(subpageBySlug('property-managers', slug)!), locale)
 
 /** Closing call to action, over the page's photo. */
 function ClosingCta({ locale }: { locale: Locale }) {
@@ -145,7 +115,7 @@ function ClosingCta({ locale }: { locale: Locale }) {
 
 /**
  * /solutions/property-managers/: the property management solution, shown
- * with real screens. Each area is a few steps; choosing one shows its screen.
+ * with real screens. Each area is a few steps told as a scroll story.
  */
 export default function PropertyManagementPage({ locale }: { locale: Locale }) {
   const c = COPY[locale]
@@ -182,17 +152,10 @@ export default function PropertyManagementPage({ locale }: { locale: Locale }) {
         </Band>
       ))}
 
-      <Band shade="alt">
-        <section className="section-y" style={{ background: 'var(--section-bg, var(--bg))' }}>
-          <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
-            <MoreFeatures label={c.moreLabel} items={c.more.map((x, i) => ({ ...x, icon: MORE_ICONS[i], href: moduleHref(MORE_MODULES[i], locale) }))} />
-          </div>
-        </section>
-      </Band>
-      <Band shade="base"><BookingWebsite solution="property-managers" locale={locale} /></Band>
-      <AudienceLinks solution="property-managers" locale={locale} shade="alt" />
-      <Band shade="base"><Pricing locale={locale} /></Band>
-      <Band shade="alt"><FAQ solution="property-managers" /></Band>
+      <Band shade="alt"><BookingWebsite solution="property-managers" locale={locale} /></Band>
+      <AudienceLinks solution="property-managers" locale={locale} shade="base" />
+      <Band shade="alt"><Pricing locale={locale} /></Band>
+      <Band shade="base"><FAQ solution="property-managers" /></Band>
       <ClosingCta locale={locale} />
       <RelatedPosts about={solutionSubject(solutionByKey('property-managers')!)} audience="property-managers" locale={locale} />
     </>
