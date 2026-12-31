@@ -20,9 +20,9 @@ export interface FeatureStep {
  *
  * Below the large breakpoint (phones and tablets) the same steps are a
  * scroll story instead (StepStory): the block stays pinned under the navbar
- * while the visitor scrolls, the step's title and text sit on top, its screen
- * below, and each stretch of scrolling moves to the next step. A progress bar
- * shows where you are; tapping a segment jumps to that step.
+ * while the visitor scrolls, the screen on top and every step listed below it
+ * with the current one open, and each stretch of scrolling moves to the next
+ * step. Tapping a step jumps to it.
  */
 export default function FeatureSteps({ id, steps, locale, flip = false }: {
   /** Stable name for this block (ids are derived from it, identical on server and client). */
@@ -100,7 +100,7 @@ const STEP_SCROLL = 0.6
 
 /**
  * Phones and tablets: the block pins under the navbar and scrolling moves
- * through the steps, title and text on top and the screen below. The outer
+ * through the steps: the screen on top, the list of steps below it. The outer
  * box is as tall as the pinned panel plus STEP_SCROLL screens per step, so
  * the page keeps its normal scroll and nothing is hijacked.
  */
@@ -141,36 +141,8 @@ function StepStory({ steps, locale, tallest }: { steps: FeatureStep[]; locale: L
 
   return (
     <div ref={outer} className="lg:hidden relative" style={{ height: `calc(100svh - var(--nav-h) + ${n * STEP_SCROLL * 100}svh)` }}>
-      <div className="sticky flex flex-col justify-start pt-6 sm:pt-10" style={{ top: 'var(--nav-h)', height: 'calc(100svh - var(--nav-h))' }}>
-        <div className="flex items-center gap-1.5 mb-5">
-          {steps.map((s, i) => (
-            <button
-              key={s.shot}
-              type="button"
-              onClick={() => goTo(i)}
-              aria-label={`${l.goTo} ${s.title}`}
-              aria-current={i === active ? 'step' : undefined}
-              className="h-1.5 flex-1 rounded-full transition-colors duration-300 motion-reduce:transition-none"
-              style={{ background: i <= active ? 'var(--accent-hi)' : 'var(--border-hi)' }}
-            />
-          ))}
-          <span dir="ltr" className="ms-2 text-xs tabular-nums text-faint">{active + 1} / {n}</span>
-        </div>
-
-        <div className="grid" aria-live="polite">
-          {steps.map((s, i) => (
-            <div
-              key={s.shot}
-              aria-hidden={i !== active}
-              className={`[grid-area:1/1] transition-opacity duration-300 motion-reduce:transition-none ${i === active ? 'opacity-100' : 'opacity-0'}`}
-            >
-              <p className="font-semibold text-strong leading-snug" style={{ fontSize: 'clamp(18px, 4.6vw, 22px)' }}>{s.title}</p>
-              <p className="mt-1.5 text-sm sm:text-[15px] text-muted leading-relaxed">{s.text}</p>
-            </div>
-          ))}
-        </div>
-
-        <div className="product-shot relative mt-5 w-full sm:max-w-[640px] sm:mx-auto" style={{ aspectRatio: `1440 / ${tallest}` }}>
+      <div className="sticky flex flex-col justify-center py-5" style={{ top: 'var(--nav-h)', height: 'calc(100svh - var(--nav-h))' }}>
+        <div className="product-shot relative w-full sm:max-w-[640px] sm:mx-auto" style={{ aspectRatio: `1440 / ${tallest}` }}>
           {steps.map((s, i) => (
             <div
               key={s.shot}
@@ -181,6 +153,33 @@ function StepStory({ steps, locale, tallest }: { steps: FeatureStep[]; locale: L
             </div>
           ))}
         </div>
+
+        {/* Every step listed under the screen, the current one open: the panel
+            is full height while pinned, so the list fills it with the words
+            for each screen. Tapping a step scrolls to it. */}
+        <ol className="mt-6 w-full sm:max-w-[640px] sm:mx-auto" aria-live="polite">
+          {steps.map((s, i) => {
+            const on = i === active
+            return (
+              <li key={s.shot}>
+                <button
+                  type="button"
+                  onClick={() => goTo(i)}
+                  aria-current={on ? 'step' : undefined}
+                  aria-label={on ? undefined : `${l.goTo} ${s.title}`}
+                  className={`feature-step w-full text-start py-3 ps-4 pe-2 ${on ? 'is-active' : ''}`}
+                >
+                  <span className="block font-semibold leading-snug" style={{ fontSize: 'clamp(16px, 4.2vw, 19px)' }}>{s.title}</span>
+                  <span className={`grid transition-[grid-template-rows] duration-300 motion-reduce:transition-none ${on ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
+                    <span className="overflow-hidden">
+                      <span className="block pt-1 text-sm sm:text-[15px] leading-relaxed">{s.text}</span>
+                    </span>
+                  </span>
+                </button>
+              </li>
+            )
+          })}
+        </ol>
 
         <p className="mt-4 text-center text-xs text-faint" style={{ visibility: active < n - 1 ? 'visible' : 'hidden' }}>{l.hint}</p>
       </div>
